@@ -38,7 +38,7 @@ export default function useNotificationsToken() {
     }
     const token = (
       await Notifications.getExpoPushTokenAsync({
-        projectId: "6fac7e65-8d81-4fa7-be69-507c09bd1f8c",
+        projectId: "aa842320-9606-4851-bdad-1b4e3b654b21",
       })
     ).data;
     setDeviceToken(token);
