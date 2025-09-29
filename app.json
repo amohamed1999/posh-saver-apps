@@ -1,0 +1,112 @@
+{
+  "expo": {
+    "name": "Posh Saver",
+    "slug": "posh-saver-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/icon.png",
+    "scheme": "posh-saver",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "buildNumber": "1.0.0",
+      "associatedDomains": [
+        "applinks:poshsaver.com",
+        "applinks:poshsaver.bit68.com"
+      ],
+      "supportsTablet": false,
+      "bundleIdentifier": "InHouseWorld.POSH_SAVER",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app requires access to your device's storage and media to allow you to upload images and PDFs for chat support. We only access files you choose to share.",
+        "NSPhotoLibraryAddUsageDescription": "This app requires access to your device's storage and media to allow you to upload images and PDFs for chat support. We only access files you choose to share.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "versionCode": 1,
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "poshsaver.com"
+            },
+            {
+              "scheme": "https",
+              "host": "poshsaver.bit68.com"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/adaptive-icon.png",
+        "backgroundColor": "#100e0f"
+      },
+      "package": "inHouseWorld.POSH_SAVER",
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_MEDIA_LOCATION",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/images/splash-nobg.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#102925"
+        }
+      ],
+      [
+        "expo-router",
+        {
+          "root": "./src/app"
+        }
+      ],
+      "expo-localization",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow POSH SAVER to use Biometrics."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "This app requires access to your device's storage and media to allow you to upload images and PDFs for chat support. We only access files you choose to share.",
+          "savePhotosPermission": "Allow Posh Saver to save downloaded photos to your device.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "This app requires access to your device's storage and media to allow you to upload images and PDFs for chat support. We only access files you choose to share."
+        }
+      ],
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false,
+        "root": "./src/app"
+      }
+    },
+    "owner": "poshsaver",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}

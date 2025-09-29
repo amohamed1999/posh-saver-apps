@@ -1,0 +1,14 @@
+import { View } from "react-native";
+import Text from "@/components/atoms/Text";
+import ScreenWrapper from "@/components/templates/ScreenWrapper";
+import styles from "./styles";
+
+export default function {{extractName name}}() {
+  return (
+    <ScreenWrapper title="{{extractName name}}">
+      <View style={styles.container}>
+        <Text>{{extractName name}}</Text>
+      </View>
+    </ScreenWrapper>
+  );
+}
