@@ -11,6 +11,8 @@
       "buildNumber": "1.0.0",
       "associatedDomains": [
         "applinks:poshsaver.com",
+        "applinks:poshsaver.bit68.com",
+        "applinks:poshsaver.com",
         "applinks:poshsaver.bit68.com"
       ],
       "supportsTablet": false,
@@ -42,6 +44,24 @@
             "BROWSABLE",
             "DEFAULT"
           ]
+        },
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "poshsaver.com"
+            },
+            {
+              "scheme": "https",
+              "host": "poshsaver.bit68.com"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
         }
       ],
       "adaptiveIcon": {
@@ -51,6 +71,16 @@
       "package": "inHouseWorld.POSH_SAVER",
       "googleServicesFile": "./google-services.json",
       "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_MEDIA_LOCATION",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
         "android.permission.USE_BIOMETRIC",
         "android.permission.USE_FINGERPRINT",
         "android.permission.READ_EXTERNAL_STORAGE",
@@ -117,6 +147,9 @@
     "owner": "gtomembers",
     "runtimeVersion": {
       "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/aa842320-9606-4851-bdad-1b4e3b654b21"
     }
   }
 }
