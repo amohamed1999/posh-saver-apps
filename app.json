@@ -16,7 +16,7 @@
         "applinks:poshsaver.bit68.com"
       ],
       "supportsTablet": false,
-      "bundleIdentifier": "InHouseWorld.POSH_SAVER",
+      "bundleIdentifier": "com.gtomembers.poshsaver",
       "googleServicesFile": "./GoogleService-Info.plist",
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "This app requires access to your device's storage and media to allow you to upload images and PDFs for chat support. We only access files you choose to share.",
@@ -40,10 +40,7 @@
               "host": "poshsaver.bit68.com"
             }
           ],
-          "category": [
-            "BROWSABLE",
-            "DEFAULT"
-          ]
+          "category": ["BROWSABLE", "DEFAULT"]
         },
         {
           "action": "VIEW",
@@ -58,29 +55,16 @@
               "host": "poshsaver.bit68.com"
             }
           ],
-          "category": [
-            "BROWSABLE",
-            "DEFAULT"
-          ]
+          "category": ["BROWSABLE", "DEFAULT"]
         }
       ],
       "adaptiveIcon": {
         "foregroundImage": "./src/assets/images/adaptive-icon.png",
         "backgroundColor": "#100e0f"
       },
-      "package": "inHouseWorld.POSH_SAVER",
+      "package": "com.gtomembers.poshsaver",
       "googleServicesFile": "./google-services.json",
       "permissions": [
-        "android.permission.USE_BIOMETRIC",
-        "android.permission.USE_FINGERPRINT",
-        "android.permission.READ_EXTERNAL_STORAGE",
-        "android.permission.WRITE_EXTERNAL_STORAGE",
-        "android.permission.ACCESS_MEDIA_LOCATION",
-        "android.permission.RECORD_AUDIO",
-        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
-        "android.permission.READ_MEDIA_IMAGES",
-        "android.permission.READ_MEDIA_VIDEO",
-        "android.permission.READ_MEDIA_AUDIO",
         "android.permission.USE_BIOMETRIC",
         "android.permission.USE_FINGERPRINT",
         "android.permission.READ_EXTERNAL_STORAGE",
