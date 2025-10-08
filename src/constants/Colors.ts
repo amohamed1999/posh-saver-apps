@@ -1,3 +1,5 @@
+import { Success } from "@/components/molecules/SnackbarComponent/index.stories";
+
 const ChatColorMode: "light" | "dark" = "light";
 const EnumMembershipColors: Record<string, string[]> = {
   BLACK: ["#404243", "#292B2D", "#0C0C0C"],
@@ -7,16 +9,51 @@ const EnumMembershipColors: Record<string, string[]> = {
 };
 const Colors = {
   White: "#fff",
-  Neutral100: "#F9F9F9",
+
+  Neutral0: "#ffffff",
+  Neutral100: "#F8F9FC",
+  Neutral200: "#F1F3F9",
+  Neutral300: "#E1E6EF",
+  Neutral400: "#F5F5F5",
+  Neutral500: "#D9E1E7",
+  Neutral600: "#999999",
+  Neutral700: "#3F444D",
+
+  Primary0: "#E7EAE9",
+  Primary100: "#DBDFDE",
+  Primary200: "#B5BDBB",
+  Primary300: "#102925",
+  Primary400: "#0E2521",
+  Primary500: "#0D211E",
+  Primary600: "#0C1F1C",
+  Primary700: "#060E0D",
+
+  Secondary0: "#F9F7F1",
+  Secondary100: "#F6F3EA",
+  Secondary200: "#EBE6D4",
+  Secondary300: "#C0AD73",
+  Secondary400: "#AD9C68",
+  Secondary500: "#9A8A5C",
+  Secondary600: "#908256",
+  Secondary700: "#736845",
+
+  Danger100: "#FFEBEA",
+  Danger700: "#F00029",
+  Danger800: "#BA2532",
+  Danger900: "#981B25",
+
+  Success100: "#EDFDF8",
+  Success700: "#12D896",
+  Success800: "#0A8159",
+
+  Dark100: "#0A0C0E",
+  Dark200: "#1D2433CC",
+  Dark300: "#1D2433A6",
+
   Dark: "#000000",
-  Neutral400: "#ABB4B1",
-  Natural100: "#F9F9F9",
   Gray: "#222222",
   BrandBlue: "#171131",
   BrandBlueLight: "#E6E6E9",
-  Primary700: "#2F6FED",
-  Danger100: "#FFEBEA",
-  Primary100: "#F0F5FF",
   Neutralborder: "#2B2741",
   Gold: "#d4a742",
   Brown: "#8a6d30",
@@ -26,14 +63,10 @@ const Colors = {
   LightGray: "#d9d9d9",
   DarkGray: "#111111",
   LightRed: "#fe506ca1",
-  Neutral300: "#e1e6ef",
   TextPrimaryBlack: "#1d2433",
-  Success100: "#EDFDF8",
   Success900: "#066042",
   Neutral1000: "#0a0d14",
   TextSecondaryBlack: "#1d2433cc",
-  Neutral0: "#ffffff",
-  Danger700: "#e02d3c",
   LightGrey: "#5c5c5c",
   SimpleRed: "#9c5e4b",
   DarkBrown: "#19150B",

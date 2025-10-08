@@ -32,6 +32,8 @@
     "preset": "jest-expo"
   },
   "dependencies": {
+    "@expo-google-fonts/big-shoulders-display": "^0.2.3",
+    "@expo-google-fonts/poppins": "^0.4.1",
     "@expo/metro-runtime": "~6.1.2",
     "@expo/vector-icons": "^15.0.2",
     "@hookform/resolvers": "^3.3.4",
@@ -43,7 +45,7 @@
     "@shopify/flash-list": "2.0.2",
     "antd": "^5.19.3",
     "dayjs": "^1.11.11",
-    "expo": "^54.0.0",
+    "expo": "^54.0.12",
     "expo-constants": "~18.0.9",
     "expo-dev-client": "~6.0.12",
     "expo-document-picker": "~14.0.7",
