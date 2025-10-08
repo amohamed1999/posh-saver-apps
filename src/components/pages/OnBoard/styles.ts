@@ -55,10 +55,11 @@ const styles = StyleSheet.create({
   },
   loginBtn: {
     flex: 1,
+    backgroundColor: Colors.Secondary300,
   },
-  TitleTxt: {
-    width: "90%",
-    marginBottom: Spacing.x5,
+  facebtn: {
+    backgroundColor: Colors.Secondary300,
+    borderRadius: 28,
   },
   activeStep: {
     backgroundColor: "#F8C471",

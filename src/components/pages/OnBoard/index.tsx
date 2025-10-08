@@ -50,8 +50,8 @@ export default function OnBoarding() {
   const OnboardingTxt = [
     {
       step: 0,
-      txt: "Get Exclusive Discounts on Your Bookings! ",
-      desc: "Save up to 50% on hotels, flights, and more with our exclusive discounts. Share your booking details, and we’ll handle the rest!",
+      txt: "SNAP YOUR RECEIPT, GET INSTANT CASHBACK REWARDS	 ",
+      desc: "Turn every purchase into an opportunity. Simply snap a photo of your receipt and get real cashback directly into your Wallet.",
       title: "Continue",
       bkgimage: Image1,
       onPress: () => {
@@ -60,8 +60,8 @@ export default function OnBoarding() {
     },
     {
       step: 1,
-      txt: "Travel Smarter, Save More, Explore Better ",
-      desc: "Discover exclusive discounts, earn Kudos Points, and unlock unforgettable experiences with GTO.",
+      txt: "UNLOCK REWARDS WITH EXCLUSIVE MEMBERSHIP TIERS",
+      desc: "Your spending power, elevated. Unlock exclusive benefits and higher cashback rates with our membership tiers. The more you spend, the more rewards you earn.",
       title: "Continue",
       bkgimage: Image2,
       onPress: () => {
@@ -70,8 +70,8 @@ export default function OnBoarding() {
     },
     {
       step: 2,
-      txt: "Upgrade Your Travels, Unlock Premium Perks",
-      desc: "Upgrade to GTO Premium for exclusive deals, priority support, and advanced travel features.",
+      txt: "PAY FOR YOUR FLIGHTS USING YOUR CASHBACK BALANCE",
+      desc: "Use your accumulated cashback balance to settle quotations, pay for services, and book your next trip right within the app.",
       title: "Login",
       bkgimage: Image3,
       onPress: () => {
@@ -90,18 +90,18 @@ export default function OnBoarding() {
           <OnboardinStepper step={Step} totalSteps={3} setStep={setStep} />
           <View>
             <Text
-              color="White"
-              fontSize={34}
-              lineHeight={51}
-              fontFamily="playfair600"
-              style={styles.TitleTxt}
+              color="TextColor"
+              fontSize={40}
+              lineHeight={60}
+              fontFamily="BigShouldersDisplay_600SemiBold"
             >
               {OnboardingTxt[Step]?.txt}
             </Text>
             <Text
               fontSize={16}
               lineHeight={24}
-              color="Neutral100"
+              color="TextColor"
+              fontFamily="Poppins300"
               fontWeight={300}
             >
               {OnboardingTxt[Step]?.desc}
@@ -112,6 +112,9 @@ export default function OnBoarding() {
               <Button
                 buttonCustomStyle={styles.loginBtn}
                 lineHeight={19}
+                fontSize={16}
+                fontFamily="Poppins600"
+                disabled={false}
                 title={OnboardingTxt[Step]?.title}
                 onPress={OnboardingTxt[Step]?.onPress}
               />
@@ -142,18 +145,10 @@ export default function OnBoarding() {
                       }
                     });
                   }}
+                  buttonCustomStyle={styles.facebtn}
                 />
               )}
             </View>
-            {Step === 2 && (
-              <View style={styles.continue}>
-                <Link href="/(drawer)">
-                  <Text fontSize={14} color="Neutral100" lineHeight={21}>
-                    Continue as a guest{" "}
-                  </Text>
-                </Link>
-              </View>
-            )}
           </View>
         </ScreenWrapper>
       </View>
