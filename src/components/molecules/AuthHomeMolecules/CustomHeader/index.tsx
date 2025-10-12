@@ -40,10 +40,6 @@ export default function CustomHeader() {
         </Link>
       )}
 
-      <View style={styles.logoContainer}>
-        <Img source={LOGO} style={styles.logo} />
-      </View>
-
       {!isLoggedIn ? (
         <Link href="/auth/login" style={styles.notificationBtn} asChild>
           <TouchableOpacity>

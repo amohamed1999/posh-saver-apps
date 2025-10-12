@@ -51,8 +51,10 @@ const styles = StyleSheet.create({
     width: horizontalScale(40),
     height: horizontalScale(40),
     borderRadius: horizontalScale(20),
-    backgroundColor: Colors.Gold,
+    backgroundColor: Colors.Neutral300,
     alignItems: "center",
+    borderWidth: 1,
+    borderColor: Colors.Neutral300,
     justifyContent: "center",
   },
   burgerBtn: {

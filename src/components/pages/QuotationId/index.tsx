@@ -142,25 +142,26 @@ export default function QuotationDetails() {
             <CollapsibleView
               title={quotationId ? "Quotation Details" : "Confirmation Details"}
               index={1}
+              titleColor="Dark100"
             >
               <ScrollView style={styles.customerInfo}>
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
                   <Text
-                    fontWeight="400"
-                    fontSize={12}
+                    fontFamily="Poppins400"
+                    fontSize={14}
                     lineHeight={18}
-                    color="Neutral400"
+                    color="Dark200"
                   >
                     {quotation?.customer?.first_name}
                     {quotation?.customer?.last_name}
                   </Text>
                   <Text
-                    fontWeight="600"
+                    fontFamily="Poppins600"
                     fontSize={14}
                     lineHeight={21}
-                    color="BrandBlueLight"
+                    color="Dark200"
                   >
                     {dayjs(quotation?.created_on).format("DD/MM/YYYY")}
                   </Text>
@@ -169,18 +170,18 @@ export default function QuotationDetails() {
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
                   <Text
-                    fontWeight="400"
-                    fontSize={12}
+                    fontFamily="Poppins400"
+                    fontSize={14}
                     lineHeight={18}
-                    color="Neutral400"
+                    color="Dark200"
                   >
                     Reference
                   </Text>
                   <Text
-                    fontWeight="600"
+                    fontFamily="Poppins600"
                     fontSize={14}
                     lineHeight={21}
-                    color="BrandBlueLight"
+                    color="Dark200"
                   >
                     {quotation?.quotation_id}
                   </Text>
@@ -189,18 +190,18 @@ export default function QuotationDetails() {
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
                   <Text
-                    fontWeight="400"
-                    fontSize={12}
+                    fontFamily="Poppins400"
+                    fontSize={14}
                     lineHeight={18}
-                    color="Neutral400"
+                    color="Dark200"
                   >
                     Membership
                   </Text>
                   <Text
-                    fontWeight="600"
+                    fontFamily="Poppins600"
                     fontSize={14}
                     lineHeight={21}
-                    color="BrandBlueLight"
+                    color="Dark200"
                   >
                     {quotation?.membership_name}
                   </Text>
@@ -209,18 +210,18 @@ export default function QuotationDetails() {
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
                   <Text
-                    fontWeight="400"
-                    fontSize={12}
+                    fontFamily="Poppins400"
+                    fontSize={14}
                     lineHeight={18}
-                    color="Neutral400"
+                    color="Dark200"
                   >
                     Quotation Status
                   </Text>
                   <Text
-                    fontWeight="600"
+                    fontFamily="Poppins600"
                     fontSize={14}
                     lineHeight={21}
-                    color="BrandBlueLight"
+                    color="Dark200"
                   >
                     {quotation?.status?.toUpperCase()}
                   </Text>
@@ -293,21 +294,21 @@ export default function QuotationDetails() {
                 ))
               : null}
             {quotationId && (
-              <CollapsibleView title="Quotation Total">
+              <CollapsibleView title="Quotation Total" titleColor="Dark100">
                 <View style={GlobalStyles.rowJustifyBetween}>
                   <Text
-                    fontWeight="400"
-                    fontSize={12}
+                    fontFamily="Poppins400"
+                    fontSize={14}
                     lineHeight={18}
-                    color="Neutral400"
+                    color="Dark200"
                   >
                     Total
                   </Text>
                   <Text
-                    fontWeight="600"
+                    fontFamily="Poppins600"
                     fontSize={14}
                     lineHeight={21}
-                    color="BrandBlueLight"
+                    color="Dark200"
                   >
                     {CurrencyFormatter.format(Number(quotation?.total))}
                   </Text>
@@ -328,7 +329,10 @@ export default function QuotationDetails() {
             ) : null}
 
             {quotation?.cancellation_request_status !== null ? (
-              <CollapsibleView title=" Cancellation Request Status">
+              <CollapsibleView
+                title=" Cancellation Request Status"
+                titleColor="Dark100"
+              >
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >

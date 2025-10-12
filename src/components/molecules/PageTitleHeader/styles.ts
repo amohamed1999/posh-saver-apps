@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
   },
   ArrowIcon: {
     borderRadius: moderateScale(50),
-    backgroundColor: Colors.Gold,
+    backgroundColor: Colors.Neutral300,
     width: moderateScale(40),
     height: moderateScale(40),
     justifyContent: "center",

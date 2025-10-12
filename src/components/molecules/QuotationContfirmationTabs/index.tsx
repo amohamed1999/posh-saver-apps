@@ -43,13 +43,13 @@ export default function QuotationContfirmationTabs() {
               handlePress(button as "Quotations" | "Confirmations")
             }
             title={button}
-            fontFamily="font400"
+            fontFamily="Poppins400"
             lineHeight={21}
             fontSize={14}
             isFullWidth
             btnHeight={null}
             backgroundColor="transparent"
-            color="Dark"
+            color={activeButton === button ? "White" : "Primary300"}
             borderColor="transparent"
             buttonCustomStyle={
               activeButton === button ? styles.btnCustomStyle : {}
