@@ -6,7 +6,13 @@ import { moderateScale } from "@/constants/Metrics";
 const styles = StyleSheet.create({
   container: {
     position: "relative",
-    justifyContent: "center",
+    paddingTop: Spacing.x14,
+    backgroundColor: Colors.White,
+  },
+  loginBtn: {
+    flex: 1,
+    borderRadius: 8,
+    borderWidth: 0,
   },
   logoContainer: {
     alignItems: "center",
@@ -23,13 +29,13 @@ const styles = StyleSheet.create({
   inputContainer: {
     marginTop: Spacing.x5,
     backgroundColor: "transparent",
-    borderColor: Colors.otpBorderColor,
-    borderRadius: moderateScale(28),
+    borderColor: Colors.Neutral300,
+    borderRadius: moderateScale(8),
     borderWidth: 1,
     paddingHorizontal: moderateScale(21),
   },
   inputColor: {
-    color: Colors.White,
+    color: Colors.Dark,
   },
   pageTitle: {
     fontWeight: 500,
@@ -37,6 +43,8 @@ const styles = StyleSheet.create({
   continue: {
     justifyContent: "center",
     alignItems: "center",
+    flexDirection: "row",
+    gap: Spacing.x2,
   },
 });
 

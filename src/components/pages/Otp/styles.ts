@@ -4,8 +4,9 @@ import Colors from "@/constants/Colors";
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
-    justifyContent: "center",
+    position: "relative",
+    paddingTop: Spacing.x14,
+    backgroundColor: Colors.White,
   },
   TextContainer: {
     marginTop: Spacing.x7,
@@ -19,11 +20,12 @@ const styles = StyleSheet.create({
     marginVertical: Spacing.x5,
   },
   otpTextInputStyle: {
-    borderWidth: 1,
-    borderColor: "#FFFFFF33",
+    borderWidth: 2,
     borderRadius: Spacing.x2,
-    color: "white",
+    // fontSize: 10,
     borderBottomWidth: 1,
+    color: "DarkGreen",
+    fontFamily: "playfair",
   },
   labelContainer: {
     marginTop: Spacing.x5,
@@ -32,11 +34,11 @@ const styles = StyleSheet.create({
   },
   verificationCode: {
     marginVertical: Spacing.x5,
-    color: Colors.White,
+    color: Colors.Dark200,
     textAlign: "center",
   },
   resendText: {
-    color: Colors.Gold,
+    color: Colors.Dark300,
   },
   backBtn: {
     paddingRight: Spacing.x8,

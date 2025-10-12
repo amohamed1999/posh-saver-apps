@@ -1,6 +1,6 @@
 import Text from "@/components/atoms/Text";
 import ScreenWrapper from "@/components/templates/ScreenWrapper";
-import { useNavigation, Link } from "expo-router";
+import { useNavigation, Link, router } from "expo-router";
 import { View } from "react-native";
 import Button from "@/components/atoms/Button";
 import { useSendOtpToCustomerMutation } from "@/apis/services/auth";
@@ -14,7 +14,8 @@ import styles from "./styles";
 
 export default function LoginPage() {
   const navigation = useNavigation<any>();
-  const { control, handleSubmit } = useForm();
+  const { control, handleSubmit, formState } = useForm();
+  const { isValid, isDirty } = formState;
   const [sendOtpToCustomer] = useSendOtpToCustomerMutation();
 
   const onSubmit = (data: any) => {
@@ -33,23 +34,28 @@ export default function LoginPage() {
   };
   return (
     <ScreenWrapper customStyle={styles.container}>
-      <View style={styles.logoContainer}>
-        <PageLogo />
-      </View>
       <View style={styles.loginContainer}>
         <Text
-          color="White"
+          color="Dark"
           fontSize={34}
           lineHeight={51}
-          fontFamily="playfair600"
+          fontFamily="BigShouldersDisplay_600SemiBold"
         >
-          Login to GTO
+          Login to{" "}
+          <Text
+            color="Secondary500"
+            fontSize={34}
+            lineHeight={51}
+            fontFamily="BigShouldersDisplay_600SemiBold"
+          >
+            Posh Saver
+          </Text>
         </Text>
         <Text
           fontSize={14}
           lineHeight={21}
           style={styles.pageTitle}
-          color="Neutral100"
+          color="Dark200"
         >
           Enter your email to get started.
         </Text>
@@ -83,13 +89,29 @@ export default function LoginPage() {
         <Button
           onPress={handleSubmit(onSubmit)}
           lineHeight={19}
+          backgroundColor="#102925"
           i18nKey="Send OTP"
+          color={!isValid || !isDirty ? "Dark" : "White"}
+          disabled={!isValid || !isDirty}
         />
 
         <View style={styles.continue}>
-          <Link href="/(drawer)">
-            <Text fontSize={14} color="Neutral100" lineHeight={21}>
-              Continue as a guest{" "}
+          <Text
+            fontSize={14}
+            lineHeight={21}
+            style={styles.pageTitle}
+            color="Dark200"
+          >
+            Don't have an account?
+          </Text>
+          <Link href="/auth/register" asChild>
+            <Text
+              fontSize={14}
+              lineHeight={21}
+              fontFamily="Poppins600"
+              color="Dark200"
+            >
+              Create Now
             </Text>
           </Link>
         </View>

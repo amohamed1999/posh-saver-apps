@@ -71,13 +71,30 @@ function Register() {
 
   return (
     <ScreenWrapper customStyle={styles.container}>
-      <PageLogo />
       <View style={styles.registerContainer}>
-        <Text color="White" fontSize={16} fontFamily="playfair600">
-          Enter your info
-        </Text>
+        <View style={styles.TextContainer}>
+          <Text
+            color="Dark"
+            fontSize={34}
+            lineHeight={51}
+            fontFamily="BigShouldersDisplay_600SemiBold"
+          >
+            Sign up to{" "}
+            <Text
+              color="Secondary500"
+              fontSize={34}
+              lineHeight={51}
+              fontFamily="BigShouldersDisplay_600SemiBold"
+            >
+              Posh Saver
+            </Text>
+          </Text>
+          <Text fontSize={14} lineHeight={21} color="Dark200">
+            Enter details to create your account
+          </Text>
+        </View>
         <View style={styles.formContainer}>
-          <Controller
+          {/* <Controller
             control={control}
             name="title"
             rules={{
@@ -104,12 +121,12 @@ function Register() {
                 onChange={field.onChange}
               />
             )}
-          />
+          /> */}
           <View style={styles.nameContainer}>
             <View style={styles.inputWrapper}>
               <ControllableInput
                 prefix={
-                  <Icon name="profile" color={Colors.Neutral400} size={10} />
+                  <Icon name="profile" color={Colors.Dark300} size={24} />
                 }
                 control={control}
                 name="firstName"
@@ -119,7 +136,7 @@ function Register() {
                 customContainerStyle={styles.inputContainer}
                 placeholder="First Name"
                 style={styles.placeholderStyle}
-                placeholderTextColor={Colors.Neutral400}
+                placeholderTextColor={Colors.Dark300}
                 suffix={null}
                 isPlaceholderDotsHidden
               />
@@ -127,7 +144,7 @@ function Register() {
             <View style={styles.inputWrapper}>
               <ControllableInput
                 prefix={
-                  <Icon name="profile" color={Colors.Neutral400} size={10} />
+                  <Icon name="profile" color={Colors.Dark300} size={24} />
                 }
                 control={control}
                 name="lastName"
@@ -137,14 +154,14 @@ function Register() {
                 customContainerStyle={styles.inputContainer}
                 placeholder="Last Name"
                 style={styles.placeholderStyle}
-                placeholderTextColor={Colors.Neutral400}
+                placeholderTextColor={Colors.Dark300}
                 suffix={null}
                 isPlaceholderDotsHidden
               />
             </View>
           </View>
           <ControllableInput
-            prefix={<Icon name="mail" color={Colors.Neutral400} size={15} />}
+            prefix={<Icon name="mail" color={Colors.Dark300} size={24} />}
             control={control}
             name="email"
             rules={{
@@ -159,7 +176,7 @@ function Register() {
             }}
             customContainerStyle={styles.inputContainer}
             placeholder="Email"
-            placeholderTextColor={Colors.Neutral400}
+            placeholderTextColor={Colors.Dark300}
             suffix={null}
             isPlaceholderDotsHidden
             style={styles.placeholderStyle}
@@ -213,9 +230,7 @@ function Register() {
             </View>
             <View style={styles.inputWrapper}>
               <ControllableInput
-                prefix={
-                  <Icon name="phone" color={Colors.Neutral400} size={15} />
-                }
+                prefix={<Icon name="phone" color={Colors.Dark300} size={24} />}
                 control={control}
                 name="phoneNumber"
                 rules={{
@@ -231,7 +246,7 @@ function Register() {
                 customContainerStyle={styles.inputContainer}
                 style={styles.placeholderStyle}
                 placeholder="Phone Number"
-                placeholderTextColor={Colors.Neutral400}
+                placeholderTextColor={Colors.Dark300}
                 suffix={null}
                 isPlaceholderDotsHidden
               />
@@ -318,8 +333,8 @@ function Register() {
             control={control}
             name="voucher_code"
             customContainerStyle={styles.inputContainer}
-            placeholder="Voucher Code"
-            placeholderTextColor={Colors.Neutral400}
+            placeholder="Invitation Code"
+            placeholderTextColor={Colors.Dark300}
             suffix={null}
             prefix={null}
             isPlaceholderDotsHidden
@@ -327,17 +342,21 @@ function Register() {
           />
 
           <Button
-            title="Next"
+            title="Sign up"
             onPress={handleSubmit(onSubmit)}
             lineHeight={19}
+            color="White"
           />
           <View style={styles.descContainer}>
-            <TextLink
-              href="auth"
-              color="Gold"
-              text="Already have an account ?"
-              spaceTop={Spacing.x4}
-            />
+            <Text color="Dark" fontSize={14} fontFamily="Poppins400">
+              Already have an account ?
+              <TextLink
+                href="auth"
+                color="Dark"
+                text="Login"
+                spaceTop={Spacing.x4}
+              />
+            </Text>
           </View>
         </View>
       </View>
