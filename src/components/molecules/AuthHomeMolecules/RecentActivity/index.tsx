@@ -4,6 +4,7 @@ import { useGetGeneralQuotationsQuery } from "@/apis/services/generalQuotations"
 import { useGetCustomersQuery } from "@/apis/services/customers";
 import HomeQuotationCardView from "../HomeQuotationCardView";
 import styles from "./styles";
+import HomePageTransaction from "../../HomePageTransaction";
 
 export default function RecentActivity() {
   const { data: userData } = useGetCustomersQuery({ page_size: 1 });
@@ -20,22 +21,26 @@ export default function RecentActivity() {
 
   return (
     <View style={styles.container}>
-      <Text
+     <View style={styles.RecentInvoices}>
+       <Text
         fontSize={16}
-        lineHeight={21}
-        color="White"
-        fontFamily="playfair600"
+        lineHeight={24}
+        color="Dark100"
+        fontFamily="Poppins600"
       >
-        Recent Activity
+        Recent Invoices
       </Text>
-      {quotations?.results.map((item, index) => (
-        <HomeQuotationCardView
-          quotationId={item.quotation_id}
-          key={index}
-          data={item}
-          hasSeprator={index !== (quotations?.results?.length ?? 0) - 1}
-        />
-      ))}
+      <Text
+        fontSize={14}
+        lineHeight={21}
+        color="Secondary600"
+        fontFamily="Poppins600"
+        style={styles.see}
+      >
+        See all
+      </Text>
+     </View>
+      <HomePageTransaction  />
     </View>
   );
 }

@@ -12,12 +12,16 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     gap: Spacing.x2,
-    backgroundColor: Colors.Gold,
+    backgroundColor: Colors.Primary300,
     flex: 1,
     minHeight: moderateScale(56),
     justifyContent: "center",
-    borderRadius: moderateScale(100),
+    borderRadius: moderateScale(8),
+    marginTop:moderateScale(24)
   },
+  upload:{
+    color:Colors.Neutral0
+  },
 });
 
 export default styles;

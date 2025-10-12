@@ -41,14 +41,9 @@ export default function ChatAndRenew() {
           asChild
         >
           <TouchableOpacity style={styles.btn}>
-            <Icon name="renew" size={24} color="DarkText" />
-            <Text
-              fontSize={16}
-              fontWeight="400"
-              lineHeight={24}
-              color="DarkText"
-            >
-              Renew
+            <Icon name="renew" size={24} color="DarkText" style={styles.upload}/>
+            <Text fontSize={16}  fontFamily="Poppins600" color="Neutral0">
+             Upload New Invoice
             </Text>
           </TouchableOpacity>
         </Link>

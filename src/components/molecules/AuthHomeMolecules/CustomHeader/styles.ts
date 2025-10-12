@@ -47,11 +47,15 @@ const styles = StyleSheet.create({
     lineHeight: 30,
     letterSpacing: 0.5,
   },
+  icons:{
+    flexDirection:"row",
+    gap:8
+  },
   notificationBtn: {
     width: horizontalScale(40),
     height: horizontalScale(40),
     borderRadius: horizontalScale(20),
-    backgroundColor: Colors.Gold,
+    backgroundColor: Colors.Neutral100,
     alignItems: "center",
     justifyContent: "center",
   },

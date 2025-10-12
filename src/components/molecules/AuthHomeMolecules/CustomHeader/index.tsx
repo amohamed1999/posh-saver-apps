@@ -1,6 +1,4 @@
 import { TouchableOpacity, View } from "react-native";
-import LOGO from "@/assets/images/logo.png";
-import Img from "@/components/atoms/Image";
 import { Link, router } from "expo-router";
 import Icon from "@/components/atoms/Icon";
 import Colors from "@/constants/Colors";
@@ -40,10 +38,7 @@ export default function CustomHeader() {
         </Link>
       )}
 
-      <View style={styles.logoContainer}>
-        <Img source={LOGO} style={styles.logo} />
-      </View>
-
+     
       {!isLoggedIn ? (
         <Link href="/auth/login" style={styles.notificationBtn} asChild>
           <TouchableOpacity>
@@ -51,6 +46,8 @@ export default function CustomHeader() {
           </TouchableOpacity>
         </Link>
       ) : (
+
+       <View style={styles.icons}>
         <Link
           href="/profile/notifications"
           style={styles.notificationBtn}
@@ -60,6 +57,18 @@ export default function CustomHeader() {
             <Icon name="bell" size={24} />
           </TouchableOpacity>
         </Link>
+
+         <Link
+          href="/profile/notifications"
+          style={styles.notificationBtn}
+          asChild
+        >
+          <TouchableOpacity>
+            <Icon name="bell" size={24} />
+          </TouchableOpacity>
+        </Link>
+
+       </View>
       )}
     </View>
   );
