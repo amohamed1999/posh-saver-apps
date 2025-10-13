@@ -1,11 +1,12 @@
+import { moderateScale } from "@/constants/Metrics";
 import { StyleSheet } from "react-native";
 
   const styles=StyleSheet.create({
   container:{
-    marginBottom:16,
+    marginBottom:moderateScale(16),
   },
   space:{
-  marginBottom:8
+  marginBottom:moderateScale(8)
   }
 })
 
