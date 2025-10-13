@@ -16,7 +16,7 @@ const styles = StyleSheet.create({
     paddingVertical: moderateScale(28),
     borderRadius: moderateScale(9.32),
     borderWidth: 1,
-    borderColor: Colors.registerBorderColor,
+    borderColor: Colors.Neutral300,
     marginTop: moderateScale(16),
   },
   formContainer: {
@@ -27,7 +27,7 @@ const styles = StyleSheet.create({
     fontSize: moderateScale(16),
   },
   placeholderStyle: {
-    color: Colors.White,
+    color: Colors.Dark,
     width: "100%",
   },
   selectInputHeight: {
@@ -36,7 +36,7 @@ const styles = StyleSheet.create({
   },
   inputSearchStyle: {
     borderRadius: moderateScale(8),
-    borderColor: Colors.Gold,
+    borderColor: Colors.Neutral300,
     width: "80%",
     paddingVertical: moderateScale(6),
     margin: "auto",
@@ -47,10 +47,10 @@ const styles = StyleSheet.create({
     alignItems: "center",
     borderRadius: moderateScale(15),
     borderWidth: 1,
-    borderColor: Colors.Gold,
+    borderColor: Colors.Neutral300,
     backgroundColor: "transparent",
     paddingHorizontal: moderateScale(21),
-    color: Colors.White,
+    color: Colors.Dark,
   },
   nameContainer: {
     flexDirection: "row",
