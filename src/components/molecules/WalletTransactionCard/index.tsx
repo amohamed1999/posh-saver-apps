@@ -29,27 +29,52 @@ function WalletTransactionCard({
   return (
     <View style={styles.cardContainer}>
       <View style={GlobalStyles.rowJustifyBetween}>
-        <Text color="Gold">{quotationId}</Text>
-        <Text fontWeight="400" fontSize={14} lineHeight={16}>
+        <Text
+          color="Secondary600"
+          fontFamily="Poppins600"
+          fontSize={14}
+          lineHeight={21}
+        >
+          {quotationId}
+        </Text>
+      </View>
+      <View style={GlobalStyles.rowJustifyBetween}>
+        <Text
+          color="Dark300"
+          fontWeight="400"
+          fontFamily="Poppins400"
+          lineHeight={21}
+        >
+          General
+        </Text>
+        <Text
+          fontWeight="400"
+          lineHeight={18}
+          color="Dark300"
+          fontFamily="Poppins400"
+          fontSize={12}
+        >
           {dayjs(date).format("DD/MM/YYYY")}
         </Text>
       </View>
       <View style={GlobalStyles.rowJustifyBetween}>
         <Text
-          color="White"
           fontWeight="400"
-          fontFamily="font400"
-          lineHeight={16}
+          fontFamily="Poppins400"
+          fontSize={14}
+          lineHeight={21}
+          color="Dark300"
         >
-          {service}
-        </Text>
-        <Text fontWeight="400" lineHeight={16}>
-          {type}
-        </Text>
-      </View>
-      <View style={GlobalStyles.rowJustifyBetween}>
-        <Text fontWeight="400" lineHeight={16}>
-          Amount: {amount} {currency}
+          Amount:{" "}
+          <Text
+            fontWeight="400"
+            fontFamily="Poppins400"
+            fontSize={14}
+            lineHeight={21}
+            color="Dark100"
+          >
+            {amount} {currency}
+          </Text>
         </Text>
 
         <Status
@@ -58,16 +83,7 @@ function WalletTransactionCard({
           size="small"
         />
       </View>
-      <View style={GlobalStyles.rowJustifyBetween}>
-        <Text fontWeight="400" lineHeight={16}>
-          Remaining: {remaining}
-        </Text>
-        <Text fontWeight="400" lineHeight={16}>
-          Used: {used}
-        </Text>
-      </View>
     </View>
   );
 }
-
 export default WalletTransactionCard;

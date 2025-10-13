@@ -4,9 +4,11 @@ import Colors from "@/constants/Colors";
 
 const styles = StyleSheet.create({
   cardContainer: {
-    backgroundColor: Colors.BrandBlue,
+    backgroundColor: Colors.Neutral0,
     padding: Spacing.x2 + Spacing.x1 / 2,
-    borderRadius: 10,
+    borderRadius: Spacing.x4,
+    borderWidth: 1,
+    borderColor: Colors.Neutral300,
     gap: Spacing.x2,
   },
 });
