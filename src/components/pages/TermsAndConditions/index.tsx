@@ -1,17 +1,26 @@
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import ScreenWrapper from "@/components/templates/ScreenWrapper";
-import { useGetSiteConfigQuery } from "@/apis/services/siteConfig";
-import RenderHTML from "react-native-render-html";
-import { ScrollView } from "react-native";
+import { ScrollView , FlatList , View} from "react-native";
+import { TERMS_AND_CONDITIONS_Data } from "@/constants/PoliciesAndFAQs";
+import Text from "@/components/atoms/Text";
 
 export default function TermsAndConditions() {
-  const { data: SiteData } = useGetSiteConfigQuery();
   return (
     <ScreenWrapper>
-      <ScrollView>
         <PageTitleHeader showSecondaryHeader />
-        <RenderHTML source={{ html: SiteData?.terms_and_conditions ?? "" }} />
-      </ScrollView>
+        <FlatList
+        showsVerticalScrollIndicator={false}
+        data={TERMS_AND_CONDITIONS_Data.description}
+        keyExtractor={(_, idx) => idx.toString()}
+        renderItem={({ item }) => {
+          return (
+            <View style={{marginBottom:8}}>
+              <Text fontFamily="Poppins400" color="Dark100" fontSize={14} lineHeight={21}>{item?.title}</Text>
+            </View>
+          );
+        }}
+       
+        />
     </ScreenWrapper>
   );
 }

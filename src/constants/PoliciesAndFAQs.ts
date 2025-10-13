@@ -215,6 +215,36 @@ export const TERMS_AND_CONDITIONS = {
   ],
 };
 
+export const TERMS_AND_CONDITIONS_Data = {
+  mainHeader: "Terms & Conditions",
+  description: [
+    {
+      title:
+        "1. Hotel discounts are applied to the prices displayed on the websites booking.com and expedia.com. This excludes booking.com partner offers that are payable in advance.",
+    },
+    {
+      title:
+        "2. Kudos Points for flights are calculated against the pricing stated on the official website of each airline.",
+    },
+    {
+      title:
+        "3. Kudos points for flights will be added to members’ wallets within 60 days of us receiving the invoice for the flights and associated boarding pass(es).",
+    },
+    {
+      title:
+        "4. Discounts will be given only when we are able to find the product requested by the customer. We can only apply discounts to products we can see/find.",
+    },
+    {
+      title:
+        "5. Discounts are applied on basic prices EXCLUDING taxes, the customer must pay taxes where applicable, these are not discounted.",
+    },
+    {
+      title:
+        "6. Instant discount applies to hotels, attractions, activities, experiences coaches and ferries. Kudos Points applies to flights, theme parks, musicals, car rental, transfers, trains, cruises and sport tickets.",
+    },
+  ],
+};
+
 export const PRIVACY_POLICY = {
   mainHeader: "Privacy Policy",
   description: [
