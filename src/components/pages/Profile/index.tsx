@@ -42,19 +42,24 @@ export default function ProfileDetails() {
       : Colors.EnumMembershipColors.GOLD;
   return (
     <ScreenWrapper>
-      <PageTitleHeader showSecondaryHeader />
+      {/* <PageTitleHeader showSecondaryHeader /> */}
       <View style={styles.cardContainer}>
         <View style={styles.profileTabContainer}>
           <View style={styles.circleContainer}>
             <View style={styles.innerCircle}>
-              <Text fontWeight="700" fontSize={24}>
+              <Text fontWeight="700" fontSize={24} color="Dark">
                 {userData?.results[0]?.first_name[0]}
                 {userData?.results[0]?.last_name[0]}
               </Text>
             </View>
           </View>
           <View style={styles.membershipNameContainer}>
-            <Text fontSize={18} fontWeight="700" lineHeight={24}>
+            <Text
+              fontSize={20}
+              fontFamily="BigShouldersDisplay_700Bold"
+              lineHeight={30}
+              color="Dark100"
+            >
               {userData?.results[0]?.first_name}{" "}
               {userData?.results[0]?.last_name}
             </Text>
@@ -82,32 +87,38 @@ export default function ProfileDetails() {
             <Link href={item?.href as Href<string>} asChild>
               <TouchableOpacity
                 activeOpacity={0.7}
-                style={styles.listitem}
+                style={
+                  item?.title === "Logout"
+                    ? styles.btnContainer
+                    : styles.listitem
+                }
                 onPress={() => item?.title === "Logout" && logoutHandler()}
               >
-                <View style={styles.leftSideitem}>
+                <View
+                  style={
+                    item?.title === "Logout" ? styles.btn : styles.leftSideitem
+                  }
+                >
                   <Icon
                     name={item.icon}
                     size={24}
                     color={
-                      item?.title === "Logout" ? Colors.Gold : Colors.Neutral400
+                      item?.title === "Logout"
+                        ? Colors.Danger800
+                        : Colors.Dark300
                     }
                   />
                   <Text
                     fontSize={14}
                     lineHeight={21}
-                    fontWeight={600}
-                    color={item?.title === "Logout" ? "Gold" : "Neutral400"}
+                    fontFamily="Poppins600"
+                    color={item?.title === "Logout" ? "Danger800" : "Dark300"}
                   >
                     {item?.title}
                   </Text>
                 </View>
                 {item?.title !== "Logout" && (
-                  <Icon
-                    color={Colors.Neutral400}
-                    name="arrow-right"
-                    size={24}
-                  />
+                  <Icon color={Colors.Dark300} name="arrow-right" size={24} />
                 )}
               </TouchableOpacity>
             </Link>

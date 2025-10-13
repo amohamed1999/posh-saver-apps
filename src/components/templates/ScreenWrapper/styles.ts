@@ -11,7 +11,7 @@ const styles = StyleSheet.create({
     width: Metrics.screenWidth,
   },
   innerConatiner: {
-    backgroundColor: Colors.DarkBlue,
+    backgroundColor: Colors.White,
     flex: 1,
   },
   paddingHorizontal0: {

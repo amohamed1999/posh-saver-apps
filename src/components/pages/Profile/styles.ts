@@ -63,8 +63,21 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     width: "100%",
     padding: moderateScale(15),
+    borderBottomWidth: 1,
+    borderBottomColor: Colors.Neutral300,
   },
-
+  btn: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  btnContainer: {
+    borderWidth: 1,
+    borderBottomWidth: 1,
+    paddingVertical: moderateScale(12),
+    borderRadius: moderateScale(48),
+    borderColor: Colors.Danger800,
+  },
   profileTabContainer: {
     flexDirection: "row",
     alignItems: "center",
@@ -97,7 +110,7 @@ const styles = StyleSheet.create({
     width: moderateScale(74),
     height: moderateScale(74),
     borderRadius: moderateScale(39),
-    backgroundColor: Colors.Dark,
+    backgroundColor: Colors.Neutral200,
     alignItems: "center",
     justifyContent: "center",
   },

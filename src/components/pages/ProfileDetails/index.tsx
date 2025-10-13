@@ -365,43 +365,16 @@ export default function ProfileDetails() {
   return (
     <ScreenWrapper>
       <PageTitleHeader showSecondaryHeader />
-      <Text
-        color="White"
-        fontFamily="playfair600"
-        fontWeight={600}
-        fontSize={18}
-        lineHeight={27}
-        style={styles.title}
-      >
-        You are currently on the{" "}
-        {userData?.results[0]?.cards[0]?.membership?.name} Plan.
-      </Text>
+
       <View style={styles.cardContainer}>
         <CardWithRenew />
       </View>
-      <Text
-        color="White"
-        fontFamily="playfair600"
-        fontWeight={500}
-        fontSize={18}
-        lineHeight={27}
-        style={styles.detailstitle}
-      >
-        Your Account Details
-      </Text>
+
       <ScrollView>
         {accountData.map((data, idx) => (
           <View key={idx}>
             <View style={styles.detailsItemContainer}>
               <View style={styles.detailsItem}>
-                <Text
-                  color="White"
-                  fontSize={14}
-                  lineHeight={21}
-                  fontWeight={600}
-                >
-                  {data.label}
-                </Text>
                 <Text
                   color="Neutral400"
                   fontSize={14}
