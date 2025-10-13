@@ -51,6 +51,7 @@ const Colors = {
   Dark300: "#1D2433A6",
 
   Dark: "#000000",
+  slateGray: "#475467",
   Gray: "#222222",
   BrandBlue: "#171131",
   BrandBlueLight: "#E6E6E9",

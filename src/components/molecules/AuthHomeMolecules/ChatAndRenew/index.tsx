@@ -30,24 +30,23 @@ export default function ChatAndRenew() {
         .catch(HandleErrors);
     }
   }, [cardId]);
+
   return (
     <View style={styles.container}>
-      {expiryDate && dayjs().isAfter(dayjs(expiryDate)) && PaymentLink && (
-        <Link
-          target="_blank"
-          href={`/profile/quotations/payment-webview/?payment_link=${encodeURIComponent(
-            String(PaymentLink)
-          )}`}
-          asChild
-        >
-          <TouchableOpacity style={styles.btn}>
-            <Icon name="renew" size={24} color="DarkText" style={styles.upload}/>
-            <Text fontSize={16}  fontFamily="Poppins600" color="Neutral0">
-             Upload New Invoice
-            </Text>
-          </TouchableOpacity>
-        </Link>
-      )}
+      <Link
+        href={{
+          pathname: "/uploadYourInvoice",
+          params: { title: "Upload Your Invoice" },
+        }}
+        asChild
+      >
+        <TouchableOpacity style={styles.btn}>
+          <Icon name="renew" size={24} color="DarkText" style={styles.upload} />
+          <Text fontSize={16} fontFamily="Poppins600" color="Neutral0">
+            Upload New Invoice
+          </Text>
+        </TouchableOpacity>
+      </Link>
     </View>
   );
 }

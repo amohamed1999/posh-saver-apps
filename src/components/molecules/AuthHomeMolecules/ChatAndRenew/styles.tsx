@@ -17,11 +17,11 @@ const styles = StyleSheet.create({
     minHeight: moderateScale(56),
     justifyContent: "center",
     borderRadius: moderateScale(8),
-    marginTop:moderateScale(24)
+    marginTop: moderateScale(24),
   },
-  upload:{
-    color:Colors.Neutral0
-  },
+  upload: {
+    color: Colors.Neutral0,
+  },
 });
 
 export default styles;

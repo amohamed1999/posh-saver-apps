@@ -10,7 +10,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     alignItems: "center",
     marginTop: verticalScale(24),
-    marginBottom: verticalScale(21),
+    marginBottom: verticalScale(16),
     width: "100%",
   },
   headerTitle: {
@@ -20,11 +20,13 @@ const styles = StyleSheet.create({
   },
   ArrowIcon: {
     borderRadius: moderateScale(50),
-    backgroundColor: Colors.Gold,
+    backgroundColor: Colors.Neutral100,
     width: moderateScale(40),
     height: moderateScale(40),
     justifyContent: "center",
     alignItems: "center",
+    borderWidth: moderateScale(1),
+    borderColor: Colors.Neutral300,
   },
 });
 

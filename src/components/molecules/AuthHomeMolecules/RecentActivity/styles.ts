@@ -8,15 +8,15 @@ const styles = StyleSheet.create({
     marginTop: Spacing.x6,
     paddingHorizontal: Metrics.generalSpacingValue,
   },
-  RecentInvoices:{
-    flexDirection:"row",
-    justifyContent:"space-between",
-    alignItems:"center",
-    flex:1
-  },
-see:{
-   textDecorationLine:"underline"
-  },
+  RecentInvoices: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    flex: 1,
+  },
+  see: {
+    textDecorationLine: "underline",
+  },
 });
 
 export default styles;

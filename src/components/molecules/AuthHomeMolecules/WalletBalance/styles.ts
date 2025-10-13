@@ -9,13 +9,13 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: Spacing.x8,
-    paddingTop:24,
+    paddingTop: moderateScale(24),
   },
-  walletcontent:{
-    flexDirection:"row",
-    alignItems:"center",
-    justifyContent:"space-between",
-    width:"100%"
+  walletcontent: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    width: "100%",
   },
   currencyToggleBtn: {
     flexDirection: "row",
@@ -27,11 +27,11 @@ const styles = StyleSheet.create({
     gap: Spacing.x8,
     borderRadius: moderateScale(100),
   },
-  
+
   arrow: {
     transform: [{ rotate: "-90deg" }],
   },
- 
+
   bottomSheetItemsContainer: {
     paddingHorizontal: Spacing.x5,
     paddingVertical: Spacing.x3,
@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: Colors.Neutral300,
     borderRadius: moderateScale(100),
-    backgroundColor:Colors.Neutral300
+    backgroundColor: Colors.Neutral300,
   },
   slectedCurrency: {
     color: Colors.Neutral0,
