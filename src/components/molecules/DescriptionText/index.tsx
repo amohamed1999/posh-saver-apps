@@ -19,10 +19,10 @@ function DescriptionText({ data }: { data: DescriptionData }) {
           <CollapsibleView
             title={text?.mainTitle}
             index={index + 1}
-            titleColor="Gold"
+            titleColor="Dark100"
           >
             <View style={styles.descriptionContainer}>
-              <Text>{text?.title}</Text>
+              <Text color="Dark300" fontFamily="Poppins400" fontSize={14} lineHeight={21}>{text?.title}</Text>
             </View>
           </CollapsibleView>
         )

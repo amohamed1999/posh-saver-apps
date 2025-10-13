@@ -411,3 +411,28 @@ export const FAQS = {
     },
   ],
 };
+
+export const FAQSData= {
+  mainHeader: "FAQs",
+  description: [
+    {
+      mainTitle: "How do I become a member?",
+      title:
+        'Please follow the steps below to apply for membership.\r\n\r\nGo to "Types of Membership" to see the different types of membership available\r\n\r\nDecide what type of membership is best for you \r\n\r\nChoose the card that best suits your travel needs and budget \r\n\r\nOnce decide, go to "Become a Member" on the website to apply \r\n\r\nComplete the online form including the invitation code if you have one \r\n\r\nMake payment online You will receive your digital membership package via email. \r\n\r\nYou can also download our app by searching for GTO Members on the App store. \r\n\r\nWelcome to GTO membership, you can now start to enjoy your benefits',
+    },
+    {
+      mainTitle: "How do I decide which membership is most suitable for me?",
+      title:
+        'There are 3 types of membership, Discount, Luxury Concierge and Discount and Luxury Concierge Card. Please follow below 3 steps to choose best suited card:\r\n\r\nGo to "Types of Membership" to see the different types of membership available\r\n\r\nDecide what type of membership is best for you\r\n\r\nChoose the card that best suits your travel needs and budget',
+    },
+    {
+      mainTitle: "How do I pay for my membership fee?",
+      title:
+        'Go to the "Become a Member" section, choose the type of membership best suited for you, complete the registration and make payment. We accept payment via credit card, American Express and PayPal.',
+    },
+    {
+      mainTitle: "Is there a physical card?",
+      title: "No, it is a digital card only.",
+    },
+  ],
+};
