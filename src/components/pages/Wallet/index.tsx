@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useSelector } from "react-redux";
 import { RootState } from "@/redux";
 import { useGetCustomersQuery } from "@/apis/services/customers";
-import WalletTransactionCard from "@/components/molecules/WalletTransactionCard";
+import WalletTransactionCard from "@/components/molecules/WalletTransactionCardPosh";
 import WalletBalance from "@/components/molecules/AuthHomeMolecules/WalletBalance";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import styles from "./styles";

@@ -6,15 +6,11 @@ import Status from "@/components/atoms/StatusChip";
 import styles from "./styles";
 
 function WalletTransactionCard({
-  service,
   quotationId,
   date,
   amount,
   currency,
   isActive,
-  used,
-  remaining,
-  type,
 }: {
   service: string;
   quotationId: string;
