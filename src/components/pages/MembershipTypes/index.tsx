@@ -1,5 +1,5 @@
 import ScreenWrapper from "@/components/templates/ScreenWrapper";
-import MembershipsList from "@/components/molecules/MembershipsList";
+import MembershipsList from "@/components/molecules/MembershipsListPosh";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import styles from "./styles";
 

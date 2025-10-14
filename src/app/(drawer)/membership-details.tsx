@@ -1,3 +1,3 @@
-import MembershipTypesPage from "@/components/pages/MembershipDetails";
+import MembershipTypesPage from "@/components/pages/MembershipDetailsPosh";
 
 export default MembershipTypesPage;

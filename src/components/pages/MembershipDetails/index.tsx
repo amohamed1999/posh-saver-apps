@@ -1,5 +1,5 @@
 import ScreenWrapper from "@/components/templates/ScreenWrapper";
-import MembershipSelectListTable from "@/components/molecules/MembershipSelectListTable";
+import MembershipSelectListTable from "@/components/molecules/MembershipSelectListTablePosh";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import { useLocalSearchParams } from "expo-router";
 import styles from "./styles";
