@@ -219,28 +219,49 @@ export const TERMS_AND_CONDITIONS_Data = {
   mainHeader: "Terms & Conditions",
   description: [
     {
-      title:
-        "1. Hotel discounts are applied to the prices displayed on the websites booking.com and expedia.com. This excludes booking.com partner offers that are payable in advance.",
+      title: `Posh Saver T&C:
+Membership is strictly by invitation only, provided via partners such as mobile providers, banks, or payment card issuers.
+Shopping or dining invoices must be submitted via WhatsApp to the designated number (+44 7939 999882) during the period of your membership eligibility. Your earned credit will be calculated and transferred to your Posh Saver wallet by the 15th of the following month.`,
     },
     {
-      title:
-        "2. Kudos Points for flights are calculated against the pricing stated on the official website of each airline.",
+      title: `Wallet credit may be redeemed globally across eligible categories, including but not limited to: 25% credit redemption for refundable hotels, attractions, activities, theme parks, musicals, experiences and 10% credit redemption for flights, trains, cruises, ferries, sport tickets
+
+All wallet credit will require at least 14 days’ notice to redeem which is done via the GTO Team in accordance to the GTO T&C found on: https://gtomembers.com/terms-conditions
+
+Wallet credit can be redeemed alongside the GTO standard discount but not in conjunction of any other promotional discount or credit type. The credit will first be deducted from the total amount then the discount will be applied. E.g Hotel value of £1,000, 25% Posh Saver credit redeemed leaving £750 where the standard discount (i.e 10%) will be applied meaning a remaining £675 will need to be paid.
+
+Members can earn up to 25% credit back on qualifying invoices, depending on membership tier. Credit limits vary by tier—for example:`,
     },
     {
-      title:
-        "3. Kudos points for flights will be added to members’ wallets within 60 days of us receiving the invoice for the flights and associated boarding pass(es).",
+      title: `Blue £1,500 cap
+
+Silver £2,500 cap
+
+Gold £7,500 cap
+
+Platinum £25,000 cap
+
+Black £50,000 cap`,
     },
     {
-      title:
-        "4. Discounts will be given only when we are able to find the product requested by the customer. We can only apply discounts to products we can see/find.",
+      title: `Membership validity is one year from activation. Following expiry, you may renew using a fresh activation code from your sponsor to continue earning credit. If your credit cap is reached before the year ends, your earning ability will pause until renewal. You may reactivate under the same process; new credit is added to your existing wallet balance (e.g. Gold at £7,500 requires new activation code to continue).`,
     },
     {
-      title:
-        "5. Discounts are applied on basic prices EXCLUDING taxes, the customer must pay taxes where applicable, these are not discounted.",
-    },
-    {
-      title:
-        "6. Instant discount applies to hotels, attractions, activities, experiences coaches and ferries. Kudos Points applies to flights, theme parks, musicals, car rental, transfers, trains, cruises and sport tickets.",
+      title: `Credit earning is exclusively available to active members who have registered through invitation and completed the applicable tier enrollment.
+
+Eligible purchases span luxury fashion, high-street retail, dining (Michelin‑star to casual), lifestyle & tech, travel, experiences, supermarkets, toy shops, bookstores, gift-giving and more.
+
+Ineligible expenses include alcohol and tobacco unless a separate invoice is submitted; if included, credit is voided for that invoice.
+
+Wallet credits are non-transferable, unredeemable for cash, non-refundable and can only be used within eligible categories. They remain available until redeemed or forfeited if membership lapses.
+
+Any fraudulent, duplicate, or misleading invoice submissions, item misclassification or attempts to exceed credit limits may lead to rejection, suspension or termination of membership.
+
+Credit eligibility is determined after we receive your valid invoice submission (via WhatsApp in photo or PDF format) and confirm that it meets our requirements (eligible spend, no excluded items, clear formatting). You may be asked to resubmit or provide additional documentation.
+
+If an incorrect amount is credited or a credit needs adjustment, please contact support promptly. We will review and correct any errors according to our credit issuance policy, which may include reversing or topping up credit as appropriate.
+
+Posh Saver may reject invoice submissions if: the image or scan is illegible, blurry, or incomplete; the required invoice information (merchant details, spend amounts, date) is missing or obscured; the invoice includes ineligible items such as alcohol, tobacco, gambling, or adult entertainment; or the invoice is duplicate or previously submitted. `,
     },
   ],
 };
