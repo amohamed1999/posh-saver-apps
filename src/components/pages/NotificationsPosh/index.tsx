@@ -15,7 +15,6 @@ import moment from "moment";
 import { useGetNotificationsQuery } from "@/apis/services/notifications";
 import Colors from "@/constants/Colors";
 import styles from "./styles";
-import Icon from "@/components/atoms/Icon";
 import { moderateScale } from "@/constants/Metrics";
 
 export default function Notifications() {
