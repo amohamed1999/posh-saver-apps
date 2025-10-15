@@ -52,13 +52,25 @@ const styles = StyleSheet.create({
     paddingHorizontal: moderateScale(21),
     color: Colors.Dark,
   },
+  iconContainer: {
+    width: moderateScale(54),
+    height: moderateScale(54),
+    alignItems: "center",
+    justifyContent: "center",
+    borderWidth: 1,
+    borderColor: Colors.Neutral300,
+    borderRadius: moderateScale(8),
+  },
   nameContainer: {
     flexDirection: "row",
     justifyContent: "space-between",
-    gap: moderateScale(16),
+    gap: moderateScale(8),
   },
   inputWrapper: {
     flex: 1,
+  },
+  EditinputWrapper: {
+    flexDirection: "row",
   },
   inputSearchContainerStyle: {
     width: moderateScale(375),
