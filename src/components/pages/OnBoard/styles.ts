@@ -11,7 +11,6 @@ const styles = StyleSheet.create({
   },
   overlay: {
     ...StyleSheet.absoluteFillObject,
-    opacity: 0.87,
   },
   container: {
     flex: 1,
@@ -19,6 +18,9 @@ const styles = StyleSheet.create({
     alignContent: "center",
     gap: moderateScale(80),
     top: moderateScale(40),
+  },
+  content:{
+    marginTop:16
   },
   flatListItemDescription: {
     marginTop: Spacing.x6,
@@ -65,7 +67,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#F8C471",
   },
   inactiveStep: {
-    backgroundColor: "#5C4000", // Dimmed color (dark brown)
+    backgroundColor: "#5C4000", 
   },
 });
 

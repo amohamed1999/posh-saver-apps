@@ -98,6 +98,7 @@ export default function OnBoarding() {
               {OnboardingTxt[Step]?.txt}
             </Text>
             <Text
+            style={styles.content}
               fontSize={16}
               lineHeight={24}
               color="TextColor"
