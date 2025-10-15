@@ -1,7 +1,6 @@
 import { StyleSheet } from "react-native";
 import Colors from "@/constants/Colors";
 import Metrics from "@/constants/Metrics";
-import Spacing from "@/constants/Spacing";
 
 const styles = StyleSheet.create({
   container: {
