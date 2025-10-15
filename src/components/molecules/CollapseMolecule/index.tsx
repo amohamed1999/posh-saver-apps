@@ -35,7 +35,7 @@ export default function CollapsibleView({
           style={{
             flex: 1,
           }}
-          fontFamily="Poppins600"
+          fontWeight={400}
           fontSize={16}
           lineHeight={24}
           color={titleColor || "White"}

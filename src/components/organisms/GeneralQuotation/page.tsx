@@ -4,7 +4,7 @@ import { usePathname } from "expo-router";
 import { View, ScrollView, Modal, Platform } from "react-native";
 import GlobalStyles from "@/constants/GlobalStyles";
 import Text from "@/components/atoms/Text";
-import CollapsibleView from "@/components/molecules/CollapseMolecule";
+import CollapsibleView from "@/components/molecules/CollapseMoleculePosh";
 import ImgCollection from "@/components/molecules/ImgCollection";
 import Icon from "@/components/atoms/Icon";
 import Colors from "@/constants/Colors";

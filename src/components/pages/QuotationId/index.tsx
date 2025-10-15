@@ -23,7 +23,7 @@ import AccommodationQuotationView from "@/components/organisms/AccommodationQuot
 import FlightQuotationView from "@/components/organisms/FlightQuotation/page";
 import GeneralQuotationView from "@/components/organisms/GeneralQuotation/page";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
-import CollapsibleView from "@/components/molecules/CollapseMolecule";
+import CollapsibleView from "@/components/molecules/CollapseMoleculePosh";
 import Status from "@/components/atoms/StatusChip";
 import HandleErrors from "@/utils/handleErrors";
 import { useFocusEffect } from "@react-navigation/native";

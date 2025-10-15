@@ -4,13 +4,11 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: Colors.Neutral0,
+    backgroundColor: Colors.BrandBlue,
     borderRadius: moderateScale(18),
     borderWidth: 1,
     paddingHorizontal: moderateScale(10),
     paddingVertical: moderateScale(16),
-    borderColor:Colors.Neutral300,
-    marginBottom:moderateScale(8)
   },
   header: {
     display: "flex",

@@ -3,7 +3,7 @@ import { View, ScrollView } from "react-native";
 import GlobalStyles from "@/constants/GlobalStyles";
 import { usePathname } from "expo-router";
 import Text from "@/components/atoms/Text";
-import CollapsibleView from "@/components/molecules/CollapseMolecule";
+import CollapsibleView from "@/components/molecules/CollapseMoleculePosh";
 import styles from "./styles";
 import { AccommodationQuotation } from "../../../apis/types/accommodationQuotation";
 
