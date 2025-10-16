@@ -343,7 +343,7 @@ export default function ProfileLayout() {
       />
 
       <Tabs.Screen
-        name="profile-details"
+        name="profile-details/index"
         initialParams={{
           title: "Account Details",
           isHidden: true,
@@ -352,6 +352,18 @@ export default function ProfileLayout() {
           headerShown: false,
         }}
       />
+
+      <Tabs.Screen
+        name="profile-details/Update-Email-Address"
+        initialParams={{
+          title: "Update Email Address",
+          isHidden: true,
+        }}
+        options={{
+          headerShown: false,
+        }}
+      />
+
       <Tabs.Screen
         name="profile-page"
         initialParams={{

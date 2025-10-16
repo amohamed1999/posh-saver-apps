@@ -16,12 +16,12 @@ export default function PureInput({
   editable = true,
   customContainerStyle,
   prefix = (
-    <Ionicons name="search" color={Colors.White} size={moderateScale(24)} />
+    <Ionicons name="search" color={Colors.Dark} size={moderateScale(24)} />
   ),
-  suffix = <Icon name="filter" color={Colors.White} size={moderateScale(24)} />,
+  suffix = <Icon name="filter" color={Colors.Dark} size={moderateScale(24)} />,
   placeholder = i18n.t("DEFAULT_PLACEHOLDER"),
   textContentType,
-  placeholderTextColor = `${Colors.White}8A`,
+  placeholderTextColor = `${Colors.Dark}8A`,
   customInputColorWhenDisabled = Colors.Dark,
   isTextAreaInput = false,
   customInputStyle,

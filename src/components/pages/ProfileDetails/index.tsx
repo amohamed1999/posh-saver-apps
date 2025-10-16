@@ -23,14 +23,10 @@ import Icon from "@/components/atoms/Icon";
 import Button from "@/components/atoms/Button";
 import { useGetAllCountriesQuery } from "@/apis/services/countries";
 import { AllCountriesItem } from "@/apis/types/countries";
-import Text from "@/components/atoms/Text";
-import LoadingComponent from "@/components/atoms/LoadingComponent";
-import BottomSheet from "@/components/organisms/BottomSheet";
-import PureInput from "@/components/atoms/PureInput";
+
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import styles from "./styles";
-import TextLink from "@/components/molecules/TextLink";
-import Spacing from "@/constants/Spacing";
+
 import { Link } from "expo-router";
 
 export default function ProfileDetails() {
@@ -475,10 +471,16 @@ export default function ProfileDetails() {
                 style={styles.placeholderStyle}
               />
             </View>
-
-            <View style={styles.iconContainer}>
-              <Icon name="profile" color={Colors.Dark300} size={24} />
-            </View>
+            <Link
+              href={
+                "/profile/profile-details/Update-Email-Address" as Href<string>
+              }
+              asChild
+            >
+              <TouchableOpacity style={styles.iconContainer}>
+                <Icon name="profile" color={Colors.Dark300} size={24} />
+              </TouchableOpacity>
+            </Link>
           </View>
           <View style={{ display: "flex", flexDirection: "row", gap: 16 }}>
             <View style={{ width: "30%" }}>
@@ -552,7 +554,9 @@ export default function ProfileDetails() {
               />
             </View>
             <Link
-              href={"/profile-details/UpdateEmailAddress" as Href<string>}
+              href={
+                "/profile/profile-details/Update-Email-Address" as Href<string>
+              }
               asChild
             >
               <TouchableOpacity style={styles.iconContainer}>
