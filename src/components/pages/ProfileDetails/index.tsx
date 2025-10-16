@@ -67,6 +67,7 @@ export default function ProfileDetails() {
   }, [userData, isEditVisible]);
 
   const onSubmit = (data: any) => {
+    console.log(data);
     if (userData?.results[0].id) {
       const customerData: Partial<
         Omit<Customer, "created_on" | "modified_on" | "id" | "notes" | "status">
@@ -199,7 +200,7 @@ export default function ProfileDetails() {
   //           render={({ field: { onChange, onBlur, value }, fieldState }) => (
   //             <PureInput
   //               prefix={<Icon name="phone" color={Colors.White} size={15} />}
-  //               onChangeText={onChange}
+  //               onChangeText={ }
   //               onBlur={onBlur}
   //               value={
   //                 !Number.isNaN(Number(String(value).split(" ").join("")))

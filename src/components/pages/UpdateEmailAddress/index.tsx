@@ -5,20 +5,46 @@ import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import styles from "./styles";
 import ControllableInput from "@/components/molecules/ControllableInput";
 import Colors from "@/constants/Colors";
-import Icon from "@/components/atoms/Icon";
 import { useForm } from "react-hook-form";
-import { useGetCustomersQuery } from "@/apis/services/customers";
+import {
+  useGetCustomersQuery,
+  useUpdateCustomerMutation,
+} from "@/apis/services/customers";
 import Text from "@/components/atoms/Text";
 import Button from "@/components/atoms/Button";
+import Toast from "react-native-toast-message";
+import HandleErrors from "@/utils/handleErrors";
+import { router } from "expo-router";
 
 const UpdateEmailAddress = () => {
   const { data: userData, isLoading: isUpdateCustomerLoading } =
     useGetCustomersQuery({ page_size: 1 });
+  const [updateCustomer] = useUpdateCustomerMutation();
 
   const { control, setValue, handleSubmit } = useForm();
   useEffect(() => {
     setValue("email", userData?.results?.[0]?.email);
   }, []);
+  const onSubmit = (data: any) => {
+    if (data.email === data.NewEmail) {
+      Toast.show({
+        type: "error",
+        text1: `Please change the email`,
+      });
+    } else {
+      const customerData = { email: data.NewEmail };
+      updateCustomer([String(userData?.results[0].id), customerData])
+        .unwrap()
+        .then(() => {
+          Toast.show({
+            type: "success",
+            text1: `Your data has been updated successfully!`,
+          });
+          router.replace("/profile/profile-details");
+        })
+        .catch(HandleErrors);
+    }
+  };
 
   return (
     <ScreenWrapper>
@@ -72,8 +98,9 @@ const UpdateEmailAddress = () => {
               <ControllableInput
                 control={control}
                 prefix={null}
-                name="Nemail"
-                editable={false}
+                name="NewEmail"
+                // onChangeText={onchange}
+                // editable={false}
                 rules={{
                   validate: (value) =>
                     /(?:[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*|"(?:[\x01-\x08\x0b\x0c\x0e-\x1f\x21\x23-\x5b\x5d-\x7f]|\\[\x01-\x09\x0b\x0c\x0e-\x7f])*")@(?:(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?|\[(?:(?:(2(5[0-5]|[0-4][0-9])|1[0-9][0-9]|[1-9]?[0-9]))\.){3}(?:(2(5[0-5]|[0-4][0-9])|1[0-9][0-9]|[1-9]?[0-9])|[a-z0-9-]*[a-z0-9]:(?:[\x01-\x08\x0b\x0c\x0e-\x1f\x21-\x5a\x53-\x7f]|\\[\x01-\x09\x0b\x0c\x0e-\x7f])+)\])/.test(
@@ -94,8 +121,8 @@ const UpdateEmailAddress = () => {
           </View>
 
           <Button
-            title="Save changes"
-            // onPress={handleSubmit(onSubmit)}
+            title="Send verification code"
+            onPress={handleSubmit(onSubmit)}
             lineHeight={19}
             color="White"
           />
