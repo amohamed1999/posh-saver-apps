@@ -57,7 +57,7 @@ function OTP() {
           lineHeight={51}
           fontFamily="BigShoulders_600SemiBold"
         >
-          Verify Your
+          Verify Your{" "}
           <Text
             color="Secondary500"
             fontSize={34}
@@ -98,9 +98,7 @@ function OTP() {
       <Button
         onPress={handleSubmit(onSubmit)}
         lineHeight={19}
-        backgroundColor="Primary300"
         title="Verify"
-        color={!isValid || !isDirty ? "Dark" : "White"}
         disabled={!isValid || !isDirty}
       />
       <Text
