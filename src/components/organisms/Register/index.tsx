@@ -77,14 +77,14 @@ function Register() {
             color="Dark"
             fontSize={34}
             lineHeight={51}
-            fontFamily="BigShouldersDisplay_600SemiBold"
+            fontFamily="BigShoulders_600SemiBold"
           >
             Sign up to{" "}
             <Text
               color="Secondary500"
               fontSize={34}
               lineHeight={51}
-              fontFamily="BigShouldersDisplay_600SemiBold"
+              fontFamily="BigShoulders_600SemiBold"
             >
               Posh Saver
             </Text>

@@ -12,6 +12,9 @@ const styles = StyleSheet.create({
   overlay: {
     ...StyleSheet.absoluteFillObject,
   },
+  customContainerStyle: {
+    backgroundColor: Colors.DarkGreenOverlay,
+  },
   container: {
     flex: 1,
     position: "relative",
@@ -19,8 +22,8 @@ const styles = StyleSheet.create({
     gap: moderateScale(80),
     top: moderateScale(40),
   },
-  content:{
-    marginTop:16
+  content: {
+    marginTop: 16,
   },
   flatListItemDescription: {
     marginTop: Spacing.x6,
@@ -67,7 +70,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#F8C471",
   },
   inactiveStep: {
-    backgroundColor: "#5C4000", 
+    backgroundColor: "#5C4000",
   },
 });
 

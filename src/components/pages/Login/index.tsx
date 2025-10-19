@@ -9,7 +9,6 @@ import HandleErrors from "@/utils/handleErrors";
 import { isValidPhoneNumber } from "react-phone-number-input";
 import ControllableInput from "@/components/molecules/ControllableInput";
 import Colors from "@/constants/Colors";
-import PageLogo from "@/components/molecules/PageLogo";
 import styles from "./styles";
 
 export default function LoginPage() {
@@ -35,38 +34,40 @@ export default function LoginPage() {
   return (
     <ScreenWrapper customStyle={styles.container}>
       <View style={styles.loginContainer}>
-        <Text
-          color="Dark"
-          fontSize={34}
-          lineHeight={51}
-          fontFamily="BigShouldersDisplay_600SemiBold"
-        >
-          Login to{" "}
+        <View style={styles.titleContainer}>
           <Text
-            color="Secondary500"
+            color="Dark"
             fontSize={34}
             lineHeight={51}
-            fontFamily="BigShouldersDisplay_600SemiBold"
+            fontFamily="BigShoulders_600SemiBold"
           >
-            Posh Saver
+            Login to{" "}
+            <Text
+              color="Secondary500"
+              fontSize={34}
+              lineHeight={51}
+              fontFamily="BigShoulders_600SemiBold"
+            >
+              Posh Saver
+            </Text>
           </Text>
-        </Text>
-        <Text
-          fontSize={14}
-          lineHeight={21}
-          style={styles.pageTitle}
-          color="Dark200"
-        >
-          Enter your email to get started.
-        </Text>
+          <Text
+            fontSize={14}
+            lineHeight={21}
+            style={styles.pageTitle}
+            color="Dark200"
+            fontFamily="Poppins300"
+          >
+            Enter your email to get started.
+          </Text>
+        </View>
 
         <ControllableInput
           customContainerStyle={styles.inputContainer}
           name="emailOrPhone"
           control={control}
           placeholder="Enter Your Email"
-          placeholderTextColor={Colors.placeholderColor}
-          customInputStyle={styles.inputColor}
+          placeholderTextColor={Colors.Dark300}
           isPlaceholderDotsHidden
           suffix={null}
           prefix={null}
@@ -89,9 +90,7 @@ export default function LoginPage() {
         <Button
           onPress={handleSubmit(onSubmit)}
           lineHeight={19}
-          backgroundColor="#102925"
           i18nKey="Send OTP"
-          color={!isValid || !isDirty ? "Dark" : "White"}
           disabled={!isValid || !isDirty}
         />
 
@@ -101,8 +100,9 @@ export default function LoginPage() {
             lineHeight={21}
             style={styles.pageTitle}
             color="Dark200"
+            fontFamily="Poppins300"
           >
-            Don't have an account?
+            Don't have an account?{" "}
           </Text>
           <Link href="/auth/register" asChild>
             <Text

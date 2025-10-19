@@ -85,7 +85,7 @@ const Colors = {
   chatText: ChatColorMode === "light" ? "#4f5054" : "#bfc4c9",
   DarkBlue: "#070123",
   DarkText: "#111F1A",
-  DarkGreen: "#102925E5",
+  DarkGreenOverlay: "#102925E5",
   LightGold2: "#CBB58A",
   EnumMembershipColors,
 };

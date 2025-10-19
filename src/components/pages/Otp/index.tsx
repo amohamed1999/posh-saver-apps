@@ -55,14 +55,14 @@ function OTP() {
           color="Dark"
           fontSize={34}
           lineHeight={51}
-          fontFamily="BigShouldersDisplay_600SemiBold"
+          fontFamily="BigShoulders_600SemiBold"
         >
           Verify Your
           <Text
             color="Secondary500"
             fontSize={34}
             lineHeight={51}
-            fontFamily="BigShouldersDisplay_600SemiBold"
+            fontFamily="BigShoulders_600SemiBold"
           >
             Email
           </Text>
@@ -98,7 +98,7 @@ function OTP() {
       <Button
         onPress={handleSubmit(onSubmit)}
         lineHeight={19}
-        backgroundColor="#102925"
+        backgroundColor="Primary300"
         title="Verify"
         color={!isValid || !isDirty ? "Dark" : "White"}
         disabled={!isValid || !isDirty}

@@ -22,9 +22,8 @@ const styles = StyleSheet.create({
   otpTextInputStyle: {
     borderWidth: 2,
     borderRadius: Spacing.x2,
-    // fontSize: 10,
     borderBottomWidth: 1,
-    color: "DarkGreen",
+    color: "Primary300",
     fontFamily: "playfair",
   },
   labelContainer: {
