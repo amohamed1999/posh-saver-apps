@@ -11,7 +11,9 @@ const styles = StyleSheet.create({
   },
   overlay: {
     ...StyleSheet.absoluteFillObject,
-    opacity: 0.87,
+  },
+  customContainerStyle: {
+    backgroundColor: Colors.DarkGreenOverlay,
   },
   container: {
     flex: 1,
@@ -19,6 +21,9 @@ const styles = StyleSheet.create({
     alignContent: "center",
     gap: moderateScale(80),
     top: moderateScale(40),
+  },
+  content: {
+    marginTop: 16,
   },
   flatListItemDescription: {
     marginTop: Spacing.x6,
@@ -55,16 +60,17 @@ const styles = StyleSheet.create({
   },
   loginBtn: {
     flex: 1,
+    backgroundColor: Colors.Secondary300,
   },
-  TitleTxt: {
-    width: "90%",
-    marginBottom: Spacing.x5,
+  facebtn: {
+    backgroundColor: Colors.Secondary300,
+    borderRadius: 28,
   },
   activeStep: {
     backgroundColor: "#F8C471",
   },
   inactiveStep: {
-    backgroundColor: "#5C4000", // Dimmed color (dark brown)
+    backgroundColor: "#5C4000",
   },
 });
 

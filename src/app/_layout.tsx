@@ -33,12 +33,12 @@ function RootLayout() {
     return null;
   }
   const selectedTheme = DefaultTheme;
-  selectedTheme.colors.background = Colors.DarkBlue;
+  selectedTheme.colors.background = Colors.Primary300;
 
   return (
     <Provider store={store}>
       <SafeAreaProvider
-        style={{ paddingTop: insets.top, backgroundColor: Colors.DarkBlue }}
+        style={{ paddingTop: insets.top, backgroundColor: Colors.Primary300 }}
       >
         <ThemeProvider value={selectedTheme}>
           <StatusBar barStyle="light-content" />

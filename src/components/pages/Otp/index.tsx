@@ -18,7 +18,8 @@ function OTP() {
   const router = useRouter();
   const route = useRoute<any>();
   const { userLoginEmailOrPhone } = route.params;
-  const { control, handleSubmit } = useForm();
+  const { control, handleSubmit, formState } = useForm();
+  const { isValid, isDirty } = formState;
   const [customerLogin] = useCustomerLoginMutation();
 
   const onSubmit = (data: any) => {
@@ -48,17 +49,25 @@ function OTP() {
       <View style={styles.backBtn}>
         <PageTitleHeader showSecondaryHeader />
       </View>
-      <PageLogo />
+
       <View style={styles.TextContainer}>
         <Text
-          color="White"
+          color="Dark"
           fontSize={34}
           lineHeight={51}
-          fontFamily="playfair600"
+          fontFamily="BigShoulders_600SemiBold"
         >
-          Verify Your Email
+          Verify Your
+          <Text
+            color="Secondary500"
+            fontSize={34}
+            lineHeight={51}
+            fontFamily="BigShoulders_600SemiBold"
+          >
+            Email
+          </Text>
         </Text>
-        <Text fontSize={14} color="White">
+        <Text fontSize={14} lineHeight={21} color="Dark200">
           we sent code to {userLoginEmailOrPhone}
         </Text>
       </View>
@@ -71,8 +80,8 @@ function OTP() {
           <OTPTextInput
             inputCellLength={1}
             inputCount={4}
-            tintColor={Colors.Gold}
-            offTintColor={Colors.otpBorderColor}
+            tintColor={Colors.Primary300}
+            offTintColor={Colors.Neutral300}
             containerStyle={styles.otpContainer}
             textInputStyle={styles.otpTextInputStyle}
             defaultValue={value}
@@ -86,10 +95,27 @@ function OTP() {
         )}
       />
 
-      <Button onPress={handleSubmit(onSubmit)} title="Verify" lineHeight={19} />
-      <Text fontSize={12} style={styles.verificationCode}>
+      <Button
+        onPress={handleSubmit(onSubmit)}
+        lineHeight={19}
+        backgroundColor="Primary300"
+        title="Verify"
+        color={!isValid || !isDirty ? "Dark" : "White"}
+        disabled={!isValid || !isDirty}
+      />
+      <Text
+        fontSize={14}
+        fontFamily="Poppins300"
+        lineHeight={21}
+        style={styles.verificationCode}
+      >
         Didn’t receive ?
-        <Text fontSize={12} style={styles.resendText}>
+        <Text
+          fontSize={14}
+          lineHeight={21}
+          fontFamily="Poppins600"
+          style={styles.resendText}
+        >
           {" "}
           Re-send code
         </Text>
