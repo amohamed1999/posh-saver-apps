@@ -13,7 +13,7 @@ function TextLink({
   color: keyof typeof Colors;
   text: string;
   spaceTop?: DimensionValue;
-  href: Href<string>;
+  href: Href;
   customStyle?: TextStyle;
 }) {
   const linkStyle: TextStyle = {

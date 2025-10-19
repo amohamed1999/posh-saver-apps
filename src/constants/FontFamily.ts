@@ -10,10 +10,10 @@ const FontFamily = {
   Poppins600: "Poppins_600SemiBold",
   Poppins700: "Poppins_700Bold",
 
-  BigShouldersDisplay_400Regular: "BigShouldersDisplay_400Regular",
-  BigShouldersDisplay_500Medium: "BigShouldersDisplay_500Medium",
-  BigShouldersDisplay_600SemiBold: "BigShouldersDisplay_600SemiBold",
-  BigShouldersDisplay_700Bold: "BigShouldersDisplay_700Bold",
+  BigShoulders_400Regular: "BigShoulders_400Regular",
+  BigShoulders_500Medium: "BigShoulders_500Medium",
+  BigShoulders_600SemiBold: "BigShoulders_600SemiBold",
+  BigShoulders_700Bold: "BigShoulders_700Bold",
 
   playfair400: "playfair400",
   playfair600: "playfair600",
