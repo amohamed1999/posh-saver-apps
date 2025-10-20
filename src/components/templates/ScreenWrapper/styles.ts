@@ -1,16 +1,15 @@
 import { StyleSheet } from "react-native";
 import Colors from "@/constants/Colors";
-import Metrics from "@/constants/Metrics";
-import Spacing from "@/constants/Spacing";
+import Metrics, { moderateScale } from "@/constants/Metrics";
 
 const styles = StyleSheet.create({
-  container: {
+  innerConatiner: {
     flex: 1,
     justifyContent: "space-between",
-    paddingHorizontal: Metrics.generalSpacingValue,
+    paddingHorizontal: moderateScale(16),
     width: Metrics.screenWidth,
   },
-  innerConatiner: {
+  conatiner: {
     backgroundColor: Colors.Neutral100,
     flex: 1,
   },

@@ -8,6 +8,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 export default function ScreenWrapper({
   children,
   hasVerticalSpaceBetween,
+  customContainerStyle,
   customStyle,
   hasNoHorizontalSpacing = false,
   hasNoKeyboardVerticalOffset = false,
@@ -18,7 +19,7 @@ export default function ScreenWrapper({
   };
 
   const allContainerStyle = [
-    styles.container,
+    styles.innerConatiner,
     hasNoHorizontalSpacing && styles.paddingHorizontal0,
     extraStyle,
     customStyle,
@@ -27,7 +28,7 @@ export default function ScreenWrapper({
   const MainContentMarkup = <View style={allContainerStyle}>{children}</View>;
 
   return (
-    <SafeAreaView style={styles.innerConatiner} edges={[]}>
+    <SafeAreaView style={[styles.conatiner, customContainerStyle]} edges={[]}>
       {Platform.OS === "ios" ? (
         <KeyboardAvoidingView
           style={GlobalStyles.fullSize}

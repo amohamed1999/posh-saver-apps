@@ -18,7 +18,7 @@ export default function Button({
   title,
   i18nKey,
   onPress,
-  color = "Dark",
+  color = "White",
   backgroundColor = Colors.Primary300,
   borderColor = Colors.Primary300,
   disabled = false,
@@ -36,12 +36,12 @@ export default function Button({
   lineHeight,
 }: ButtonProps) {
   const customStyle: ViewStyle = {
-    backgroundColor: disabled ? Colors.Brown : backgroundColor,
     borderColor,
-    borderWidth: borderColor ? 1 : 0,
+    borderWidth: disabled ? 0 : borderColor ? 1 : 0,
+    backgroundColor: disabled ? Colors.Neutral500 : backgroundColor,
     height: btnHeight,
     flex: isFullWidth ? 1 : undefined,
-    borderRadius: 28,
+    borderRadius: 8,
     ...buttonCustomStyle,
   };
 
@@ -72,7 +72,7 @@ export default function Button({
               i18nKey={i18nKey}
               fontFamily={fontFamily}
               fontSize={fontSize}
-              color={color}
+              color={disabled ? "Dark300" : color}
               lineHeight={lineHeight}
             >
               {title}

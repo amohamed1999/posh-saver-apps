@@ -72,6 +72,7 @@ const Colors = {
   DarkBrown: "#19150B",
   LightGold: "#D4A7421A",
   SoftWhite: "#FFFFFF66",
+  TextColor: "#F9F9F9",
   otpBorderColor: "#FFFFFF33",
   placeholderColor: "#5F5F5F",
   registerBorderColor: "#5B5B5B",
@@ -84,6 +85,7 @@ const Colors = {
   chatText: ChatColorMode === "light" ? "#4f5054" : "#bfc4c9",
   DarkBlue: "#070123",
   DarkText: "#111F1A",
+  DarkGreenOverlay: "#102925E5",
   LightGold2: "#CBB58A",
   EnumMembershipColors,
 };

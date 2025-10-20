@@ -99,7 +99,7 @@ export default function PureInput({
   );
 
   return (
-    <View style={styles.spaceBottom}>
+    <View>
       {LabelMarkup}
 
       <View pointerEvents={pointerEventValue} style={inputContainerStyles}>

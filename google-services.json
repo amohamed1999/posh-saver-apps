@@ -2,9 +2,28 @@
   "project_info": {
     "project_number": "655580508442",
     "project_id": "gto-members-ebcd2",
-    "storage_bucket": "gto-members-ebcd2.appspot.com"
+    "storage_bucket": "gto-members-ebcd2.firebasestorage.app"
   },
   "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655580508442:android:0484cc98a0dcdb1f61fca3",
+        "android_client_info": {
+          "package_name": "com.gtomembers.poshsaver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr4cNGQavnXgaLltSKyuyv4rHdmKxXibI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
     {
       "client_info": {
         "mobilesdk_app_id": "1:655580508442:android:230a997c20428b8961fca3",

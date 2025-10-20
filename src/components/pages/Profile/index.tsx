@@ -70,7 +70,7 @@ export default function ProfileDetails() {
             </LinearGradient>
           </View>
         </View>
-        <Link href={"/profile/profile-details" as Href<string>} asChild>
+        <Link href={"/profile/profile-details" as Href} asChild>
           <TouchableOpacity style={styles.circleeditContainer}>
             <Icon name="edit-outline" size={20} color={Colors.BrandBlue} />
           </TouchableOpacity>
@@ -79,7 +79,7 @@ export default function ProfileDetails() {
       <ScrollView>
         {ListItems.map((item, index) => (
           <View key={index} style={styles.fullWidthContainer}>
-            <Link href={item?.href as Href<string>} asChild>
+            <Link href={item?.href as Href} asChild>
               <TouchableOpacity
                 activeOpacity={0.7}
                 style={styles.listitem}
