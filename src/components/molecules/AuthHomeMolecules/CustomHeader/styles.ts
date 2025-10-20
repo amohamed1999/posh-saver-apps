@@ -49,7 +49,12 @@ const styles = StyleSheet.create({
   },
   icons:{
     flexDirection:"row",
-    gap:8
+    gap:moderateScale(8),
+  },
+  bellIcon:{
+    borderWidth:1,
+    borderColor:Colors.Neutral300,
+    backgroundColor:Colors.Neutral200
   },
   notificationBtn: {
     width: horizontalScale(40),

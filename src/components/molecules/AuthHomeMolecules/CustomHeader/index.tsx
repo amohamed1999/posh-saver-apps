@@ -53,7 +53,9 @@ export default function CustomHeader() {
           style={styles.notificationBtn}
           asChild
         >
-          <TouchableOpacity>
+          <TouchableOpacity
+          style={styles.bellIcon}
+          >
             <Icon name="bell" size={24} />
           </TouchableOpacity>
         </Link>
@@ -63,7 +65,9 @@ export default function CustomHeader() {
           style={styles.notificationBtn}
           asChild
         >
-          <TouchableOpacity>
+          <TouchableOpacity
+          style={styles.bellIcon}
+          >
             <Icon name="bell" size={24} />
           </TouchableOpacity>
         </Link>
