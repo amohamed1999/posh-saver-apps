@@ -19,13 +19,15 @@ const styles = StyleSheet.create({
   },
   currencyToggleBtn: {
     flexDirection: "row",
-    backgroundColor: Colors.Neutral100,
+    backgroundColor: Colors.Neutral200,
     paddingHorizontal: Spacing.x2,
     paddingVertical: Spacing.x1,
     alignItems: "center",
     justifyContent: "center",
     gap: Spacing.x8,
     borderRadius: moderateScale(100),
+    borderColor:Colors.Neutral300,
+    borderWidth:1
   },
 
   arrow: {

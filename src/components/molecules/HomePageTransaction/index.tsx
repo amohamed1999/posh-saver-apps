@@ -31,16 +31,16 @@ function HomePageTransaction({
 }) {
   return (
     <View style={styles.cardContainer}>
-      <View style={GlobalStyles.rowJustifyBetween}>
+        <View style={styles.rowContainer}>
         <Text color="Dark100" fontFamily="Poppins600" fontSize={16}>nooon</Text>
         <Status
           state={isActive ? "success" : "danger"}
           text={isActive ? "Active" : "Inactive"}
-          size="small"
+          size="large"
         />
       </View>
 
-      <View style={GlobalStyles.rowJustifyBetween}>
+      <View style={styles.rowContainer}>
          <Text fontFamily="Poppins400" fontSize={12} lineHeight={18} color="Secondary600">
           {dayjs().fromNow()}
         </Text>

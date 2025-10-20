@@ -12,8 +12,10 @@ import dayjs from "dayjs";
 import styles from "./styles";
 import Button from "@/components/atoms/Button";
 import { moderateScale } from "@/constants/Metrics";
+import { useRouter } from "expo-router";
 
 export default function ChatAndRenew() {
+  const router = useRouter();
   const { data: userData } = useGetCustomersQuery({ page_size: 1 });
   const [renewCard] = useRenewCustomerCardMutation();
   const cardId = userData?.results?.[0]?.cards?.[0]?.id;
@@ -35,15 +37,22 @@ export default function ChatAndRenew() {
 
   return (
     <View style={styles.container}>
-      <Link
-        href={{
-          pathname: "/uploadYourInvoice",
-          params: { title: "Upload Your Invoice" },
-        }}
-        asChild
-      >
-        <Button title="Upload New Invoice" color="Neutral0" IconName="renew" iconSize={24} fontFamily="Poppins600" fontSize={moderateScale(16)} textCustomStyle={styles.textCustomStyle}  />
-      </Link>
+
+       <Button
+        title="Upload New Invoice"
+        color="Neutral0"
+        IconName="renew"
+        iconSize={24}
+        fontFamily="Poppins600"
+        fontSize={moderateScale(16)}
+        textCustomStyle={styles.textCustomStyle}
+        onPress={() =>
+          router.push({
+            pathname: "/uploadYourInvoice",
+            params: { title: "Upload Your Invoice" },
+          })
+        }
+      />
     </View>
   );
 }

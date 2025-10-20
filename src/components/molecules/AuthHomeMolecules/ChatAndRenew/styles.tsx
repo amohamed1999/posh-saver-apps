@@ -8,11 +8,13 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     gap: Spacing.x4,
     marginTop: moderateScale(24),
+    width:"100%",
+    backgroundColor:Colors.Primary300,
+    borderRadius:Spacing.x2,
+    justifyContent:"center"
   },
   textCustomStyle:{
     marginLeft:moderateScale(8),
-    flex:1,
-    backgroundColor:Colors.Primary300
   }
 });
 
