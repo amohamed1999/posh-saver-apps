@@ -9,6 +9,11 @@ const styles = StyleSheet.create({
     gap: Spacing.x4,
     marginTop: moderateScale(24),
   },
+  textCustomStyle:{
+    marginLeft:moderateScale(8),
+    flex:1,
+    backgroundColor:Colors.Primary300
+  }
 });
 
 export default styles;

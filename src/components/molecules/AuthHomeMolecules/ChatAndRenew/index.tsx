@@ -42,7 +42,7 @@ export default function ChatAndRenew() {
         }}
         asChild
       >
-        <Button title="Upload New Invoice" color="Neutral0" IconName="renew" backgroundColor="Primary300" iconSize={24} buttonCustomStyle={{flex:1}} fontFamily="Poppins600" fontSize={moderateScale(16)} textCustomStyle={{marginLeft:8}}  />
+        <Button title="Upload New Invoice" color="Neutral0" IconName="renew" iconSize={24} fontFamily="Poppins600" fontSize={moderateScale(16)} textCustomStyle={styles.textCustomStyle}  />
       </Link>
     </View>
   );
