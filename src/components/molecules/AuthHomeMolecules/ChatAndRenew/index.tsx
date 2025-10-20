@@ -10,6 +10,8 @@ import Text from "@/components/atoms/Text";
 import HandleErrors from "@/utils/handleErrors";
 import dayjs from "dayjs";
 import styles from "./styles";
+import Button from "@/components/atoms/Button";
+import { moderateScale } from "@/constants/Metrics";
 
 export default function ChatAndRenew() {
   const { data: userData } = useGetCustomersQuery({ page_size: 1 });
@@ -40,12 +42,7 @@ export default function ChatAndRenew() {
         }}
         asChild
       >
-        <TouchableOpacity style={styles.btn}>
-          <Icon name="renew" size={24} color="DarkText" style={styles.upload} />
-          <Text fontSize={16} fontFamily="Poppins600" color="Neutral0">
-            Upload New Invoice
-          </Text>
-        </TouchableOpacity>
+        <Button title="Upload New Invoice" color="Neutral0" IconName="renew" backgroundColor="Primary300" iconSize={24} buttonCustomStyle={{flex:1}} fontFamily="Poppins600" fontSize={moderateScale(16)} textCustomStyle={{marginLeft:8}}  />
       </Link>
     </View>
   );

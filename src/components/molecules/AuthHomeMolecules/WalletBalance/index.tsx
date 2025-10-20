@@ -52,7 +52,7 @@ function WalletBalance({ userData, currency }: WalletBalanceProps) {
         </TouchableOpacity>
       </View>
 
-      <Text fontSize={48} lineHeight={60} fontWeight="900" color="Primary300">
+      <Text fontSize={48} lineHeight={60} fontFamily="BigShoulders_600SemiBold" color="Primary300">
         {new Intl.NumberFormat("en-US", {
           style: "currency",
           currency,
