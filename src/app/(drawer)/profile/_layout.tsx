@@ -354,7 +354,28 @@ export default function ProfileLayout() {
       />
 
       <Tabs.Screen
+        name="profile-details/Update_Mobile_Number"
+        initialParams={{
+          title: "UpdateMobileNumber",
+          isHidden: true,
+        }}
+        options={{
+          headerShown: false,
+        }}
+      />
+
+      <Tabs.Screen
         name="profile-details/Update-Email-Address"
+        initialParams={{
+          title: "Update Email Address",
+          isHidden: true,
+        }}
+        options={{
+          headerShown: false,
+        }}
+      />
+      <Tabs.Screen
+        name="profile-details/Update-Name"
         initialParams={{
           title: "Update Email Address",
           isHidden: true,

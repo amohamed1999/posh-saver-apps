@@ -67,7 +67,6 @@ export default function ProfileDetails() {
   }, [userData, isEditVisible]);
 
   const onSubmit = (data: any) => {
-    console.log(data);
     if (userData?.results[0].id) {
       const customerData: Partial<
         Omit<Customer, "created_on" | "modified_on" | "id" | "notes" | "status">
@@ -410,42 +409,54 @@ export default function ProfileDetails() {
             )}
           /> */}
           <View style={styles.nameContainer}>
-            <View style={styles.inputWrapper}>
-              <ControllableInput
-                prefix={
-                  <Icon name="profile" color={Colors.Dark300} size={24} />
-                }
-                control={control}
-                name="first_name"
-                rules={{
-                  required: "First Name is required",
-                }}
-                customContainerStyle={styles.inputContainer}
-                placeholder="First Name"
-                style={styles.placeholderStyle}
-                placeholderTextColor={Colors.Dark300}
-                suffix={null}
-                isPlaceholderDotsHidden
-              />
-            </View>
-            <View style={styles.inputWrapper}>
-              <ControllableInput
-                prefix={
-                  <Icon name="profile" color={Colors.Dark300} size={24} />
-                }
-                control={control}
-                name="last_name"
-                rules={{
-                  required: "Last Name is required",
-                }}
-                customContainerStyle={styles.inputContainer}
-                placeholder="Last Name"
-                style={styles.placeholderStyle}
-                placeholderTextColor={Colors.Dark300}
-                suffix={null}
-                isPlaceholderDotsHidden
-              />
-            </View>
+            <Link
+              href={"/profile/profile-details/Update-Name" as Href<string>}
+              asChild
+            >
+              <TouchableOpacity style={styles.inputWrapper}>
+                <ControllableInput
+                  prefix={
+                    <Icon name="profile" color={Colors.Dark300} size={24} />
+                  }
+                  control={control}
+                  name="first_name"
+                  rules={{
+                    required: "First Name is required",
+                  }}
+                  customContainerStyle={styles.inputContainer}
+                  placeholder="First Name"
+                  style={styles.placeholderStyle}
+                  placeholderTextColor={Colors.Dark300}
+                  suffix={null}
+                  editable={false}
+                  isPlaceholderDotsHidden
+                />
+              </TouchableOpacity>
+            </Link>
+            <Link
+              href={"/profile/profile-details/Update-Name" as Href<string>}
+              asChild
+            >
+              <TouchableOpacity style={styles.inputWrapper}>
+                <ControllableInput
+                  prefix={
+                    <Icon name="profile" color={Colors.Dark300} size={24} />
+                  }
+                  editable={false}
+                  control={control}
+                  name="last_name"
+                  rules={{
+                    required: "Last Name is required",
+                  }}
+                  customContainerStyle={styles.inputContainer}
+                  placeholder="Last Name"
+                  style={styles.placeholderStyle}
+                  placeholderTextColor={Colors.Dark300}
+                  suffix={null}
+                  isPlaceholderDotsHidden
+                />
+              </TouchableOpacity>
+            </Link>
           </View>
           <View style={styles.nameContainer}>
             <View style={{ width: "82%" }}>
@@ -484,50 +495,18 @@ export default function ProfileDetails() {
             </Link>
           </View>
           <View style={{ display: "flex", flexDirection: "row", gap: 16 }}>
-            <View style={{ width: "30%" }}>
-              <Controller
+            <View style={{ width: "20%" }}>
+              <ControllableInput
+                prefix={null}
                 control={control}
                 name="mobile_code_char"
-                render={({ field: countryShortName }) => (
-                  <Dropdown
-                    mode="modal"
-                    style={[
-                      styles.inputContainer,
-                      styles.selectInputHeight,
-                      styles.mobileCodeWidth,
-                    ]}
-                    placeholderStyle={[
-                      styles.placeholderStyle,
-                      styles.placeHolderFontSize,
-                    ]}
-                    containerStyle={styles.inputSearchContainerStyle}
-                    selectedTextStyle={[
-                      styles.placeholderStyle,
-                      { fontSize: 12 },
-                    ]}
-                    inputSearchStyle={styles.inputSearchStyle}
-                    data={countriesNamesShort.map((item) => ({
-                      value: item,
-                      label: `${item} +${getCountryCallingCode(item)}`,
-                    }))}
-                    searchPlaceholder="Search Mobile Code"
-                    labelField="label"
-                    valueField="value"
-                    placeholder="Code"
-                    value={countryShortName.value}
-                    onChange={(e) => {
-                      countryShortName.onChange(e.value);
-                      setValue(
-                        "mobile_code_char",
-                        // @ts-ignore
-                        `+${getCountryCallingCode(e.value)}`
-                      );
-                    }}
-                    backgroundColor="transparent"
-                    activeColor={Colors.Gold}
-                    search
-                  />
-                )}
+                editable={false}
+                customContainerStyle={styles.inputContainer}
+                placeholder="Email"
+                placeholderTextColor={Colors.Dark300}
+                suffix={null}
+                isPlaceholderDotsHidden
+                style={styles.placeholderStyle}
               />
             </View>
             <View style={styles.inputWrapper}>
@@ -536,16 +515,6 @@ export default function ProfileDetails() {
                 control={control}
                 editable={false}
                 name="mobile"
-                rules={{
-                  validate: (value) => {
-                    return !isValidPhoneNumber(
-                      countryShortNameWatcher + String(value)
-                    )
-                      ? "Invalid phone number"
-                      : true;
-                  },
-                  required: "Phone Number is required",
-                }}
                 customContainerStyle={styles.inputContainer}
                 style={styles.placeholderStyle}
                 placeholder="Phone Number"
@@ -556,7 +525,7 @@ export default function ProfileDetails() {
             </View>
             <Link
               href={
-                "/profile/profile-details/Update-Email-Address" as Href<string>
+                "/profile/profile-details/Update_Mobile_Number" as Href<string>
               }
               asChild
             >
