@@ -18,13 +18,14 @@ const styles = StyleSheet.create({
     ...GlobalStyles.font400,
   },
   input: {
-    color: Colors.Dark,
+    color: Colors.Dark100,
     flex: 1,
-    fontSize: moderateScale(14),
+    fontSize: moderateScale(16),
     textAlign: I18nManager.isRTL ? "right" : "left",
-    textAlignVertical: "center",
     width: "100%",
-    ...GlobalStyles.font400,
+    fontWeight: 400,
+    fontFamily: "Poppins_400Regular",
+    paddingHorizontal: moderateScale(14),
   },
   inputContainer: {
     alignItems: "center",
@@ -33,10 +34,7 @@ const styles = StyleSheet.create({
     borderRadius: moderateScale(10),
     borderWidth: 1,
     flexDirection: "row",
-    height: Spacing.x14,
-
-    marginTop: Spacing.x1,
-    // paddingHorizontal: Spacing.x4,
+    height: Spacing.x13,
   },
   labelText: {
     color: Colors.Dark,
@@ -45,12 +43,10 @@ const styles = StyleSheet.create({
     ...GlobalStyles.font400,
   },
   spaceAround: { marginHorizontal: Spacing.x1 },
-  spaceBottom: { marginBottom: Spacing.x4 },
   spaceEnd10: { marginEnd: Spacing.x2 },
   textAreaContainer: {
     alignItems: "flex-start",
     height: verticalScale(140),
-    // paddingVertical: Spacing.x5,
   },
   textAreaInput: {
     marginTop: -Spacing.x2,

@@ -29,6 +29,8 @@ const Spacing = {
   x13: moderateScale(52),
   /** x14 = 56px */
   x14: moderateScale(56),
+  /** x15 = 60px */
+  x15: moderateScale(60),
 };
 
 export default Spacing;
