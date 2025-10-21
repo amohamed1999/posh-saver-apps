@@ -20,11 +20,16 @@ export default function PageTitleHeader({
         <View style={styles.pageHeader}>
           {title !== "Profile" && (
             <TouchableOpacity onPress={handleGoBack} style={styles.ArrowIcon}>
-              <Icon name="arrow-left" size={24} color={Colors.Dark} />
+              <Icon name="arrow-left" size={24} color={Colors.Dark100} />
             </TouchableOpacity>
           )}
           <View style={styles.headerTitle}>
-            <Text fontSize={16} lineHeight={19} color="Dark100">
+            <Text
+              fontSize={18}
+              lineHeight={24}
+              color="Dark100"
+              fontFamily="Poppins700"
+            >
               {title}
             </Text>
           </View>

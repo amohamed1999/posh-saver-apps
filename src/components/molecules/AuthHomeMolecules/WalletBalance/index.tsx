@@ -7,6 +7,7 @@ import { useGetCurrenciesQuery } from "@/apis/services/currency";
 import { useDispatch } from "react-redux";
 import { setCurrency } from "@/redux/appReducer";
 import { WalletBalanceProps } from "./types";
+import { Pressable } from "react-native";
 import styles from "./styles";
 
 function WalletBalance({ userData, currency }: WalletBalanceProps) {
@@ -23,11 +24,35 @@ function WalletBalance({ userData, currency }: WalletBalanceProps) {
 
   return (
     <View style={styles.walletContainer}>
-      <Text fontWeight="600" fontSize={14} lineHeight={21} color="Gold">
-        Wallet balance
-      </Text>
+      <View style={styles.walletcontent}>
+        <Text
+          fontSize={14}
+          lineHeight={21}
+          color="Dark300"
+          fontFamily="Poppins400"
+        >
+          Available balance
+        </Text>
 
-      <Text fontSize={48} lineHeight={60} fontWeight="900">
+        <TouchableOpacity
+          onPress={() => setIsBottomSheetVisible(true)}
+          style={styles.currencyToggleBtn}
+        >
+          <Text
+            color="Primary300"
+            fontSize={14}
+            lineHeight={21}
+            fontFamily="Poppins400"
+          >
+            {currency}
+          </Text>
+          <View style={styles.arrow}>
+            <Icon name="arrow-left" size={20} />
+          </View>
+        </TouchableOpacity>
+      </View>
+
+      <Text fontSize={48} lineHeight={60} fontFamily="BigShoulders_600SemiBold" color="Primary300">
         {new Intl.NumberFormat("en-US", {
           style: "currency",
           currency,
@@ -37,18 +62,6 @@ function WalletBalance({ userData, currency }: WalletBalanceProps) {
           ] ?? 0
         )}
       </Text>
-
-      <TouchableOpacity
-        onPress={() => setIsBottomSheetVisible(true)}
-        style={styles.currencyToggleBtn}
-      >
-        <Text color="DarkText" fontSize={14} lineHeight={21}>
-          {currency}
-        </Text>
-        <View style={styles.arrow}>
-          <Icon name="arrow-left" size={20} />
-        </View>
-      </TouchableOpacity>
 
       <BottomSheet
         isVisible={isBottomSheetVisible}
@@ -70,7 +83,7 @@ function WalletBalance({ userData, currency }: WalletBalanceProps) {
               ]}
             >
               <Text
-                color="Gold"
+                color="Primary300"
                 fontSize={20}
                 lineHeight={24}
                 style={item.value === currency && styles.slectedCurrency}

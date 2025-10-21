@@ -9,13 +9,13 @@ const styles = StyleSheet.create({
     gap: Spacing.x1,
   },
   paginationDot: {
-    backgroundColor: Colors.White,
+    backgroundColor: Colors.Neutral300,
     width: moderateScale(10),
     height: moderateScale(6),
     borderRadius: moderateScale(10),
   },
   activePaginationDot: {
-    backgroundColor: Colors.LightGold2,
+    backgroundColor: Colors.Primary300,
     width: moderateScale(20),
     height: moderateScale(6),
     borderRadius: moderateScale(10),
