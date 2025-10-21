@@ -142,87 +142,46 @@ export default function QuotationDetails() {
             <CollapsibleView
               title={quotationId ? "Quotation Details" : "Confirmation Details"}
               index={1}
-              titleColor="Dark100"
             >
               <ScrollView style={styles.customerInfo}>
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
-                  <Text
-                    fontFamily="Poppins400"
-                    fontSize={14}
-                    lineHeight={18}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     {quotation?.customer?.first_name}
                     {quotation?.customer?.last_name}
                   </Text>
-                  <Text
-                    fontFamily="Poppins600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {dayjs(quotation?.created_on).format("DD/MM/YYYY")}
                   </Text>
                 </View>
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
-                  <Text
-                    fontFamily="Poppins400"
-                    fontSize={14}
-                    lineHeight={18}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     Reference
                   </Text>
-                  <Text
-                    fontFamily="Poppins600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {quotation?.quotation_id}
                   </Text>
                 </View>
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
-                  <Text
-                    fontFamily="Poppins400"
-                    fontSize={14}
-                    lineHeight={18}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     Membership
                   </Text>
-                  <Text
-                    fontFamily="Poppins600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {quotation?.membership_name}
                   </Text>
                 </View>
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
-                  <Text
-                    fontFamily="Poppins400"
-                    fontSize={14}
-                    lineHeight={18}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     Quotation Status
                   </Text>
-                  <Text
-                    fontFamily="Poppins600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {quotation?.status?.toUpperCase()}
                   </Text>
                 </View>
@@ -296,20 +255,10 @@ export default function QuotationDetails() {
             {quotationId && (
               <CollapsibleView title="Quotation Total" titleColor="Dark100">
                 <View style={GlobalStyles.rowJustifyBetween}>
-                  <Text
-                    fontFamily="Poppins400"
-                    fontSize={14}
-                    lineHeight={18}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     Total
                   </Text>
-                  <Text
-                    fontFamily="Poppins600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="Dark200"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {CurrencyFormatter.format(Number(quotation?.total))}
                   </Text>
                 </View>
@@ -453,14 +402,14 @@ export default function QuotationDetails() {
                   onPress={() => setIsCancelModalVisible(false)}
                   style={{
                     width: "100%",
-                    backgroundColor: Colors.Gold,
+                    backgroundColor: Colors.Primary300,
                     padding: 10,
                     borderRadius: 10,
                     alignItems: "center",
                   }}
                 >
                   <Text
-                    color="Dark"
+                    color="White"
                     fontFamily="font600"
                     fontSize={14}
                     lineHeight={24}

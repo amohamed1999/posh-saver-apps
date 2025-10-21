@@ -11,7 +11,7 @@ export default function Text({
   fontSize = 14,
   fontFamily = "font400",
   fontWeight = 400,
-  color = "White",
+  color = "Dark200",
   lineHeight,
   ...otherProps
 }: TextProps): JSX.Element {
