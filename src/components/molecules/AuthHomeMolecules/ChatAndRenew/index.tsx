@@ -10,8 +10,12 @@ import Text from "@/components/atoms/Text";
 import HandleErrors from "@/utils/handleErrors";
 import dayjs from "dayjs";
 import styles from "./styles";
+import Button from "@/components/atoms/Button";
+import { moderateScale } from "@/constants/Metrics";
+import { useRouter } from "expo-router";
 
 export default function ChatAndRenew() {
+  const router = useRouter();
   const { data: userData } = useGetCustomersQuery({ page_size: 1 });
   const [renewCard] = useRenewCustomerCardMutation();
   const cardId = userData?.results?.[0]?.cards?.[0]?.id;
@@ -30,29 +34,25 @@ export default function ChatAndRenew() {
         .catch(HandleErrors);
     }
   }, [cardId]);
+
   return (
     <View style={styles.container}>
-      {expiryDate && dayjs().isAfter(dayjs(expiryDate)) && PaymentLink && (
-        <Link
-          target="_blank"
-          href={`/profile/quotations/payment-webview/?payment_link=${encodeURIComponent(
-            String(PaymentLink)
-          )}`}
-          asChild
-        >
-          <TouchableOpacity style={styles.btn}>
-            <Icon name="renew" size={24} color="DarkText" />
-            <Text
-              fontSize={16}
-              fontWeight="400"
-              lineHeight={24}
-              color="DarkText"
-            >
-              Renew
-            </Text>
-          </TouchableOpacity>
-        </Link>
-      )}
+
+       <Button
+        title="Upload New Invoice"
+        color="Neutral0"
+        IconName="renew"
+        iconSize={24}
+        fontFamily="Poppins600"
+        fontSize={moderateScale(16)}
+        textCustomStyle={styles.textCustomStyle}
+        onPress={() =>
+          router.push({
+            pathname: "/uploadYourInvoice",
+            params: { title: "Upload Your Invoice" },
+          })
+        }
+      />
     </View>
   );
 }
