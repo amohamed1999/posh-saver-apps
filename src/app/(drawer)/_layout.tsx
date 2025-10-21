@@ -22,7 +22,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useDispatch } from "react-redux";
 
 const customDrawerItemsData: {
-  href: Href<string>;
+  href: Href;
   iconName: string;
   label: string;
 }[] = [
@@ -79,7 +79,7 @@ function CustomDrawerItem({
   iconName,
   label,
 }: {
-  href: Href<string>;
+  href: Href;
   iconName: string;
   label: string;
 }) {
@@ -120,7 +120,7 @@ function CustomDrawerContent(props: DrawerContentComponentProps) {
   return (
     <DrawerContentScrollView
       {...props}
-      style={{ backgroundColor: Colors.DarkBlue, marginTop: -insets.top }}
+      style={{ backgroundColor: Colors.Primary300, marginTop: -insets.top }}
     >
       <View
         style={{

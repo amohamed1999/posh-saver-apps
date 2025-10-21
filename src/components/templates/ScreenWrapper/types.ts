@@ -3,6 +3,7 @@ import { ViewStyle } from "react-native";
 
 export interface ScreenWrapperProps {
   children: ReactNode;
+  customContainerStyle?: ViewStyle;
   pageTitle?: string;
   hasVerticalSpaceBetween?: boolean;
   customStyle?: ViewStyle;
