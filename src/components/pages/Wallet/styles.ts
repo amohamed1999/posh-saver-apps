@@ -6,9 +6,9 @@ import { StyleSheet } from "react-native";
 const styles = StyleSheet.create({
   container: {
     gap: Spacing.x4,
-    height:"100%",
+    flex:1,
     padding:moderateScale(18),
-    backgroundColor:Colors.Neutral0,
+    backgroundColor:Colors.Neutral100,
     borderTopLeftRadius: moderateScale(24),
     borderTopRightRadius: moderateScale(24),
      position: "relative",

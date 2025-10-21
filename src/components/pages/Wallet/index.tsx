@@ -56,7 +56,7 @@ export default function Wallet() {
         }}
       >
         <PageTitleHeader />
-        <WalletBalance userData={userData} currency={currency} />
+        <WalletBalance userData={userData} currency={currency} isWallet={true}/>
       </LinearGradient>
 
       <View style={styles.container}>
