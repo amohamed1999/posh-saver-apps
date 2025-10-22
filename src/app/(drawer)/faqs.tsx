@@ -1,3 +1,3 @@
-import Faqs from "@/components/pages/Faqs";
+import Faqs from "@/components/pages/FaqsPosh";
 
 export default Faqs;

@@ -5,7 +5,7 @@ import dayjs from "dayjs";
 import { View, ScrollView } from "react-native";
 import Text from "@/components/atoms/Text";
 import GlobalStyles from "@/constants/GlobalStyles";
-import CollapsibleView from "@/components/molecules/CollapseMolecule";
+import CollapsibleView from "@/components/molecules/CollapseMoleculePosh";
 import styles from "./styles";
 import { GeneralQuotationGetReq } from "../../../apis/types/generalQuotations";
 import { FlightQuotation } from "../../../apis/types/flightQuotation";

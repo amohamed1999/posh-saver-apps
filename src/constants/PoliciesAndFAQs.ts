@@ -411,3 +411,62 @@ export const FAQS = {
     },
   ],
 };
+
+export const FAQSData = {
+  mainHeader: "FAQs",
+  description: [
+    {
+      mainTitle: "Frequently Asked Questions",
+      title: "All you need to know about the world of Posh Saver",
+    },
+    {
+      mainTitle: "General Information",
+      title: `What is Posh Saver? Posh Saver is a premium lifestyle membership that rewards your purchases—across luxury brands, fine dining, everyday essentials, and global experiences—with guaranteed credit back. It’s smart luxury, redefined.
+Where can I use Posh Saver? Anywhere and everywhere—from Hermès, Harrods, and Michelin-starred restaurants to supermarkets, bookstores, toy shops, hotels, travel, and entertainment worldwide. Millions of locations are covered.`,
+    },
+    {
+      mainTitle: "Membership & Credit",
+      title: `How do I earn credit? Simple:
+Subscribe to a tier
+Shop and dine
+Upload your invoices via WhatsApp
+Receive 20% or 25% back into your Posh Saver wallet
+What’s the difference between tiers? Each tier offers increasing coverage, credit rate, and discount value. Here’s a quick guide:
+Tier Credit Rate Discount Value Redemption Limit
+Prestige 20% Up to £50,000 20% per booking/purchase
+Elite 20% Up to £25,000 20% per booking/purchase
+Classic 20% Up to £10,000 20% per booking/purchase
+Essential 25% Up to £2,500 25% per booking/purchase
+Lite 25% Up to £1,000 25% per booking/purchase
+How much credit can I redeem per transaction? You may use up to 25% of the value of your purchase or booking using your wallet credit. Example: For a £1,000 hotel stay, you can redeem £250 from your wallet.`,
+    },
+    {
+      mainTitle: "Redemption & Gift Cards",
+      title: `Is there a limit on where I can redeem credit? No—credit can be used globally across millions of places, provided it’s within eligible categories.
+      `,
+    },
+    {
+      mainTitle: "Covered Categories",
+      title: `What kind of purchases are eligible for credit? Posh Saver covers a stunning range of categories, including:
+Luxury fashion & outlets (Hermès, Chanel, Zara, Primark)
+Fine dining & Michelin restaurants (Novikov, The Fat Duck)
+Supermarkets & grocery stores (Waitrose, Tesco, Costco)
+Electronics & appliances (Apple, Samsung, Currys)
+Travel & lifestyle experiences (Hotels, flights, cruises, museums)
+Flowers, toys, books, stationery, fast food, ice cream, and more
+      `,
+    },
+    {
+      mainTitle: "Exclusions & Integrity",
+      title: `What purchases are excluded from earning credit? We do not accept invoices for: Alcohol Tobacco products Casinos and gambling Strip clubs or adult entertainment If alcohol or tobacco is included with a meal, you must request a separate invoice, or the entire receipt will be voided for redemption.
+      `,
+    },
+    {
+      mainTitle: "Process & Support",
+      title: `How do I upload my receipts? Via WhatsApp. Just send a clear photo or PDF of your invoice and we’ll process it for credit.
+How do I check my wallet balance? Log in to your member dashboard on the Posh Saver app or website to view your available credit and redemption history.
+What happens if my receipt is rejected? We’ll notify you with the reason—most often, it’s due to excluded items. You can resubmit if eligible.
+      `,
+    },
+  ],
+};
