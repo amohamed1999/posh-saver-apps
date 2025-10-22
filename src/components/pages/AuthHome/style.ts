@@ -23,7 +23,7 @@ const styles = StyleSheet.create({
     color: Colors.Gold,
   },
   headerStyle: {
-    paddingHorizontal: Spacing.x3,
+    paddingHorizontal: Spacing.x4,
   },
 });
 

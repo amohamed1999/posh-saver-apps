@@ -61,7 +61,12 @@ export default function OffersSectionSlider({
               )}
               <View style={styles.sliderTitleContainer}>
                 <View style={styles.sliderTitle}>
-                  <Text fontSize={28} lineHeight={38} fontFamily="playfair600">
+                  <Text
+                    fontSize={28}
+                    lineHeight={42}
+                    fontFamily="BigShoulders_600SemiBold"
+                    color="Neutral100"
+                  >
                     {item.title}
                   </Text>
                 </View>
@@ -69,10 +74,11 @@ export default function OffersSectionSlider({
                   <Link href={`/profile/offers/${item.slug}`} asChild>
                     <TouchableOpacity style={styles.learnMoreBtn}>
                       <Text
+                        fontFamily="Poppins400"
                         fontWeight={400}
                         fontSize={12}
                         lineHeight={18}
-                        color="DarkText"
+                        color="Primary300"
                       >
                         Learn More
                       </Text>

@@ -7,15 +7,14 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: "row",
     gap: Spacing.x4,
-    marginTop: moderateScale(24),
-    width:"100%",
-    backgroundColor:Colors.Primary300,
-    borderRadius:Spacing.x2,
-    justifyContent:"center"
+    width: "100%",
+    backgroundColor: Colors.Primary300,
+    borderRadius: Spacing.x2,
+    justifyContent: "center",
   },
-  textCustomStyle:{
-    marginLeft:moderateScale(8),
-  }
+  textCustomStyle: {
+    marginLeft: moderateScale(8),
+  },
 });
 
 export default styles;

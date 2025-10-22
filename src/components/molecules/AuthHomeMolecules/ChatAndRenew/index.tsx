@@ -37,8 +37,7 @@ export default function ChatAndRenew() {
 
   return (
     <View style={styles.container}>
-
-       <Button
+      <Button
         title="Upload New Invoice"
         color="Neutral0"
         IconName="renew"

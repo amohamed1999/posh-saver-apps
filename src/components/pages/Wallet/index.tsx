@@ -50,13 +50,14 @@ export default function Wallet() {
         colors={["#102925", "#388F81", "#FFFFFF"]}
         start={{ x: 0.5, y: 0 }}
         end={{ x: 0.5, y: 1 }}
-        style={{
-          flex: 1,
-          paddingBottom: moderateScale(48),
-        }}
+        style={styles.headerGradient}
       >
-        <PageTitleHeader />
-        <WalletBalance userData={userData} currency={currency} isWallet={true}/>
+        <PageTitleHeader customContainerStyle={styles.headerContainer} />
+        <WalletBalance
+          userData={userData}
+          currency={currency}
+          isWallet={true}
+        />
       </LinearGradient>
 
       <View style={styles.container}>

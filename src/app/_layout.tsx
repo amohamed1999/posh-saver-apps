@@ -43,7 +43,9 @@ function RootLayout() {
         style={{
           paddingTop: insets.top,
           backgroundColor:
-            path === "/auth" ? Colors.Primary300 : Colors.Neutral100,
+            path === "/auth" || path === "/profile/my-wallet"
+              ? Colors.Primary300
+              : Colors.Neutral100,
         }}
       >
         <ThemeProvider value={selectedTheme}>

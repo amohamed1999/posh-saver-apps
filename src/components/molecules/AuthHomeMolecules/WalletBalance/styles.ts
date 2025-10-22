@@ -8,8 +8,7 @@ const styles = StyleSheet.create({
     display: "flex",
     alignItems: "center",
     justifyContent: "center",
-    gap: Spacing.x8,
-    paddingTop: moderateScale(24),
+    gap: Spacing.x4,
   },
   walletcontent: {
     flexDirection: "row",
@@ -22,7 +21,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     width: "100%",
-    gap:moderateScale(16)
+    gap: moderateScale(16),
   },
   currencyToggleBtn: {
     flexDirection: "row",
@@ -33,8 +32,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     gap: Spacing.x8,
     borderRadius: moderateScale(100),
-    borderColor:Colors.Neutral300,
-    borderWidth:1
+    borderColor: Colors.Neutral300,
+    borderWidth: 1,
   },
 
   arrow: {
