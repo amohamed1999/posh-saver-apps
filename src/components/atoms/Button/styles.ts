@@ -6,7 +6,7 @@ import Spacing from "@/constants/Spacing";
 const styles = StyleSheet.create({
   button: {
     alignItems: "center",
-    borderRadius: moderateScale(16),
+    borderRadius: moderateScale(8),
     flexDirection: "row",
     justifyContent: "center",
     paddingHorizontal: Spacing.x4,

@@ -38,7 +38,7 @@ export default function CollapsibleView({
           fontWeight={400}
           fontSize={16}
           lineHeight={24}
-          color={titleColor || "White"}
+          color={titleColor || "Dark100"}
         >
           {title}
         </Text>

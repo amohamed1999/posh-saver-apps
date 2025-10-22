@@ -44,9 +44,7 @@ export default function AuthHome() {
 
   return (
     <>
-      <View style={styles.headerStyle}>
-        <PageTitleHeader />
-      </View>
+      <PageTitleHeader customContainerStyle={styles.headerStyle} />
       <ScrollViewWithoutBar
         refreshControl={
           <RefreshControl refreshing={refreshing} onRefresh={onRefresh} />

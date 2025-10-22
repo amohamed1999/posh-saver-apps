@@ -46,15 +46,15 @@ function QuotationCardView({
             (flightName && "flight") ??
             "quotations"
           }
-          color={Colors.White}
+          color={Colors.Dark100}
           size={24}
         />
         <View style={styles.titleAndServiceType}>
           {name !== undefined && (
             <Text
-              color="White"
+              color="Dark"
               fontWeight={400}
-              fontFamily="font400"
+              fontFamily="Poppins400"
               lineHeight={24}
               fontSize={16}
             >
@@ -62,7 +62,12 @@ function QuotationCardView({
             </Text>
           )}
           {data?.accomodation_quotations?.[0]?.check_in_date ? (
-            <Text fontWeight="400" fontSize={14} lineHeight={16}>
+            <Text
+              fontFamily="Poppins400"
+              color="Dark300"
+              fontSize={14}
+              lineHeight={16}
+            >
               {dayjs(data?.accomodation_quotations?.[0]?.check_in_date).format(
                 "DD MMM"
               )}
@@ -71,16 +76,19 @@ function QuotationCardView({
                 : ""}
             </Text>
           ) : null}
-          <Text
-            color="Neutral400"
-            fontWeight={400}
-            fontFamily="font400"
-            lineHeight={21}
-          >
+          <Text fontFamily="Poppins400" color="Dark300" lineHeight={21}>
             {data?.is_confirmed
               ? `Confirmation # : ${quotationId}`
               : `Quotation # : ${quotationId}`}
           </Text>
+        </View>
+        <View style={styles.arrow}>
+          <Icon
+            style={{ marginTop: 5 }}
+            name="arrow-right"
+            color={Colors.Dark100}
+            size={24}
+          />
         </View>
       </View>
     </TouchableOpacity>

@@ -4,7 +4,7 @@ import { usePathname } from "expo-router";
 import { View, ScrollView, Modal, Platform } from "react-native";
 import GlobalStyles from "@/constants/GlobalStyles";
 import Text from "@/components/atoms/Text";
-import CollapsibleView from "@/components/molecules/CollapseMolecule";
+import CollapsibleView from "@/components/molecules/CollapseMoleculePosh";
 import ImgCollection from "@/components/molecules/ImgCollection";
 import Icon from "@/components/atoms/Icon";
 import Colors from "@/constants/Colors";
@@ -39,21 +39,11 @@ function GeneralQuotationView({
           <View style={styles.passengerInfo}>
             {generalData?.parameters.map((data: any) => (
               <View style={GlobalStyles.rowJustifyBetween} key={data.id}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   {" "}
                   {data.name}{" "}
                 </Text>
-                <Text
-                  fontWeight="600"
-                  fontSize={14}
-                  lineHeight={21}
-                  color="BrandBlueLight"
-                >
+                <Text fontWeight="600" fontSize={14} lineHeight={21}>
                   {data.value}
                 </Text>
               </View>
@@ -89,20 +79,10 @@ function GeneralQuotationView({
           <ScrollView>
             <View style={[styles.spaceTop, styles.spaceGap]}>
               <View style={GlobalStyles.rowJustifyBetween}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   Price
                 </Text>
-                <Text
-                  fontWeight="600"
-                  fontSize={14}
-                  lineHeight={21}
-                  color="BrandBlueLight"
-                >
+                <Text fontWeight="600" fontSize={14} lineHeight={21}>
                   {CurrencyFormatter.format(Number(generalData?.price))}
                 </Text>
               </View>
@@ -110,20 +90,10 @@ function GeneralQuotationView({
                 generalData?.taxes_fee !== undefined &&
                 generalData?.taxes_fee !== "0.00" && (
                   <View style={GlobalStyles.rowJustifyBetween}>
-                    <Text
-                      fontWeight="400"
-                      fontSize={12}
-                      lineHeight={18}
-                      color="Neutral400"
-                    >
+                    <Text fontWeight="400" fontSize={12} lineHeight={18}>
                       Taxes
                     </Text>
-                    <Text
-                      fontWeight="600"
-                      fontSize={14}
-                      lineHeight={21}
-                      color="BrandBlueLight"
-                    >
+                    <Text fontWeight="600" fontSize={14} lineHeight={21}>
                       {CurrencyFormatter.format(Number(generalData?.taxes_fee))}
                     </Text>
                   </View>
@@ -132,20 +102,10 @@ function GeneralQuotationView({
                 generalData.discount !== undefined &&
                 String(generalData.discount) !== "0.00" && (
                   <View style={GlobalStyles.rowJustifyBetween}>
-                    <Text
-                      fontWeight="400"
-                      fontSize={12}
-                      lineHeight={18}
-                      color="Neutral400"
-                    >
+                    <Text fontWeight="400" fontSize={12} lineHeight={18}>
                       Discount
                     </Text>
-                    <Text
-                      fontWeight="600"
-                      fontSize={14}
-                      lineHeight={21}
-                      color="BrandBlueLight"
-                    >
+                    <Text fontWeight="600" fontSize={14} lineHeight={21}>
                       {generalData.discount} %
                     </Text>
                   </View>
@@ -154,20 +114,10 @@ function GeneralQuotationView({
                 generalData?.discount_credit !== undefined &&
                 Number(generalData?.discount_credit) > 0 && (
                   <View style={GlobalStyles.rowJustifyBetween}>
-                    <Text
-                      fontWeight="400"
-                      fontSize={12}
-                      lineHeight={18}
-                      color="Neutral400"
-                    >
+                    <Text fontWeight="400" fontSize={12} lineHeight={18}>
                       Credit
                     </Text>
-                    <Text
-                      fontWeight="600"
-                      fontSize={14}
-                      lineHeight={21}
-                      color="BrandBlueLight"
-                    >
+                    <Text fontWeight="600" fontSize={14} lineHeight={21}>
                       {Number(generalData?.discount_credit)} %{" "}
                       {`(equivalent_to ${CurrencyFormatter.format(
                         (Number(generalData?.discount_credit) / 100) *
@@ -181,20 +131,10 @@ function GeneralQuotationView({
                 (!!Number(generalData.discount) ||
                   !!Number(generalData.discount_credit)) && (
                   <View style={GlobalStyles.rowJustifyBetween}>
-                    <Text
-                      fontWeight="400"
-                      fontSize={12}
-                      lineHeight={18}
-                      color="Neutral400"
-                    >
+                    <Text fontWeight="400" fontSize={12} lineHeight={18}>
                       Price Before Discount
                     </Text>
-                    <Text
-                      fontWeight="600"
-                      fontSize={14}
-                      lineHeight={21}
-                      color="BrandBlueLight"
-                    >
+                    <Text fontWeight="600" fontSize={14} lineHeight={21}>
                       {CurrencyFormatter.format(
                         Number(generalData?.total_price_before_discount)
                       )}
@@ -204,20 +144,10 @@ function GeneralQuotationView({
 
               {Number(generalData.total_discount_amount) !== 0 && (
                 <View style={GlobalStyles.rowJustifyBetween}>
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontWeight="400" fontSize={12} lineHeight={18}>
                     Total Discount Amount{" "}
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontWeight="600" fontSize={14} lineHeight={21}>
                     -{" "}
                     {CurrencyFormatter.format(
                       Number(generalData?.total_discount_amount)
@@ -228,20 +158,10 @@ function GeneralQuotationView({
 
               {Number(generalData.amount_deducted_from_wallet) !== 0 && (
                 <View style={GlobalStyles.rowJustifyBetween}>
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontWeight="400" fontSize={12} lineHeight={18}>
                     Amount Deducted From Wallet{" "}
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontWeight="600" fontSize={14} lineHeight={21}>
                     -{" "}
                     {CurrencyFormatter.format(
                       Number(generalData?.amount_deducted_from_wallet)
@@ -251,20 +171,10 @@ function GeneralQuotationView({
               )}
 
               <View style={GlobalStyles.rowJustifyBetween}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   Total
                 </Text>
-                <Text
-                  fontWeight="600"
-                  fontSize={14}
-                  lineHeight={21}
-                  color="BrandBlueLight"
-                >
+                <Text fontWeight="600" fontSize={14} lineHeight={21}>
                   {CurrencyFormatter.format(Number(generalData?.total))}
                 </Text>
               </View>

@@ -215,6 +215,57 @@ export const TERMS_AND_CONDITIONS = {
   ],
 };
 
+export const TERMS_AND_CONDITIONS_Data = {
+  mainHeader: "Terms & Conditions",
+  description: [
+    {
+      title: `Posh Saver T&C:
+Membership is strictly by invitation only, provided via partners such as mobile providers, banks, or payment card issuers.
+Shopping or dining invoices must be submitted via WhatsApp to the designated number (+44 7939 999882) during the period of your membership eligibility. Your earned credit will be calculated and transferred to your Posh Saver wallet by the 15th of the following month.`,
+    },
+    {
+      title: `Wallet credit may be redeemed globally across eligible categories, including but not limited to: 25% credit redemption for refundable hotels, attractions, activities, theme parks, musicals, experiences and 10% credit redemption for flights, trains, cruises, ferries, sport tickets
+
+All wallet credit will require at least 14 days’ notice to redeem which is done via the GTO Team in accordance to the GTO T&C found on: https://gtomembers.com/terms-conditions
+
+Wallet credit can be redeemed alongside the GTO standard discount but not in conjunction of any other promotional discount or credit type. The credit will first be deducted from the total amount then the discount will be applied. E.g Hotel value of £1,000, 25% Posh Saver credit redeemed leaving £750 where the standard discount (i.e 10%) will be applied meaning a remaining £675 will need to be paid.
+
+Members can earn up to 25% credit back on qualifying invoices, depending on membership tier. Credit limits vary by tier—for example:`,
+    },
+    {
+      title: `Blue £1,500 cap
+
+Silver £2,500 cap
+
+Gold £7,500 cap
+
+Platinum £25,000 cap
+
+Black £50,000 cap`,
+    },
+    {
+      title: `Membership validity is one year from activation. Following expiry, you may renew using a fresh activation code from your sponsor to continue earning credit. If your credit cap is reached before the year ends, your earning ability will pause until renewal. You may reactivate under the same process; new credit is added to your existing wallet balance (e.g. Gold at £7,500 requires new activation code to continue).`,
+    },
+    {
+      title: `Credit earning is exclusively available to active members who have registered through invitation and completed the applicable tier enrollment.
+
+Eligible purchases span luxury fashion, high-street retail, dining (Michelin‑star to casual), lifestyle & tech, travel, experiences, supermarkets, toy shops, bookstores, gift-giving and more.
+
+Ineligible expenses include alcohol and tobacco unless a separate invoice is submitted; if included, credit is voided for that invoice.
+
+Wallet credits are non-transferable, unredeemable for cash, non-refundable and can only be used within eligible categories. They remain available until redeemed or forfeited if membership lapses.
+
+Any fraudulent, duplicate, or misleading invoice submissions, item misclassification or attempts to exceed credit limits may lead to rejection, suspension or termination of membership.
+
+Credit eligibility is determined after we receive your valid invoice submission (via WhatsApp in photo or PDF format) and confirm that it meets our requirements (eligible spend, no excluded items, clear formatting). You may be asked to resubmit or provide additional documentation.
+
+If an incorrect amount is credited or a credit needs adjustment, please contact support promptly. We will review and correct any errors according to our credit issuance policy, which may include reversing or topping up credit as appropriate.
+
+Posh Saver may reject invoice submissions if: the image or scan is illegible, blurry, or incomplete; the required invoice information (merchant details, spend amounts, date) is missing or obscured; the invoice includes ineligible items such as alcohol, tobacco, gambling, or adult entertainment; or the invoice is duplicate or previously submitted. `,
+    },
+  ],
+};
+
 export const PRIVACY_POLICY = {
   mainHeader: "Privacy Policy",
   description: [
@@ -285,6 +336,31 @@ export const PRIVACY_POLICY = {
     {
       title:
         "We will try to ensure that all information we collect, use, or disclose about you is accurate, complete and up to date.",
+    },
+  ],
+};
+
+export const PRIVACY_POLICY_Data = {
+  mainHeader: "Privacy Policy",
+  description: [
+    {
+      mainTitle: "Privacy Policy",
+      title:
+        "This Privacy Policy explains how The Posh Saver Organisation, uses, and discloses personal information about you when you visit our website or use our services. We are committed to protecting your privacy and complying with applicable data protection laws.",
+    },
+    {
+      mainTitle: "INFORMATION WE COLLECT",
+      title:
+        "We collect personal information to make your experience as smooth and rewarding as possible. The information we may collect includes, but is not limited to, your name, email address, and mobile number.",
+    },
+    {
+      mainTitle: "USE OF PERSONAL INFORMATION",
+      title: `We use your personal information for the purposes you provided it, such as fulfilling bookings, answering inquiries, and improving our services.
+Additionally, we may use your data to:
+Notify you of important updates or changes to our services or terms
+Provide you with marketing communications, where you have consented to receive such information.
+If we intend to use your personal information for purposes other than those for which it was originally collected, we will seek your explicit consent before proceeding.
+You have the right to withdraw your consent at any time, and you can do this by contacting us via Posh Saver Mobile APP.`,
     },
   ],
 };
@@ -408,6 +484,65 @@ export const FAQS = {
       mainTitle: "What if I have any further questions?",
       title:
         "Please contact info@GTOmembers.com or +44 7496 522253 with any questions that you may have.",
+    },
+  ],
+};
+
+export const FAQSData = {
+  mainHeader: "FAQs",
+  description: [
+    {
+      mainTitle: "Frequently Asked Questions",
+      title: "All you need to know about the world of Posh Saver",
+    },
+    {
+      mainTitle: "General Information",
+      title: `What is Posh Saver? Posh Saver is a premium lifestyle membership that rewards your purchases—across luxury brands, fine dining, everyday essentials, and global experiences—with guaranteed credit back. It’s smart luxury, redefined.
+Where can I use Posh Saver? Anywhere and everywhere—from Hermès, Harrods, and Michelin-starred restaurants to supermarkets, bookstores, toy shops, hotels, travel, and entertainment worldwide. Millions of locations are covered.`,
+    },
+    {
+      mainTitle: "Membership & Credit",
+      title: `How do I earn credit? Simple:
+Subscribe to a tier
+Shop and dine
+Upload your invoices via WhatsApp
+Receive 20% or 25% back into your Posh Saver wallet
+What’s the difference between tiers? Each tier offers increasing coverage, credit rate, and discount value. Here’s a quick guide:
+Tier Credit Rate Discount Value Redemption Limit
+Prestige 20% Up to £50,000 20% per booking/purchase
+Elite 20% Up to £25,000 20% per booking/purchase
+Classic 20% Up to £10,000 20% per booking/purchase
+Essential 25% Up to £2,500 25% per booking/purchase
+Lite 25% Up to £1,000 25% per booking/purchase
+How much credit can I redeem per transaction? You may use up to 25% of the value of your purchase or booking using your wallet credit. Example: For a £1,000 hotel stay, you can redeem £250 from your wallet.`,
+    },
+    {
+      mainTitle: "Redemption & Gift Cards",
+      title: `Is there a limit on where I can redeem credit? No—credit can be used globally across millions of places, provided it’s within eligible categories.
+      `,
+    },
+    {
+      mainTitle: "Covered Categories",
+      title: `What kind of purchases are eligible for credit? Posh Saver covers a stunning range of categories, including:
+Luxury fashion & outlets (Hermès, Chanel, Zara, Primark)
+Fine dining & Michelin restaurants (Novikov, The Fat Duck)
+Supermarkets & grocery stores (Waitrose, Tesco, Costco)
+Electronics & appliances (Apple, Samsung, Currys)
+Travel & lifestyle experiences (Hotels, flights, cruises, museums)
+Flowers, toys, books, stationery, fast food, ice cream, and more
+      `,
+    },
+    {
+      mainTitle: "Exclusions & Integrity",
+      title: `What purchases are excluded from earning credit? We do not accept invoices for: Alcohol Tobacco products Casinos and gambling Strip clubs or adult entertainment If alcohol or tobacco is included with a meal, you must request a separate invoice, or the entire receipt will be voided for redemption.
+      `,
+    },
+    {
+      mainTitle: "Process & Support",
+      title: `How do I upload my receipts? Via WhatsApp. Just send a clear photo or PDF of your invoice and we’ll process it for credit.
+How do I check my wallet balance? Log in to your member dashboard on the Posh Saver app or website to view your available credit and redemption history.
+What happens if my receipt is rejected? We’ll notify you with the reason—most often, it’s due to excluded items. You can resubmit if eligible.
+      `,
     },
   ],
 };
