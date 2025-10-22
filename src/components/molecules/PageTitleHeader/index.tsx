@@ -24,7 +24,12 @@ export default function PageTitleHeader({
             </TouchableOpacity>
           )}
           <View style={styles.headerTitle}>
-            <Text fontSize={16} lineHeight={19} color="White">
+            <Text
+              fontSize={18}
+              lineHeight={24}
+              fontFamily="Poppins700"
+              color="Dark100"
+            >
               {title}
             </Text>
           </View>

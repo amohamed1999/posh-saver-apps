@@ -5,13 +5,13 @@ import { StyleSheet } from "react-native";
 const styles = StyleSheet.create({
   pageHeader: {
     position: "relative",
-    minHeight: verticalScale(40),
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    marginTop: verticalScale(24),
-    marginBottom: verticalScale(21),
+    padding: moderateScale(20),
+    paddingBottom: moderateScale(16),
     width: "100%",
+    backgroundColor: Colors.Neutral0,
   },
   headerTitle: {
     flex: 1,
@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
   },
   ArrowIcon: {
     borderRadius: moderateScale(50),
-    backgroundColor: Colors.Neutral300,
+    backgroundColor: Colors.Neutral100,
     width: moderateScale(40),
     height: moderateScale(40),
     justifyContent: "center",
