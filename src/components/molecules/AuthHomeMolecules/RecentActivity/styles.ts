@@ -5,7 +5,7 @@ import { StyleSheet } from "react-native";
 const styles = StyleSheet.create({
   container: {
     gap: Spacing.x4,
-    marginTop: Spacing.x6,
+    marginTop: Spacing.x2,
     paddingHorizontal: Metrics.generalSpacingValue,
   },
   RecentInvoices: {

@@ -10,11 +10,12 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   membershipContainer: {
-    paddingStart: moderateScale(47),
+    paddingInlineStart: moderateScale(47),
+    paddingInlineEnd: moderateScale(12),
+    paddingVertical: moderateScale(5),
     borderRadius: moderateScale(50),
     position: "absolute",
     left: 0,
-    padding: 5,
   },
   circleContainer: {
     width: moderateScale(40),
