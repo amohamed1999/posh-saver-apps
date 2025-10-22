@@ -340,6 +340,31 @@ export const PRIVACY_POLICY = {
   ],
 };
 
+export const PRIVACY_POLICY_Data = {
+  mainHeader: "Privacy Policy",
+  description: [
+    {
+      mainTitle: "Privacy Policy",
+      title:
+        "This Privacy Policy explains how The Posh Saver Organisation, uses, and discloses personal information about you when you visit our website or use our services. We are committed to protecting your privacy and complying with applicable data protection laws.",
+    },
+    {
+      mainTitle: "INFORMATION WE COLLECT",
+      title:
+        "We collect personal information to make your experience as smooth and rewarding as possible. The information we may collect includes, but is not limited to, your name, email address, and mobile number.",
+    },
+    {
+      mainTitle: "USE OF PERSONAL INFORMATION",
+      title: `We use your personal information for the purposes you provided it, such as fulfilling bookings, answering inquiries, and improving our services.
+Additionally, we may use your data to:
+Notify you of important updates or changes to our services or terms
+Provide you with marketing communications, where you have consented to receive such information.
+If we intend to use your personal information for purposes other than those for which it was originally collected, we will seek your explicit consent before proceeding.
+You have the right to withdraw your consent at any time, and you can do this by contacting us via Posh Saver Mobile APP.`,
+    },
+  ],
+};
+
 export const DELIVERY_POLICY = {
   mainHeader: "Delivery Policy",
   description: [
