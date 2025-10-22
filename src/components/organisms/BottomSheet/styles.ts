@@ -3,15 +3,15 @@ import Spacing from "@/constants/Spacing";
 import Colors from "@/constants/Colors";
 
 const styles = StyleSheet.create({
-  indicator: { marginTop: Spacing.x2, backgroundColor: Colors.DarkBlue },
+  indicator: { marginTop: Spacing.x2, backgroundColor: Colors.Neutral300 },
   sheetContainer: {
     justifyContent: "flex-end",
     padding: Spacing.x2,
     paddingHorizontal: Spacing.x5,
-    backgroundColor: Colors.DarkBlue,
+    backgroundColor: Colors.Neutral300,
   },
   sheetContent: {
-    backgroundColor: Colors.DarkBlue,
+    backgroundColor: Colors.Neutral300,
   },
   spacing: {
     paddingStart: Spacing.x5,
