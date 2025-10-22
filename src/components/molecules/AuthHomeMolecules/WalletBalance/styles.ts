@@ -17,6 +17,13 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     width: "100%",
   },
+  walletcontentRow: {
+    flexDirection: "column",
+    alignItems: "center",
+    justifyContent: "space-between",
+    width: "100%",
+    gap:moderateScale(16)
+  },
   currencyToggleBtn: {
     flexDirection: "row",
     backgroundColor: Colors.Neutral200,
