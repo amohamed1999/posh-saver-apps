@@ -1,24 +1,15 @@
-import { View } from "react-native";
+import { View} from "react-native";
 import Text from "@/components/atoms/Text";
-import { useGetGeneralQuotationsQuery } from "@/apis/services/generalQuotations";
 import { useGetCustomersQuery } from "@/apis/services/customers";
 import HomeQuotationCardView from "../HomeQuotationCardView";
 import styles from "./styles";
-import HomePageTransaction from "../../HomePageTransaction";
 import { Link, useRouter } from "expo-router";
-
+import HistoryInvoices from "@/components/pages/HistoryInvoices";
 export default function RecentActivity() {
   const { data: userData } = useGetCustomersQuery({ page_size: 1 });
-  const { data: quotations } = useGetGeneralQuotationsQuery(
-    {
-      is_confirmed: true,
-      page_size: 20,
-      customer_id: String(userData?.results[0].id) || "",
-    },
-    { skip: !userData?.results?.[0]?.id }
-  );
+ 
 
-  if (!quotations?.results.length) return null;
+
 
   const router = useRouter();
 
@@ -50,8 +41,13 @@ export default function RecentActivity() {
         >
           See all
         </Text>
+        
       </View>
-      <HomePageTransaction />
+
+          <View style={{alignSelf:"center"}}>
+            <HistoryInvoices isHome={false}/>
+          </View>
+
     </View>
   );
 }

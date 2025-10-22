@@ -44,6 +44,11 @@ const customDrawerItemsData: {
     iconName: "chat",
     label: "Chat",
   },
+  {
+    href: "/profile/invoices",
+    iconName: "quotations",
+    label: "Invoives",
+  },
 ];
 
 function CustomDrawerIcon({

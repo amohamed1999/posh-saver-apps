@@ -19,10 +19,10 @@ function HomePageTransaction({
   remaining,
   type,
 }: {
-  service: string;
-  quotationId: string;
+  service?: string;
+  quotationId?: string;
   date?: string;
-  amount?: number;
+  amount?: string;
   currency?: string;
   isActive?: boolean;
   used?: number;
@@ -32,7 +32,7 @@ function HomePageTransaction({
   return (
     <View style={styles.cardContainer}>
         <View style={styles.rowContainer}>
-        <Text color="Dark100" fontFamily="Poppins600" fontSize={16}>nooon</Text>
+        <Text color="Dark100" fontFamily="Poppins600" fontSize={16}>{amount}</Text>
         <Status
           state={isActive ? "success" : "danger"}
           text={isActive ? "Active" : "Inactive"}

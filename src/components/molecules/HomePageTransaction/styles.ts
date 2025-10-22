@@ -11,6 +11,7 @@ const styles = StyleSheet.create({
     borderColor:Colors.Neutral300,
     borderWidth: 1,
     gap: Spacing.x2,
+    marginBottom:moderateScale(8)
   },
   rowContainer:{
     flexDirection:"row",
