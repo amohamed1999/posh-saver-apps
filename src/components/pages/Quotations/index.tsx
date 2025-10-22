@@ -1,6 +1,6 @@
 import { useCallback, useState } from "react";
 import ScreenWrapper from "@/components/templates/ScreenWrapper";
-import { RefreshControl, ScrollView } from "react-native";
+import { RefreshControl, ScrollView, View } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useDispatch, useSelector } from "react-redux";
 import { RootState } from "@/redux";
@@ -12,6 +12,7 @@ import QuotationContfirmationTabs from "@/components/molecules/QuotationContfirm
 import { setNotificationIndactor } from "@/redux/appReducer";
 import { useUpdateUnreadNotiIndicatorsMutation } from "@/apis/services/notifications";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
+import Text from "@/components/atoms/Text";
 
 export default function Quotations() {
   const dispatch = useDispatch();
@@ -70,7 +71,6 @@ export default function Quotations() {
         }
       >
         <QuotationContfirmationTabs />
-
         {quotations?.results.map((data, idx) => {
           const quotationTypes = [
             data.accomodation_quotations.length > 0

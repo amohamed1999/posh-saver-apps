@@ -4,9 +4,10 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: Colors.BrandBlue,
+    backgroundColor: Colors.White,
     borderRadius: moderateScale(18),
     borderWidth: 1,
+    borderColor: Colors.Neutral300,
     paddingHorizontal: moderateScale(10),
     paddingVertical: moderateScale(16),
   },

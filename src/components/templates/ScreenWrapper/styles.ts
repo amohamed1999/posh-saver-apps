@@ -10,7 +10,7 @@ const styles = StyleSheet.create({
     width: Metrics.screenWidth,
   },
   conatiner: {
-    backgroundColor: Colors.Primary300,
+    backgroundColor: Colors.Neutral100,
     flex: 1,
   },
   paddingHorizontal0: {

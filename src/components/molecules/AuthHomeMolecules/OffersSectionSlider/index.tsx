@@ -84,7 +84,7 @@ export default function OffersSectionSlider({
           );
         }}
         horizontal
-        showsHorizontalScrollIndicator
+        showsHorizontalScrollIndicator={false}
         pagingEnabled
       />
       <Pagination activePage={activePage} data={data || []} />

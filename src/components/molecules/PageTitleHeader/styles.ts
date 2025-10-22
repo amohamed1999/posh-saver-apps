@@ -25,6 +25,8 @@ const styles = StyleSheet.create({
     height: moderateScale(40),
     justifyContent: "center",
     alignItems: "center",
+    borderWidth: moderateScale(1),
+    borderColor: Colors.Neutral300,
   },
 });
 
