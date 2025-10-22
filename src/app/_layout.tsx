@@ -18,6 +18,7 @@ import { NativeStackNavigationOptions } from "@react-navigation/native-stack";
 import useCheckNewUpdates from "@/hooks/useCheckNewUpdate";
 import ForceUpdateModal from "@/components/molecules/ForceUpdateModal";
 import { StatusBar } from "react-native";
+import { usePathname } from "expo-router";
 
 // Prevent the splash screen from auto-hiding before asset loading is complete in case of not storybook.
 if (process.env.EXPO_PUBLIC_STORYBOOK_ENABLED !== "true") {
@@ -25,6 +26,7 @@ if (process.env.EXPO_PUBLIC_STORYBOOK_ENABLED !== "true") {
 }
 
 function RootLayout() {
+  const path = usePathname();
   const insets = useSafeAreaInsets();
   const loaded = useCachedResources();
   useCheckNewUpdates();
@@ -38,10 +40,14 @@ function RootLayout() {
   return (
     <Provider store={store}>
       <SafeAreaProvider
-        style={{ paddingTop: insets.top, backgroundColor: Colors.Neutral100 }}
+        style={{
+          paddingTop: insets.top,
+          backgroundColor:
+            path === "/auth" ? Colors.Primary300 : Colors.Neutral100,
+        }}
       >
         <ThemeProvider value={selectedTheme}>
-          <StatusBar barStyle="light-content" />
+          <StatusBar barStyle="dark-content" />
           <Stack
             screenOptions={({ route, navigation }) => ({
               ...(getMainScreenOptions({

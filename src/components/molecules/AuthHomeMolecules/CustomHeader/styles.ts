@@ -47,14 +47,14 @@ const styles = StyleSheet.create({
     lineHeight: 30,
     letterSpacing: 0.5,
   },
-  icons:{
-    flexDirection:"row",
-    gap:moderateScale(8),
+  icons: {
+    flexDirection: "row",
+    gap: moderateScale(8),
   },
-  bellIcon:{
-    borderWidth:1,
-    borderColor:Colors.Neutral300,
-    backgroundColor:Colors.Neutral200
+  bellIcon: {
+    borderWidth: 1,
+    borderColor: Colors.Neutral300,
+    backgroundColor: Colors.Neutral200,
   },
   notificationBtn: {
     width: horizontalScale(40),
@@ -62,6 +62,8 @@ const styles = StyleSheet.create({
     borderRadius: horizontalScale(20),
     backgroundColor: Colors.Neutral100,
     alignItems: "center",
+    borderWidth: 1,
+    borderColor: Colors.Neutral300,
     justifyContent: "center",
   },
   burgerBtn: {

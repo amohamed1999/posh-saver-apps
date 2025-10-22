@@ -77,7 +77,6 @@ export default function Confirmations() {
             <QuotationCardView
               quotationId={data.quotation_id}
               service={String(quotationTypes)}
-              date={data.created_on}
               key={data?.id}
               onPress={() => {
                 handleTouchableNavigation(data);

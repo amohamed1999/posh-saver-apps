@@ -38,7 +38,6 @@ export default function CustomHeader() {
         </Link>
       )}
 
-     
       {!isLoggedIn ? (
         <Link href="/auth/login" style={styles.notificationBtn} asChild>
           <TouchableOpacity>
@@ -46,33 +45,27 @@ export default function CustomHeader() {
           </TouchableOpacity>
         </Link>
       ) : (
-
-       <View style={styles.icons}>
-        <Link
-          href="/profile/notifications"
-          style={styles.notificationBtn}
-          asChild
-        >
-          <TouchableOpacity
-          style={styles.bellIcon}
+        <View style={styles.icons}>
+          <Link
+            href="/profile/notifications"
+            style={styles.notificationBtn}
+            asChild
           >
-            <Icon name="bell" size={24} />
-          </TouchableOpacity>
-        </Link>
+            <TouchableOpacity style={styles.bellIcon}>
+              <Icon name="bell" size={24} />
+            </TouchableOpacity>
+          </Link>
 
-         <Link
-          href="/profile/notifications"
-          style={styles.notificationBtn}
-          asChild
-        >
-          <TouchableOpacity
-          style={styles.bellIcon}
+          <Link
+            href="/profile/notifications"
+            style={styles.notificationBtn}
+            asChild
           >
-            <Icon name="bell" size={24} />
-          </TouchableOpacity>
-        </Link>
-
-       </View>
+            <TouchableOpacity style={styles.bellIcon}>
+              <Icon name="bell" size={24} />
+            </TouchableOpacity>
+          </Link>
+        </View>
       )}
     </View>
   );

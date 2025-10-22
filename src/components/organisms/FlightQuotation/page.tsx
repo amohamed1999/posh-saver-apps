@@ -86,12 +86,7 @@ function FlightQuotationView({
                 </Text>
                 <View style={styles.passengerInfo}>
                   <View style={GlobalStyles.rowJustifyBetween}>
-                    <Text
-                      fontWeight="400"
-                      fontSize={12}
-                      lineHeight={18}
-                      color="Neutral400"
-                    >
+                    <Text fontWeight="400" fontSize={12} lineHeight={18}>
                       {data.client_name}
                     </Text>
                     <Text
@@ -107,12 +102,7 @@ function FlightQuotationView({
                     data.no_of_adults !== undefined &&
                     data.no_of_adults > 0 && (
                       <View style={GlobalStyles.rowJustifyBetween}>
-                        <Text
-                          fontWeight="400"
-                          fontSize={12}
-                          lineHeight={18}
-                          color="Neutral400"
-                        >
+                        <Text fontWeight="400" fontSize={12} lineHeight={18}>
                           Number Of Adults
                         </Text>
                         <Text
@@ -129,12 +119,7 @@ function FlightQuotationView({
                     data.no_of_teens !== undefined &&
                     data.no_of_teens > 0 && (
                       <View style={GlobalStyles.rowJustifyBetween}>
-                        <Text
-                          fontWeight="400"
-                          fontSize={12}
-                          lineHeight={18}
-                          color="Neutral400"
-                        >
+                        <Text fontWeight="400" fontSize={12} lineHeight={18}>
                           Number Of Teens
                         </Text>
                         <Text
@@ -151,12 +136,7 @@ function FlightQuotationView({
                     data.no_of_children !== undefined &&
                     data.no_of_children > 0 && (
                       <View style={GlobalStyles.rowJustifyBetween}>
-                        <Text
-                          fontWeight="400"
-                          fontSize={12}
-                          lineHeight={18}
-                          color="Neutral400"
-                        >
+                        <Text fontWeight="400" fontSize={12} lineHeight={18}>
                           Number Of Childreen
                         </Text>
                         <Text
@@ -173,12 +153,7 @@ function FlightQuotationView({
                     data.no_of_infants !== undefined &&
                     data.no_of_infants > 0 && (
                       <View style={GlobalStyles.rowJustifyBetween}>
-                        <Text
-                          fontWeight="400"
-                          fontSize={12}
-                          lineHeight={18}
-                          color="Neutral400"
-                        >
+                        <Text fontWeight="400" fontSize={12} lineHeight={18}>
                           Number Of Infants
                         </Text>
                         <Text
@@ -193,12 +168,7 @@ function FlightQuotationView({
                     )}
 
                   <View style={GlobalStyles.rowJustifyBetween}>
-                    <Text
-                      fontWeight="400"
-                      fontSize={12}
-                      lineHeight={18}
-                      color="Neutral400"
-                    >
+                    <Text fontWeight="400" fontSize={12} lineHeight={18}>
                       Price
                     </Text>
                     <Text
@@ -214,12 +184,7 @@ function FlightQuotationView({
                     data.taxes_fee !== undefined &&
                     String(data.taxes_fee) !== "0.00" && (
                       <View style={GlobalStyles.rowJustifyBetween}>
-                        <Text
-                          fontWeight="400"
-                          fontSize={12}
-                          lineHeight={18}
-                          color="Neutral400"
-                        >
+                        <Text fontWeight="400" fontSize={12} lineHeight={18}>
                           Taxes
                         </Text>
                         <Text
@@ -236,12 +201,7 @@ function FlightQuotationView({
                     data.discount_credit !== undefined &&
                     data.discount_credit > 0 && (
                       <View style={GlobalStyles.rowJustifyBetween}>
-                        <Text
-                          fontWeight="400"
-                          fontSize={12}
-                          lineHeight={18}
-                          color="Neutral400"
-                        >
+                        <Text fontWeight="400" fontSize={12} lineHeight={18}>
                           Credit
                         </Text>
                         <Text
@@ -262,12 +222,7 @@ function FlightQuotationView({
                     data.discount !== undefined &&
                     String(data.discount) !== "0.00" && (
                       <View style={GlobalStyles.rowJustifyBetween}>
-                        <Text
-                          fontWeight="400"
-                          fontSize={12}
-                          lineHeight={18}
-                          color="Neutral400"
-                        >
+                        <Text fontWeight="400" fontSize={12} lineHeight={18}>
                           Discount
                         </Text>
                         <Text
