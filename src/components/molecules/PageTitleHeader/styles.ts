@@ -5,13 +5,13 @@ import { StyleSheet } from "react-native";
 const styles = StyleSheet.create({
   pageHeader: {
     position: "relative",
-    minHeight: verticalScale(40),
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    marginTop: verticalScale(20),
-    marginBottom: verticalScale(16),
+    padding: moderateScale(20),
+    paddingBottom: moderateScale(16),
     width: "100%",
+    backgroundColor: Colors.Neutral0,
   },
   headerTitle: {
     flex: 1,

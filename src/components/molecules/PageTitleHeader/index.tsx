@@ -29,8 +29,8 @@ export default function PageTitleHeader({
             <Text
               fontSize={18}
               lineHeight={24}
-              color="Dark100"
               fontFamily="Poppins700"
+              color="Dark100"
             >
               {title}
             </Text>

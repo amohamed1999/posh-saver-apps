@@ -1,3 +1,3 @@
-import TermsAndConditions from "@/components/pages/TermsAndConditions";
+import TermsAndConditions from "@/components/pages/TermsAndConditionsPosh";
 
 export default TermsAndConditions;
