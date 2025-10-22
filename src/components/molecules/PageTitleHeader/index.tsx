@@ -1,4 +1,4 @@
-import { TouchableOpacity, View } from "react-native";
+import { StyleProp, TouchableOpacity, View, ViewStyle } from "react-native";
 import Icon from "@/components/atoms/Icon";
 import Colors from "@/constants/Colors";
 import Text from "@/components/atoms/Text";
@@ -8,23 +8,30 @@ import styles from "./styles";
 
 export default function PageTitleHeader({
   showSecondaryHeader,
+  customContainerStyle,
 }: {
   showSecondaryHeader?: boolean;
+  customContainerStyle?: StyleProp<ViewStyle>;
 }) {
   const handleGoBack = () => router.back();
   const params = useLocalSearchParams();
   const { title } = params;
   return (
-    <View>
+    <View style={customContainerStyle}>
       {showSecondaryHeader ? (
         <View style={styles.pageHeader}>
           {title !== "Profile" && (
             <TouchableOpacity onPress={handleGoBack} style={styles.ArrowIcon}>
-              <Icon name="arrow-left" size={24} color={Colors.Dark} />
+              <Icon name="arrow-left" size={24} color={Colors.Dark100} />
             </TouchableOpacity>
           )}
           <View style={styles.headerTitle}>
-            <Text fontSize={16} lineHeight={19} color="White">
+            <Text
+              fontSize={18}
+              lineHeight={24}
+              fontFamily="Poppins700"
+              color="Dark100"
+            >
               {title}
             </Text>
           </View>

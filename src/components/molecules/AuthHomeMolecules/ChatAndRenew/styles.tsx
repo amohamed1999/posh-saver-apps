@@ -7,16 +7,13 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: "row",
     gap: Spacing.x4,
-  },
-  btn: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: Spacing.x2,
-    backgroundColor: Colors.Gold,
-    flex: 1,
-    minHeight: moderateScale(56),
+    width: "100%",
+    backgroundColor: Colors.Primary300,
+    borderRadius: Spacing.x2,
     justifyContent: "center",
-    borderRadius: moderateScale(100),
+  },
+  textCustomStyle: {
+    marginLeft: moderateScale(8),
   },
 });
 

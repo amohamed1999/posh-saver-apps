@@ -1,16 +1,22 @@
 import { StyleSheet } from "react-native";
 import { moderateScale } from "@/constants/Metrics";
 import Colors from "@/constants/Colors";
+import Spacing from "@/constants/Spacing";
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
     justifyContent: "center",
+    backgroundColor: Colors.White,
   },
   registerContainer: {
     paddingHorizontal: moderateScale(18),
     paddingVertical: moderateScale(28),
     marginTop: moderateScale(16),
+  },
+  TextContainer: {
+    marginTop: Spacing.x7,
+    gap: 6,
   },
   formContainer: {
     marginTop: moderateScale(30),
@@ -20,7 +26,7 @@ const styles = StyleSheet.create({
     fontSize: moderateScale(16),
   },
   placeholderStyle: {
-    color: Colors.Neutral400,
+    color: Colors.Dark300,
     width: "100%",
   },
   selectInputHeight: {
@@ -29,7 +35,7 @@ const styles = StyleSheet.create({
   },
   inputSearchStyle: {
     borderRadius: moderateScale(8),
-    borderColor: Colors.Neutral400,
+    borderColor: Colors.Neutral300,
     width: "80%",
     paddingVertical: moderateScale(6),
     margin: "auto",
@@ -38,12 +44,12 @@ const styles = StyleSheet.create({
   inputContainer: {
     width: "100%",
     alignItems: "center",
-    borderRadius: moderateScale(28),
+    borderRadius: moderateScale(8),
     borderWidth: 1,
-    borderColor: Colors.Neutral400,
+    borderColor: Colors.Neutral300,
     backgroundColor: "transparent",
     paddingHorizontal: moderateScale(21),
-    color: Colors.Neutral400,
+    color: Colors.Dark,
   },
   nameContainer: {
     flexDirection: "row",
@@ -61,6 +67,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     textAlign: "center",
     alignItems: "center",
+    flexDirection: "row",
     // gap: moderateScale(16),
   },
 });

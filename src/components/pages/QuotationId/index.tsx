@@ -23,7 +23,7 @@ import AccommodationQuotationView from "@/components/organisms/AccommodationQuot
 import FlightQuotationView from "@/components/organisms/FlightQuotation/page";
 import GeneralQuotationView from "@/components/organisms/GeneralQuotation/page";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
-import CollapsibleView from "@/components/molecules/CollapseMolecule";
+import CollapsibleView from "@/components/molecules/CollapseMoleculePosh";
 import Status from "@/components/atoms/StatusChip";
 import HandleErrors from "@/utils/handleErrors";
 import { useFocusEffect } from "@react-navigation/native";
@@ -147,81 +147,41 @@ export default function QuotationDetails() {
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     {quotation?.customer?.first_name}
                     {quotation?.customer?.last_name}
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {dayjs(quotation?.created_on).format("DD/MM/YYYY")}
                   </Text>
                 </View>
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     Reference
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {quotation?.quotation_id}
                   </Text>
                 </View>
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     Membership
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {quotation?.membership_name}
                   </Text>
                 </View>
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     Quotation Status
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {quotation?.status?.toUpperCase()}
                   </Text>
                 </View>
@@ -293,22 +253,12 @@ export default function QuotationDetails() {
                 ))
               : null}
             {quotationId && (
-              <CollapsibleView title="Quotation Total">
+              <CollapsibleView title="Quotation Total" titleColor="Dark100">
                 <View style={GlobalStyles.rowJustifyBetween}>
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontFamily="Poppins400" fontSize={14} lineHeight={18}>
                     Total
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontFamily="Poppins600" fontSize={14} lineHeight={21}>
                     {CurrencyFormatter.format(Number(quotation?.total))}
                   </Text>
                 </View>
@@ -328,7 +278,10 @@ export default function QuotationDetails() {
             ) : null}
 
             {quotation?.cancellation_request_status !== null ? (
-              <CollapsibleView title=" Cancellation Request Status">
+              <CollapsibleView
+                title=" Cancellation Request Status"
+                titleColor="Dark100"
+              >
                 <View
                   style={[GlobalStyles.rowJustifyBetween, styles.customStyle]}
                 >
@@ -449,14 +402,14 @@ export default function QuotationDetails() {
                   onPress={() => setIsCancelModalVisible(false)}
                   style={{
                     width: "100%",
-                    backgroundColor: Colors.Gold,
+                    backgroundColor: Colors.Primary300,
                     padding: 10,
                     borderRadius: 10,
                     alignItems: "center",
                   }}
                 >
                   <Text
-                    color="Dark"
+                    color="White"
                     fontFamily="font600"
                     fontSize={14}
                     lineHeight={24}
