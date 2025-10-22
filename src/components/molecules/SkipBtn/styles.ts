@@ -3,12 +3,11 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
   skipBtn: {
-    paddingLeft: Spacing.x8,
-    paddingBottom: Spacing.x8,
+    paddingLeft: Spacing.x4,
+    paddingBottom: Spacing.x4,
     position: "absolute",
     right: Spacing.x4,
-    top: Spacing.x5,
-    textDecorationLine: "underline",
+    top: -Spacing.x2,
   },
 });
 

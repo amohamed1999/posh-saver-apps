@@ -20,10 +20,12 @@ export default function ProfileTab({
       <LinearGradient
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 0 }}
-        colors={membershipColors}
+        colors={membershipColors as [string, string, string]}
         style={styles.membershipContainer}
       >
-        <Text fontSize={12}>{membershipName}</Text>
+        <Text fontSize={12} color="Neutral100">
+          {membershipName}
+        </Text>
       </LinearGradient>
       {img ? (
         <Img
@@ -35,7 +37,9 @@ export default function ProfileTab({
       ) : (
         <View style={styles.circleContainer}>
           <View style={styles.innerCircle}>
-            <Text fontWeight="700">{name}</Text>
+            <Text fontWeight="700" color="Neutral100">
+              {name}
+            </Text>
           </View>
         </View>
       )}
