@@ -2,7 +2,6 @@ import { Currencies } from "./currency";
 
 export type InvoiceStatus = "pending" | "approved" | "rejected";
 
-
 export interface GetInvoicesParams {
   currency?: keyof Currencies;
   page?: number;
@@ -28,5 +27,3 @@ export interface Invoice {
   customer: number;
   created_at: string;
 }
-
-

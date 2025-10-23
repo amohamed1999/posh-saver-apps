@@ -17,7 +17,8 @@ export const invoicesApi = api.injectEndpoints({
 
     getInvoiceByStatus: build.query<
       PaginatedResponse<Invoice>,
-      GetInvoicesParams>({
+      GetInvoicesParams
+    >({
       query: (params) => {
         const queryString = new URLSearchParams(
           params as Record<string, string>
@@ -27,8 +28,6 @@ export const invoicesApi = api.injectEndpoints({
         };
       },
     }),
-
-
 
     createInvoice: build.mutation<Invoice, FormData>({
       query: (formData) => ({

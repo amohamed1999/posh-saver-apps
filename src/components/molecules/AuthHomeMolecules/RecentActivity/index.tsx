@@ -1,4 +1,4 @@
-import { View} from "react-native";
+import { View } from "react-native";
 import Text from "@/components/atoms/Text";
 import { useGetCustomersQuery } from "@/apis/services/customers";
 import HomeQuotationCardView from "../HomeQuotationCardView";
@@ -7,16 +7,11 @@ import { Link, useRouter } from "expo-router";
 import HistoryInvoices from "@/components/pages/HistoryInvoices";
 export default function RecentActivity() {
   const { data: userData } = useGetCustomersQuery({ page_size: 1 });
- 
-
-
 
   const router = useRouter();
-
   const handleTouchableNavigation = () => {
     router.push({
-      pathname: "/invoicesHistory",
-      params: { title: "Invoices History" },
+      pathname: "/profile/invoices",
     });
   };
 
@@ -41,13 +36,11 @@ export default function RecentActivity() {
         >
           See all
         </Text>
-        
       </View>
 
-          <View style={{alignSelf:"center"}}>
-            <HistoryInvoices isHome={false}/>
-          </View>
-
+      <View style={{ alignSelf: "center" }}>
+        <HistoryInvoices isHome={false} />
+      </View>
     </View>
   );
 }

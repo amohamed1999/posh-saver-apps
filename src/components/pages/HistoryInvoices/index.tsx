@@ -1,19 +1,21 @@
 import { useGetInvoiceByStatusQuery } from "@/apis/services/invoice";
 import Text from "@/components/atoms/Text";
-import { View, ActivityIndicator , FlatList } from "react-native";
+import { View, ActivityIndicator, FlatList } from "react-native";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import ScreenWrapper from "@/components/templates/ScreenWrapper";
 import HomePageTransaction from "@/components/molecules/HomePageTransaction";
 import Colors from "@/constants/Colors";
 
-
-interface show{
-    isHome:boolean
+interface show {
+  isHome: boolean;
 }
 
-function HistoryInvoices({isHome=true}:show) {
-  const { data: historyInvoices, isLoading, isError } = useGetInvoiceByStatusQuery();
-  console.log("your history invoices ✅✅✅", historyInvoices);
+function HistoryInvoices({ isHome = true }: show) {
+  const {
+    data: historyInvoices,
+    isLoading,
+    isError,
+  } = useGetInvoiceByStatusQuery();
 
   if (isLoading) {
     return (
@@ -37,24 +39,24 @@ function HistoryInvoices({isHome=true}:show) {
     <>
       {isHome && <PageTitleHeader showSecondaryHeader />}
       <ScreenWrapper>
-     <FlatList
-       data={historyInvoices?.results || []}
-       keyExtractor={(item) => item.id.toString()}
-       contentContainerStyle={{ marginBottom:10}}
-       renderItem={({item})=>{
-        return(
-            <>
-            <HomePageTransaction amount={item.amount}/>
-            </>
-        )
-       }}
-       
-     />
-
+        <FlatList
+          data={historyInvoices?.results || []}
+          keyExtractor={(item) => item.id.toString()}
+          contentContainerStyle={{ marginBottom: 10 }}
+          renderItem={({ item }) => {
+            return (
+              <>
+                <HomePageTransaction
+                  amount={item.amount}
+                  invociesid={item.id}
+                />
+              </>
+            );
+          }}
+        />
       </ScreenWrapper>
     </>
   );
 }
 
 export default HistoryInvoices;
-
