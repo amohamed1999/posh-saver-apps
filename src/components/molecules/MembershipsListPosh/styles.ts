@@ -63,7 +63,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     backgroundColor: Colors.Secondary400,
-    padding: Spacing.x4,
+    padding: Spacing.x2,
     borderRadius: Spacing.x2,
   },
   circle: {

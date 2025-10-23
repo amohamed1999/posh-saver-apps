@@ -40,7 +40,10 @@ export const styles = StyleSheet.create({
     borderRadius: Spacing.x2,
     justifyContent: "center",
     alignItems: "center",
-    padding: moderateScale(16),
+    padding: Spacing.x2,
     gap: moderateScale(8),
   },
+  space:{
+    marginLeft:8
+  }
 });

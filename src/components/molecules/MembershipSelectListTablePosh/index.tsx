@@ -2,6 +2,8 @@ import { View, ImageBackground, TouchableOpacity } from "react-native";
 import Text from "@/components/atoms/Text";
 import { Ionicons } from "@expo/vector-icons";
 import { styles } from "./styles";
+import Button from "@/components/atoms/Button";
+import Colors from "@/constants/Colors";
 export default function PlatinumCard() {
   return (
     <>
@@ -34,7 +36,7 @@ export default function PlatinumCard() {
               Subscription Fee
             </Text>
             <Text
-              fontFamily="Poppins600"
+              fontFamily="BigShouldersDisplay_600SemiBold"
               fontSize={34}
               lineHeight={51}
               color="Secondary600"
@@ -74,7 +76,7 @@ export default function PlatinumCard() {
             lineHeight={21}
             color="Dark300"
           >
-            Up to{" "}
+            Up to {""}
             <Text
               fontFamily="Poppins600"
               fontSize={14}
@@ -120,13 +122,8 @@ export default function PlatinumCard() {
             wallet balance.
           </Text>
 
-          {/* الزر */}
-          <TouchableOpacity style={styles.button}>
-            <Text fontFamily="Poppins600" lineHeight={24} fontSize={16}>
-              Join Now
-            </Text>
-            <Ionicons name="open-outline" size={18} color="#fff" />
-          </TouchableOpacity>
+
+               <Button title="Join Now"  fontFamily="Poppins600" fontSize={16} color="Neutral0" buttonCustomStyle={styles.button} borderColor={Colors.Secondary400} IconName="open-outline" textCustomStyle={styles.space}/>
         </View>
       </View>
     </>
