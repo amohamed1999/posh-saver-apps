@@ -395,7 +395,7 @@ export default function ProfileDetails() {
             <View style={styles.detailsItemContainer}>
               <View style={styles.detailsItem}>
                 <Text
-                  color="White"
+                  color="Dark100"
                   fontSize={14}
                   lineHeight={21}
                   fontWeight={600}
@@ -403,7 +403,7 @@ export default function ProfileDetails() {
                   {data.label}
                 </Text>
                 <Text
-                  color="Neutral400"
+                  color="Dark300"
                   fontSize={14}
                   lineHeight={21}
                   fontWeight={300}
@@ -418,7 +418,7 @@ export default function ProfileDetails() {
                   setIsEditVisible(true);
                 }}
               >
-                <Icon name="edit" size={24} color={Colors.Gold} />
+                <Icon name="edit" size={24} color={Colors.Dark300} />
               </TouchableOpacity>
             </View>
             {idx !== accountData.length - 1 && <View style={styles.line} />}

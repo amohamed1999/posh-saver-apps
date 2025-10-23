@@ -38,6 +38,7 @@ const Colors = {
   Secondary700: "#736845",
 
   Danger100: "#FFEBEA",
+  Danger500:"#D92D20",
   Danger700: "#F00029",
   Danger800: "#BA2532",
   Danger900: "#981B25",
@@ -54,6 +55,7 @@ const Colors = {
   slateGray: "#475467",
   Gray: "#222222",
   BrandBlue: "#171131",
+  MidnightBlue:"#000E22",
   BrandBlueLight: "#E6E6E9",
   Neutralborder: "#2B2741",
   Gold: "#d4a742",

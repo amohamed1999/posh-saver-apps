@@ -29,7 +29,6 @@ const styles = StyleSheet.create({
   cardInfoContainer: {
     display: "flex",
     flexDirection: "row",
-    backgroundColor: Colors.BrandBlue,
     borderRadius: moderateScale(18),
     marginBottom: Spacing.x4,
     paddingVertical: moderateScale(10),

@@ -47,14 +47,24 @@ export default function ProfileDetails() {
         <View style={styles.profileTabContainer}>
           <View style={styles.circleContainer}>
             <View style={styles.innerCircle}>
-              <Text fontWeight="700" fontSize={24}>
+              <Text
+                fontWeight="600"
+                fontSize={24}
+                color="MidnightBlue"
+                fontFamily="BigShoulders_600SemiBold"
+              >
                 {userData?.results[0]?.first_name[0]}
                 {userData?.results[0]?.last_name[0]}
               </Text>
             </View>
           </View>
           <View style={styles.membershipNameContainer}>
-            <Text fontSize={18} fontWeight="700" lineHeight={24}>
+            <Text
+              fontSize={20}
+              fontWeight="700"
+              lineHeight={24}
+              color="Dark100"
+            >
               {userData?.results[0]?.first_name}{" "}
               {userData?.results[0]?.last_name}
             </Text>
@@ -64,7 +74,12 @@ export default function ProfileDetails() {
               colors={membershipColors}
               style={styles.membershipNameChip}
             >
-              <Text fontSize={12} fontWeight={400} lineHeight={18}>
+              <Text
+                fontSize={12}
+                fontWeight={400}
+                lineHeight={18}
+                color="Neutral0"
+              >
                 {userData?.results[0]?.cards[0]?.membership?.name}
               </Text>
             </LinearGradient>
@@ -72,7 +87,7 @@ export default function ProfileDetails() {
         </View>
         <Link href={"/profile/profile-details" as Href} asChild>
           <TouchableOpacity style={styles.circleeditContainer}>
-            <Icon name="edit-outline" size={20} color={Colors.BrandBlue} />
+            <Icon name="edit-outline" size={20} color={Colors.MidnightBlue} />
           </TouchableOpacity>
         </Link>
       </View>
@@ -90,24 +105,22 @@ export default function ProfileDetails() {
                     name={item.icon}
                     size={24}
                     color={
-                      item?.title === "Logout" ? Colors.Gold : Colors.Neutral400
+                      item?.title === "Logout"
+                        ? Colors.Danger500
+                        : Colors.Dark300
                     }
                   />
                   <Text
                     fontSize={14}
                     lineHeight={21}
                     fontWeight={600}
-                    color={item?.title === "Logout" ? "Gold" : "Neutral400"}
+                    color={item?.title === "Logout" ? "Danger500" : "Dark300"}
                   >
                     {item?.title}
                   </Text>
                 </View>
                 {item?.title !== "Logout" && (
-                  <Icon
-                    color={Colors.Neutral400}
-                    name="arrow-right"
-                    size={24}
-                  />
+                  <Icon color={Colors.Dark300} name="arrow-right" size={24} />
                 )}
               </TouchableOpacity>
             </Link>

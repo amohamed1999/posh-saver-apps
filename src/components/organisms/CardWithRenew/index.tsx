@@ -12,6 +12,7 @@ import HandleErrors from "@/utils/handleErrors";
 import Colors from "@/constants/Colors";
 import { memo } from "react";
 import styles from "./style";
+import { LinearGradient } from "expo-linear-gradient";
 
 function CardWithRenew() {
   const { data: userData } = useGetCustomersQuery({ page_size: 1 });
@@ -32,7 +33,12 @@ function CardWithRenew() {
   };
 
   return (
-    <View style={styles.cardInfoContainer}>
+    <LinearGradient
+      colors={["#000000", "#666666"]}
+      start={{ x: 0, y: 0 }}
+      end={{ x: 1, y: 0 }}
+      style={styles.cardInfoContainer}
+    >
       <View style={styles.cardView}>
         <CustomCreditCard
           letterType={
@@ -117,7 +123,7 @@ function CardWithRenew() {
             />
           )}
       </View>
-    </View>
+    </LinearGradient>
   );
 }
 
