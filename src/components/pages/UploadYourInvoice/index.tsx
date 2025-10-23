@@ -41,7 +41,7 @@ export default function UploadYourInvoice() {
   } = useForm<FormValues>({
     defaultValues: {
       amount: "",
-      currency: "",
+      currency: "GBP",
       file: null,
     },
   });
