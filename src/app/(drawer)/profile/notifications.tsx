@@ -1,3 +1,3 @@
-import Notifications from "@/components/pages/NotificationsPosh";
+import Notifications from "@/components/pages/Notifications";
 
 export default Notifications;
