@@ -6,15 +6,16 @@ import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import NotifData from "@/components/molecules/Notification_Molecule";
 import {
   View,
-  TouchableOpacity,
   FlatList,
   ActivityIndicator,
   RefreshControl,
+  Image,
 } from "react-native";
 import moment from "moment";
 import { useGetNotificationsQuery } from "@/apis/services/notifications";
 import Colors from "@/constants/Colors";
 import styles from "./styles";
+import { moderateScale } from "@/constants/Metrics";
 
 export default function Notifications() {
   const filters = ["All", "Offer", "Quotation", "Confirmation"];
@@ -47,26 +48,6 @@ export default function Notifications() {
     <ScreenWrapper>
       <PageTitleHeader showSecondaryHeader />
       <View style={styles.scrolllview}>
-        <View style={styles.filter}>
-          {filters.map((item, index) => (
-            <TouchableOpacity
-              key={index}
-              style={
-                activeFilter === index
-                  ? styles.active_FilterItem
-                  : styles.filterItem
-              }
-              onPress={() => {
-                setPage(1);
-                setActiveFilter(index);
-              }}
-            >
-              <Text fontSize={14} fontWeight="light" color="Neutral400">
-                {item}
-              </Text>
-            </TouchableOpacity>
-          ))}
-        </View>
         <FlatList
           refreshControl={
             <RefreshControl
@@ -78,10 +59,7 @@ export default function Notifications() {
           keyExtractor={(item) => String(item.id)}
           renderItem={({ item, index }) => {
             return (
-              <View
-                style={{ marginHorizontal: 2, marginVertical: 16 }}
-                key={index}
-              >
+              <View style={styles.container} key={index}>
                 <NotifData
                   title={item.title}
                   description={item.description}
@@ -107,6 +85,41 @@ export default function Notifications() {
           ListFooterComponent={
             isLoading || isFetching ? (
               <ActivityIndicator color={Colors.Gold} />
+            ) : null
+          }
+          ListEmptyComponent={
+            !isLoading ? (
+              <View style={styles.containerIcon}>
+                <View>
+                  <Image
+                    source={require("@/assets/images/notifi.png")}
+                    width={moderateScale(190)}
+                    height={moderateScale(220)}
+                    resizeMode="contain"
+                  />
+                </View>
+
+                <View style={styles.content}>
+                  <Text
+                    fontSize={28}
+                    lineHeight={42}
+                    fontFamily="BigShoulders_600SemiBold"
+                    color="Dark100"
+                  >
+                    All Caught Up!
+                  </Text>
+                  <Text
+                    fontSize={14}
+                    lineHeight={21}
+                    fontFamily="Poppins400"
+                    color="Dark300"
+                    style={styles.desc}
+                  >
+                    You have no new notifications. We'll let you know when your
+                    cashback is processed or your booking is updated.
+                  </Text>
+                </View>
+              </View>
             ) : null
           }
         />

@@ -18,6 +18,7 @@ const Colors = {
   Neutral500: "#D9E1E7",
   Neutral600: "#999999",
   Neutral700: "#3F444D",
+  Neutral800: "#717182",
 
   Primary0: "#E7EAE9",
   Primary100: "#DBDFDE",
