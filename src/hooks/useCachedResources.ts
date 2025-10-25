@@ -7,11 +7,11 @@ import {
   Poppins_700Bold,
 } from "@expo-google-fonts/poppins";
 import {
-  BigShouldersDisplay_400Regular,
-  BigShouldersDisplay_500Medium,
-  BigShouldersDisplay_600SemiBold,
-  BigShouldersDisplay_700Bold,
-} from "@expo-google-fonts/big-shoulders-display";
+  BigShoulders_400Regular,
+  BigShoulders_500Medium,
+  BigShoulders_600SemiBold,
+  BigShoulders_700Bold,
+} from "@expo-google-fonts/big-shoulders";
 import { useEffect } from "react";
 import * as SplashScreen from "expo-splash-screen";
 
@@ -31,10 +31,10 @@ export default function useCachedResources() {
     Poppins500: Poppins_500Medium,
     Poppins600: Poppins_600SemiBold,
     Poppins700: Poppins_700Bold,
-    BigShouldersDisplay_400Regular,
-    BigShouldersDisplay_500Medium,
-    BigShouldersDisplay_600SemiBold,
-    BigShouldersDisplay_700Bold,
+    BigShoulders_400Regular,
+    BigShoulders_500Medium,
+    BigShoulders_600SemiBold,
+    BigShoulders_700Bold,
     font300,
     font400,
     font500,

@@ -11,8 +11,6 @@
       "buildNumber": "1.0.0",
       "associatedDomains": [
         "applinks:poshsaver.com",
-        "applinks:poshsaver.bit68.com",
-        "applinks:poshsaver.com",
         "applinks:poshsaver.bit68.com"
       ],
       "supportsTablet": false,
@@ -27,21 +25,6 @@
     "android": {
       "versionCode": 1,
       "intentFilters": [
-        {
-          "action": "VIEW",
-          "autoVerify": true,
-          "data": [
-            {
-              "scheme": "https",
-              "host": "poshsaver.com"
-            },
-            {
-              "scheme": "https",
-              "host": "poshsaver.bit68.com"
-            }
-          ],
-          "category": ["BROWSABLE", "DEFAULT"]
-        },
         {
           "action": "VIEW",
           "autoVerify": true,

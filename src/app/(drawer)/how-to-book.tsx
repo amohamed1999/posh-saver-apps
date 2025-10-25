@@ -1,3 +1,3 @@
-import HowToBook from "@/components/pages/HowToBook";
+import HowToBook from "@/components/pages/HowItWorkPosh";
 
 export default HowToBook;

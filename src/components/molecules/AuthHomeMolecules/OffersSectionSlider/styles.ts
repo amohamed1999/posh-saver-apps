@@ -20,15 +20,15 @@ const styles = StyleSheet.create({
   },
   sliderImage: {
     width: "100%",
-    height: moderateScale(130),
-    borderRadius: moderateScale(28),
+    height: moderateScale(147),
+    borderRadius: moderateScale(18),
   },
   DarkOverlay: {
     position: "absolute",
     backgroundColor: "#07012380",
     width: "100%",
-    height: moderateScale(130),
-    borderRadius: moderateScale(28),
+    height: moderateScale(147),
+    borderRadius: moderateScale(18),
   },
   sliderTitleContainer: {
     position: "absolute",
@@ -44,11 +44,11 @@ const styles = StyleSheet.create({
   },
   learnMoreBtn: {
     flexShrink: 1,
+    backgroundColor: Colors.Neutral100,
     paddingHorizontal: Spacing.x3,
     paddingVertical: Spacing.x2,
-    backgroundColor: Colors.Gold,
     alignSelf: "flex-end",
-    borderRadius: moderateScale(100),
+    borderRadius: moderateScale(8),
   },
 });
 

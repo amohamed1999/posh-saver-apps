@@ -3,7 +3,7 @@ import { View, ScrollView } from "react-native";
 import GlobalStyles from "@/constants/GlobalStyles";
 import { usePathname } from "expo-router";
 import Text from "@/components/atoms/Text";
-import CollapsibleView from "@/components/molecules/CollapseMolecule";
+import CollapsibleView from "@/components/molecules/CollapseMoleculePosh";
 import styles from "./styles";
 import { AccommodationQuotation } from "../../../apis/types/accommodationQuotation";
 
@@ -31,109 +31,53 @@ function AccommodationQuotationView({
           <ScrollView style={styles.passengerContainer}>
             <View style={styles.passengerInfo}>
               <View style={GlobalStyles.rowJustifyBetween}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   City{" "}
                 </Text>
-                <Text
-                  fontWeight="600"
-                  fontSize={14}
-                  lineHeight={21}
-                  color="BrandBlueLight"
-                >
+                <Text fontWeight="600" fontSize={14} lineHeight={21}>
                   {data?.city_name} {data?.country_name}
                 </Text>
               </View>
               <View style={GlobalStyles.rowJustifyBetween}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   Check-in Date
                 </Text>
-                <Text
-                  fontWeight="600"
-                  fontSize={14}
-                  lineHeight={21}
-                  color="BrandBlueLight"
-                >
+                <Text fontWeight="600" fontSize={14} lineHeight={21}>
                   {dayjs(data?.check_in_date).format("DD/MM/YY")}
                 </Text>
               </View>
               <View style={GlobalStyles.rowJustifyBetween}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   Check-out Date
                 </Text>
-                <Text
-                  fontWeight="600"
-                  fontSize={14}
-                  lineHeight={21}
-                  color="BrandBlueLight"
-                >
+                <Text fontWeight="600" fontSize={14} lineHeight={21}>
                   {dayjs(data?.check_out_date).format("DD/MM/YY")}
                 </Text>
               </View>
               <View style={GlobalStyles.rowJustifyBetween}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   Rating
                 </Text>
-                <Text
-                  fontWeight="600"
-                  fontSize={14}
-                  lineHeight={21}
-                  color="BrandBlueLight"
-                >
+                <Text fontWeight="600" fontSize={14} lineHeight={21}>
                   {data?.rating} Stars
                 </Text>
               </View>
               <View style={GlobalStyles.rowJustifyBetween}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   Board Type
                 </Text>
-                <Text
-                  fontWeight="600"
-                  fontSize={14}
-                  lineHeight={21}
-                  color="BrandBlueLight"
-                >
+                <Text fontWeight="600" fontSize={14} lineHeight={21}>
                   {data?.board_type}
                 </Text>
               </View>
               <View style={GlobalStyles.rowJustifyBetween}>
-                <Text
-                  fontWeight="400"
-                  fontSize={12}
-                  lineHeight={18}
-                  color="Neutral400"
-                >
+                <Text fontWeight="400" fontSize={12} lineHeight={18}>
                   Address
                 </Text>
                 <Text
                   fontWeight="600"
                   fontSize={14}
                   lineHeight={21}
-                  color="BrandBlueLight"
                   style={{ flexShrink: 1 }}
                 >
                   {data?.address}
@@ -141,20 +85,10 @@ function AccommodationQuotationView({
               </View>
               {sortedParams?.map((param) => (
                 <View style={GlobalStyles.rowJustifyBetween} key={param?.name}>
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontWeight="400" fontSize={12} lineHeight={18}>
                     {param?.name}
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontWeight="600" fontSize={14} lineHeight={21}>
                     {param?.value}
                   </Text>
                 </View>
@@ -174,20 +108,10 @@ function AccommodationQuotationView({
               </Text>
               <View style={styles.roomContainer}>
                 <View style={GlobalStyles.rowJustifyBetween}>
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontWeight="400" fontSize={12} lineHeight={18}>
                     Adults
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontWeight="600" fontSize={14} lineHeight={21}>
                     {room.adults}
                   </Text>
                 </View>
@@ -195,20 +119,10 @@ function AccommodationQuotationView({
                   room?.children !== null &&
                   room?.children !== "0" && (
                     <View style={GlobalStyles.rowJustifyBetween}>
-                      <Text
-                        fontWeight="400"
-                        fontSize={12}
-                        lineHeight={18}
-                        color="Neutral400"
-                      >
+                      <Text fontWeight="400" fontSize={12} lineHeight={18}>
                         Children
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         {room.children}
                       </Text>
                     </View>
@@ -218,20 +132,10 @@ function AccommodationQuotationView({
                   room?.children_age !== "0" &&
                   room?.children_age !== "" && (
                     <View style={GlobalStyles.rowJustifyBetween}>
-                      <Text
-                        fontWeight="400"
-                        fontSize={12}
-                        lineHeight={18}
-                        color="Neutral400"
-                      >
+                      <Text fontWeight="400" fontSize={12} lineHeight={18}>
                         Age
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         {room.children_age}
                       </Text>
                     </View>
@@ -240,38 +144,18 @@ function AccommodationQuotationView({
                 {current_path.includes("quotation") && (
                   <>
                     <View style={GlobalStyles.rowJustifyBetween}>
-                      <Text
-                        fontWeight="400"
-                        fontSize={12}
-                        lineHeight={18}
-                        color="Neutral400"
-                      >
+                      <Text fontWeight="400" fontSize={12} lineHeight={18}>
                         Room Price
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         {CurrencyFormatter.format(Number(room?.price))}
                       </Text>
                     </View>
                     <View style={GlobalStyles.rowJustifyBetween}>
-                      <Text
-                        fontWeight="400"
-                        fontSize={12}
-                        lineHeight={18}
-                        color="Neutral400"
-                      >
+                      <Text fontWeight="400" fontSize={12} lineHeight={18}>
                         Room Discount
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         {room.discount}%
                       </Text>
                     </View>
@@ -285,7 +169,6 @@ function AccommodationQuotationView({
                         fontWeight="400"
                         fontSize={12}
                         lineHeight={18}
-                        color="Neutral400"
                         style={styles.creditText}
                       >
                         Credit (can Be Used On any Future Refundable Hotel
@@ -295,7 +178,6 @@ function AccommodationQuotationView({
                         fontWeight="600"
                         fontSize={14}
                         lineHeight={21}
-                        color="BrandBlueLight"
                         style={styles.creditResponse}
                       >
                         {room.discount_credit}%
@@ -306,20 +188,10 @@ function AccommodationQuotationView({
                       </Text>
                     </View>
                     <View style={GlobalStyles.rowJustifyBetween}>
-                      <Text
-                        fontWeight="400"
-                        fontSize={12}
-                        lineHeight={18}
-                        color="Neutral400"
-                      >
+                      <Text fontWeight="400" fontSize={12} lineHeight={18}>
                         Taxes
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         {CurrencyFormatter.format(Number(room?.taxes_fee))}
                       </Text>
                     </View>
@@ -343,16 +215,10 @@ function AccommodationQuotationView({
                         fontWeight="400"
                         fontSize={12}
                         lineHeight={18}
-                        color="Neutral400"
                       >
                         City Tax (payable Directly At The Property)
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         Approx{" "}
                         {CurrencyFormatter.format(Number(data?.city_tax))}
                       </Text>
@@ -367,16 +233,10 @@ function AccommodationQuotationView({
                         fontWeight="400"
                         fontSize={12}
                         lineHeight={18}
-                        color="Neutral400"
                       >
                         Tourism Fee (payable Directly At The Property)
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         Approx{" "}
                         {CurrencyFormatter.format(Number(data?.tourism_fee))}
                       </Text>
@@ -391,17 +251,11 @@ function AccommodationQuotationView({
                         fontWeight="400"
                         fontSize={12}
                         lineHeight={18}
-                        color="Neutral400"
                       >
                         Damage Deposit (payable Directly At The Property,
                         Refundable At Check-out)
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         Approx{" "}
                         {CurrencyFormatter.format(Number(data?.damage_deposit))}
                       </Text>
@@ -410,20 +264,10 @@ function AccommodationQuotationView({
                 {!!Number(data?.total_price_before_discount) &&
                   !!Number(data?.discount_credit_total_amount) && (
                     <View style={GlobalStyles.rowJustifyBetween}>
-                      <Text
-                        fontWeight="400"
-                        fontSize={12}
-                        lineHeight={18}
-                        color="Neutral400"
-                      >
+                      <Text fontWeight="400" fontSize={12} lineHeight={18}>
                         Price Before Discount
                       </Text>
-                      <Text
-                        fontWeight="600"
-                        fontSize={14}
-                        lineHeight={21}
-                        color="BrandBlueLight"
-                      >
+                      <Text fontWeight="600" fontSize={14} lineHeight={21}>
                         {CurrencyFormatter.format(
                           Number(data?.total_price_before_discount)
                         )}
@@ -433,20 +277,10 @@ function AccommodationQuotationView({
 
                 {Number(data.total_discount_amount) !== 0 && (
                   <View style={GlobalStyles.rowJustifyBetween}>
-                    <Text
-                      fontWeight="400"
-                      fontSize={12}
-                      lineHeight={18}
-                      color="Neutral400"
-                    >
+                    <Text fontWeight="400" fontSize={12} lineHeight={18}>
                       Total Discount Amount{" "}
                     </Text>
-                    <Text
-                      fontWeight="600"
-                      fontSize={14}
-                      lineHeight={21}
-                      color="BrandBlueLight"
-                    >
+                    <Text fontWeight="600" fontSize={14} lineHeight={21}>
                       -{" "}
                       {CurrencyFormatter.format(
                         Number(data.total_discount_amount)
@@ -457,20 +291,10 @@ function AccommodationQuotationView({
 
                 {Number(data.amount_deducted_from_wallet) !== 0 && (
                   <View style={GlobalStyles.rowJustifyBetween}>
-                    <Text
-                      fontWeight="400"
-                      fontSize={12}
-                      lineHeight={18}
-                      color="Neutral400"
-                    >
+                    <Text fontWeight="400" fontSize={12} lineHeight={18}>
                       Amount Deducted From Wallet{" "}
                     </Text>
-                    <Text
-                      fontWeight="600"
-                      fontSize={14}
-                      lineHeight={21}
-                      color="BrandBlueLight"
-                    >
+                    <Text fontWeight="600" fontSize={14} lineHeight={21}>
                       -{" "}
                       {CurrencyFormatter.format(
                         Number(data.amount_deducted_from_wallet)
@@ -480,20 +304,10 @@ function AccommodationQuotationView({
                 )}
 
                 <View style={GlobalStyles.rowJustifyBetween}>
-                  <Text
-                    fontWeight="400"
-                    fontSize={12}
-                    lineHeight={18}
-                    color="Neutral400"
-                  >
+                  <Text fontWeight="400" fontSize={12} lineHeight={18}>
                     Total
                   </Text>
-                  <Text
-                    fontWeight="600"
-                    fontSize={14}
-                    lineHeight={21}
-                    color="BrandBlueLight"
-                  >
+                  <Text fontWeight="600" fontSize={14} lineHeight={21}>
                     {CurrencyFormatter.format(Number(data?.total))}
                   </Text>
                 </View>

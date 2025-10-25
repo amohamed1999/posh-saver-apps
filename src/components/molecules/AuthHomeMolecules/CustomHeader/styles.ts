@@ -9,23 +9,11 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
   customHeaderContainer: {
-    position: "relative",
-    minHeight: verticalScale(40),
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    marginTop: verticalScale(24),
-    marginBottom: verticalScale(21),
-  },
-  logoContainer: {
-    position: "absolute",
-    left: Metrics.screenWidth / 2,
-    transform: [{ translateX: -50 }],
-  },
-  logo: {
-    width: moderateScale(83),
-    height: moderateScale(34),
-    resizeMode: "contain",
+    marginTop: verticalScale(20),
+    marginBottom: verticalScale(16),
   },
   backButtonContainer: {
     transform: [{ rotate: "180deg" }],
@@ -47,12 +35,23 @@ const styles = StyleSheet.create({
     lineHeight: 30,
     letterSpacing: 0.5,
   },
+  icons: {
+    flexDirection: "row",
+    gap: moderateScale(8),
+  },
+  bellIcon: {
+    borderWidth: 1,
+    borderColor: Colors.Neutral300,
+    backgroundColor: Colors.Neutral200,
+  },
   notificationBtn: {
     width: horizontalScale(40),
     height: horizontalScale(40),
     borderRadius: horizontalScale(20),
-    backgroundColor: Colors.Gold,
+    backgroundColor: Colors.Neutral100,
     alignItems: "center",
+    borderWidth: 1,
+    borderColor: Colors.Neutral300,
     justifyContent: "center",
   },
   burgerBtn: {

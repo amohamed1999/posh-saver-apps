@@ -6,14 +6,16 @@ import Colors from "@/constants/Colors";
 const styles = StyleSheet.create({
   cardContainer: {
     flex: 1,
-    backgroundColor: "transparent",
-    padding: Spacing.x3,
+    backgroundColor: Colors.White,
+    padding: Spacing.x4,
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
+    borderWidth: 1,
+    borderColor: Colors.Neutral300,
     borderBottomColor: Colors.Neutralborder,
     borderBottomWidth: Spacing.x1,
-    paddingVertical: moderateScale(16),
+    borderRadius: moderateScale(16),
   },
   cardContainerBorderless: {
     flex: 1,
@@ -32,6 +34,10 @@ const styles = StyleSheet.create({
   titleAndServiceType: {
     flex: 1,
     gap: moderateScale(10),
+  },
+  arrow: {
+    justifyContent: "center",
+    alignItems: "center",
   },
 });
 

@@ -66,7 +66,7 @@ function CustomTabBarIcon({
       <Icon
         size={moderateScale(24)}
         name={focused ? `${iconName}-filled` : iconName}
-        color={focused ? Colors.DarkBlue : Colors.DarkGray}
+        color={focused ? Colors.Primary300 : Colors.DarkGray}
       />
     </View>
   );
