@@ -116,6 +116,9 @@ export const membershipsApi = api.injectEndpoints({
       query: (params) => ({
         url: "/membership/gto_memberships/",
         params: { ...params },
+
+        // url: "/website-membership/",
+        // params: { company_slug: "poshsaver", ordering: "-price", ...params },
       }),
       forceRefetch: () => true,
     }),

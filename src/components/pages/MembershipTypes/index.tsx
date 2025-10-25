@@ -6,7 +6,7 @@ import styles from "./styles";
 export default function MembershipTypesPage() {
   return (
     <ScreenWrapper customStyle={styles.container}>
-      <PageTitleHeader />
+      <PageTitleHeader showSecondaryHeader />
       <MembershipsList />
     </ScreenWrapper>
   );

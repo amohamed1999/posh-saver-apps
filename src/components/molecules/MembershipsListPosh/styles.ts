@@ -15,12 +15,9 @@ const styles = StyleSheet.create({
   membershipsList: {
     gap: moderateScale(16),
   },
-  flatListItem: {
-    position: "relative",
-  },
   membershipCard: {
+    position: "relative",
     width: "100%",
-    minHeight: verticalScale(216),
     backgroundColor: Colors.Neutral0,
     borderRadius: moderateScale(16),
     gap: moderateScale(10),
@@ -34,8 +31,15 @@ const styles = StyleSheet.create({
     position: "absolute",
     top: 0,
     left: 0,
-    width: moderateScale(400),
-    height: moderateScale(8),
+    right: 0,
+    height: moderateScale(40),
+  },
+  gradientLineInner: {
+    flex: 1,
+    marginTop: moderateScale(10),
+    backgroundColor: Colors.Neutral0,
+    borderTopLeftRadius: moderateScale(10),
+    borderTopRightRadius: moderateScale(10),
   },
   cardType: {
     flexDirection: "row",

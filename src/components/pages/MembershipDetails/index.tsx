@@ -13,10 +13,10 @@ export default function MembershipTypesPage() {
   console.log("membershipdata", parsedMembershipId, indx);
   return (
     <ScreenWrapper customStyle={styles.container}>
-      <PageTitleHeader />
+      <PageTitleHeader showSecondaryHeader/>
       <MembershipSelectListTable
-        id={JSON.parse(parsedMembershipId)}
-        idx={indx}
+        // id={JSON.parse(parsedMembershipId)}
+        // idx={indx}
       />
     </ScreenWrapper>
   );
