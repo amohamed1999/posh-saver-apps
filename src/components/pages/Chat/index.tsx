@@ -30,7 +30,7 @@ import { useLazyGetUserInfoQuery } from "@/apis/services/auth";
 import { router, useFocusEffect } from "expo-router";
 import DomainUrl from "@/apis/Domain";
 import Text from "@/components/atoms/Text";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import Colors from "@/constants/Colors";
 import {
   ChatMessage,

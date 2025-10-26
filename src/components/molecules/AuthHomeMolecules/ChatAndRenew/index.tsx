@@ -5,7 +5,7 @@ import {
 } from "@/apis/services/customers";
 import { useState, useEffect } from "react";
 import { Link } from "expo-router";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import Text from "@/components/atoms/Text";
 import HandleErrors from "@/utils/handleErrors";
 import dayjs from "dayjs";

@@ -1,4 +1,4 @@
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import { TouchableOpacity, View } from "react-native";
 import Text from "@/components/atoms/Text";
 import Colors from "@/constants/Colors";

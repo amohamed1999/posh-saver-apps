@@ -4,7 +4,7 @@ import { TextInput, View, TouchableOpacity } from "react-native";
 
 import GlobalStyles from "@/constants/GlobalStyles";
 import Colors from "@/constants/Colors";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import Text from "@/components/atoms/Text";
 import i18n from "@/i18n";
 import { moderateScale } from "@/constants/Metrics";

@@ -25,7 +25,7 @@ export default function CustomHeader() {
     <View style={styles.customHeaderContainer}>
       {!isLoggedIn ? (
         <TouchableOpacity onPress={handleGoBack} style={styles.ArrowIcon}>
-          <Icon name="arrow-left" size={24} color={Colors.Dark} />
+          <Icon name="arrowDown" size={24} color="Dark" rotate={90} />
         </TouchableOpacity>
       ) : (
         <Link href="/profile/profile-details">
@@ -52,17 +52,7 @@ export default function CustomHeader() {
             asChild
           >
             <TouchableOpacity style={styles.bellIcon}>
-              <Icon name="bell" size={24} />
-            </TouchableOpacity>
-          </Link>
-
-          <Link
-            href="/profile/notifications"
-            style={styles.notificationBtn}
-            asChild
-          >
-            <TouchableOpacity style={styles.bellIcon}>
-              <Icon name="bell" size={24} />
+              <Icon name="notification" size={24} />
             </TouchableOpacity>
           </Link>
         </View>

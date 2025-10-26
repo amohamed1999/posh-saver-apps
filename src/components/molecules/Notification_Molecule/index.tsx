@@ -37,15 +37,14 @@ export default function NotifData({
         <Icon
           name={
             notification_type === "offer"
-              ? "tag"
+              ? "sound"
               : notification_type === "quotation"
-                ? "quotations"
+                ? "receiptText"
                 : notification_type === "confirmation"
-                  ? "verify"
+                  ? "confirmation"
                   : "sound"
           }
           size={24}
-          color="black"
         />
       </View>
       <View style={styles.notificationDetails}>

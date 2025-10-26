@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { View, TouchableOpacity, Animated } from "react-native";
-import Arrow from "@/assets/images/arrow-down.png";
+import Icon from "@/components/atoms/Icon";
 import Img from "@/components/atoms/Image";
 import Text from "@/components/atoms/Text";
 import Colors from "@/constants/Colors";
@@ -38,14 +38,11 @@ export default function CollapsibleView({
           fontFamily="Poppins600"
           fontSize={16}
           lineHeight={24}
-          color={titleColor || "White"}
+          color={titleColor || "Dark100"}
         >
           {title}
         </Text>
-        <Img
-          source={Arrow}
-          style={expanded ? styles.Arrow : styles.ArrowRotated}
-        />
+        <Icon name="arrowDown" size={20} rotate={expanded ? 0 : -90} />
       </TouchableOpacity>
       <Animated.View
         style={{

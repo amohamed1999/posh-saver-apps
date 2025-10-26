@@ -13,6 +13,7 @@ import { moderateScale } from "@/constants/Metrics";
 import Spacing from "@/constants/Spacing";
 import styles from "./styles";
 import { ButtonProps } from "./types";
+import { iconsList } from "../Icon/list";
 
 export default function Button({
   title,
@@ -60,9 +61,9 @@ export default function Button({
 
           {!!IconName && (
             <Icon
-              name={IconName}
+              name={IconName as keyof typeof iconsList}
               size={moderateScale(iconSize)}
-              color={Colors[color]}
+              color={Colors[color] as keyof typeof Colors}
             />
           )}
 
@@ -82,7 +83,10 @@ export default function Button({
           {suffix && <View style={styles.suffixSpacing}>{suffix}</View>}
         </View>
       ) : (
-        <ActivityIndicator color={Colors[color]} size={moderateScale(24)} />
+        <ActivityIndicator
+          color={Colors[color] as string}
+          size={moderateScale(24)}
+        />
       )}
     </TouchableOpacity>
   );

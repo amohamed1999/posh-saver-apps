@@ -5,7 +5,7 @@ import { debounce } from "lodash-es";
 import Colors from "@/constants/Colors";
 import PureInput from "@/components/atoms/PureInput";
 import { moderateScale } from "@/constants/Metrics";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 
 export default function DebouncedSearchField({
   onSearchChange = (_e: string | undefined) => {},
