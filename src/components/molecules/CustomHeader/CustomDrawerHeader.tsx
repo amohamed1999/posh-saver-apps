@@ -17,7 +17,7 @@ export default function CustomDrawerHeader() {
         onPress={handleGoBack}
         style={styles.backButtonContainer}
       >
-        <Icon color={Colors.Gold} name="arrow-right" size={24} />
+        <Icon color="Gold" name="arrowDown" size={24} rotate={-90} />
       </TouchableOpacity>
       <View style={styles.logoContainer}>
         <Img source={LOGO} style={styles.logo} />

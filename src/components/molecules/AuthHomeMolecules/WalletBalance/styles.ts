@@ -36,10 +36,6 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
 
-  arrow: {
-    transform: [{ rotate: "-90deg" }],
-  },
-
   bottomSheetItemsContainer: {
     paddingHorizontal: Spacing.x5,
     paddingVertical: Spacing.x3,

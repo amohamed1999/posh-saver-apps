@@ -41,12 +41,11 @@ function QuotationCardView({
       <View style={styles.quotationDetails}>
         <Icon
           style={{ marginTop: 5 }}
+          // @ts-ignore
           name={
-            (hotelName && "accommodation") ??
-            (flightName && "flight") ??
-            "quotations"
+            (hotelName && "bed") ?? (flightName && "plane") ?? "receiptText"
           }
-          color={Colors.Dark100}
+          color="Dark100"
           size={24}
         />
         <View style={styles.titleAndServiceType}>
@@ -83,12 +82,7 @@ function QuotationCardView({
           </Text>
         </View>
         <View style={styles.arrow}>
-          <Icon
-            style={{ marginTop: 5 }}
-            name="arrow-right"
-            color={Colors.Dark100}
-            size={24}
-          />
+          <Icon name="arrowDown" color="Dark100" size={24} rotate={-90} />
         </View>
       </View>
     </TouchableOpacity>

@@ -279,7 +279,7 @@ export default function QuotationDetails() {
 
             {quotation?.cancellation_request_status !== null ? (
               <CollapsibleView
-                title=" Cancellation Request Status"
+                title="Cancellation Request Status"
                 titleColor="Dark100"
               >
                 <View
@@ -348,8 +348,8 @@ export default function QuotationDetails() {
             }}
           >
             <Icon
-              color={Colors.White}
-              name="Cancel"
+              color="White"
+              name="closeCircle"
               size={24}
               style={styles.modalCloseIcon}
             />
@@ -430,8 +430,8 @@ export default function QuotationDetails() {
         animationType="slide"
       >
         <Icon
-          color={Colors.White}
-          name="Cancel"
+          color="White"
+          name="closeCircle"
           size={24}
           style={styles.modalCloseIcon}
           onPress={() => setImgCollectionModalData([])}

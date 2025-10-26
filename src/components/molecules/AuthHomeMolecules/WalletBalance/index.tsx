@@ -70,9 +70,7 @@ function WalletBalance({
               >
                 {currency}
               </Text>
-              <View style={styles.arrow}>
-                <Icon name="arrow-left" size={20} />
-              </View>
+              <Icon name="arrowDown" size={20} />
             </TouchableOpacity>
           </View>
         </>
@@ -102,9 +100,7 @@ function WalletBalance({
               >
                 {currency}
               </Text>
-              <View style={styles.arrow}>
-                <Icon name="arrow-left" size={20} />
-              </View>
+              <Icon name="arrowDown" size={20} />
             </TouchableOpacity>
           </View>
 

@@ -17,7 +17,6 @@ import HandleErrors from "@/utils/handleErrors";
 import { useCustomerRegisterMutation } from "@/apis/services/customers";
 import TextLink from "@/components/molecules/TextLink";
 import Spacing from "@/constants/Spacing";
-import PageLogo from "@/components/molecules/PageLogo";
 import Icon from "@/components/atoms/Icon";
 import { useSelector } from "react-redux";
 import * as Linking from "expo-linking";
@@ -161,7 +160,7 @@ function Register() {
             </View>
           </View>
           <ControllableInput
-            prefix={<Icon name="mail" color={Colors.Dark300} size={24} />}
+            prefix={<Icon name="sms" color={Colors.Dark300} size={24} />}
             control={control}
             name="email"
             rules={{
@@ -230,7 +229,7 @@ function Register() {
             </View>
             <View style={styles.inputWrapper}>
               <ControllableInput
-                prefix={<Icon name="phone" color={Colors.Dark300} size={24} />}
+                prefix={<Icon name="call" color={Colors.Dark300} size={24} />}
                 control={control}
                 name="phoneNumber"
                 rules={{
@@ -336,7 +335,7 @@ function Register() {
             placeholder="Invitation Code"
             placeholderTextColor={Colors.Dark300}
             suffix={null}
-            prefix={null}
+            prefix={<Icon name="invitation" color={Colors.Dark300} size={24} />}
             isPlaceholderDotsHidden
             style={styles.placeholderStyle}
           />
@@ -351,7 +350,7 @@ function Register() {
             <Text color="Dark" fontSize={14} fontFamily="Poppins400">
               Already have an account ?
               <TextLink
-                href="auth"
+                href="/auth"
                 color="Dark"
                 text="Login"
                 spaceTop={Spacing.x4}

@@ -1,6 +1,5 @@
 import { StyleProp, TouchableOpacity, View, ViewStyle } from "react-native";
 import Icon from "@/components/atoms/Icon";
-import Colors from "@/constants/Colors";
 import Text from "@/components/atoms/Text";
 import { router, useLocalSearchParams } from "expo-router";
 import CustomHeader from "../AuthHomeMolecules/CustomHeader";
@@ -22,7 +21,7 @@ export default function PageTitleHeader({
         <View style={styles.pageHeader}>
           {title !== "Profile" && (
             <TouchableOpacity onPress={handleGoBack} style={styles.ArrowIcon}>
-              <Icon name="arrow-left" size={24} color={Colors.Dark100} />
+              <Icon name="arrowDown" size={24} color="Dark100" rotate={90} />
             </TouchableOpacity>
           )}
           <View style={styles.headerTitle}>

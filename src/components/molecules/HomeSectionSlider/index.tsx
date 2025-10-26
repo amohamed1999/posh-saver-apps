@@ -1,7 +1,7 @@
 import { FlatList, View, TouchableOpacity } from "react-native";
 import Text from "@/components/atoms/Text";
 import Img from "@/components/atoms/Image";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import { Link } from "expo-router";
 import Colors from "@/constants/Colors";
 import styles from "./styles";
