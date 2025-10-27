@@ -124,9 +124,7 @@ function Register() {
           <View style={styles.nameContainer}>
             <View style={styles.inputWrapper}>
               <ControllableInput
-                prefix={
-                  <Icon name="profile" color={Colors.Dark300} size={24} />
-                }
+                prefix={<Icon name="profile" color="Dark300" size={24} />}
                 control={control}
                 name="firstName"
                 rules={{
@@ -142,9 +140,7 @@ function Register() {
             </View>
             <View style={styles.inputWrapper}>
               <ControllableInput
-                prefix={
-                  <Icon name="profile" color={Colors.Dark300} size={24} />
-                }
+                prefix={<Icon name="profile" color="Dark300" size={24} />}
                 control={control}
                 name="lastName"
                 rules={{
@@ -160,7 +156,7 @@ function Register() {
             </View>
           </View>
           <ControllableInput
-            prefix={<Icon name="sms" color={Colors.Dark300} size={24} />}
+            prefix={<Icon name="sms" color="Dark300" size={24} />}
             control={control}
             name="email"
             rules={{
@@ -229,7 +225,7 @@ function Register() {
             </View>
             <View style={styles.inputWrapper}>
               <ControllableInput
-                prefix={<Icon name="call" color={Colors.Dark300} size={24} />}
+                prefix={<Icon name="call" color="Dark300" size={24} />}
                 control={control}
                 name="phoneNumber"
                 rules={{
@@ -335,7 +331,7 @@ function Register() {
             placeholder="Invitation Code"
             placeholderTextColor={Colors.Dark300}
             suffix={null}
-            prefix={<Icon name="invitation" color={Colors.Dark300} size={24} />}
+            prefix={<Icon name="invitation" color="Dark300" size={24} />}
             isPlaceholderDotsHidden
             style={styles.placeholderStyle}
           />
