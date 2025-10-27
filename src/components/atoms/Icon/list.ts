@@ -4,6 +4,7 @@ import Call from "@/assets/icons/Call";
 import CashIn from "@/assets/icons/Cash-in";
 import CloseCircle from "@/assets/icons/Close-circle";
 import Confirmation from "@/assets/icons/Confirmation";
+import Document from "@/assets/icons/Document";
 import Export2 from "@/assets/icons/Export-2";
 import Export from "@/assets/icons/Export";
 import Faceid from "@/assets/icons/Faceid";
@@ -31,6 +32,7 @@ export const iconsList = {
   cashIn: CashIn,
   closeCircle: CloseCircle,
   confirmation: Confirmation,
+  document: Document,
   export2: Export2,
   export: Export,
   faceid: Faceid,

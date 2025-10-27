@@ -368,17 +368,6 @@ export default function ProfileDetails() {
   return (
     <ScreenWrapper>
       <PageTitleHeader showSecondaryHeader />
-      <Text
-        color="Dark100"
-        fontFamily="playfair600"
-        fontWeight={600}
-        fontSize={18}
-        lineHeight={27}
-        style={styles.title}
-      >
-        You are currently on the{" "}
-        {userData?.results[0]?.cards[0]?.membership?.name} Plan.
-      </Text>
       <View style={styles.cardContainer}>
         <CardWithRenew />
       </View>

@@ -10,10 +10,15 @@ import { LinearGradient } from "expo-linear-gradient";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 
 import styles from "./styles";
+import { iconsList } from "@/components/atoms/Icon/list";
 
 export default function ProfileDetails() {
   const { data: userData } = useGetCustomersQuery({ page_size: 1 });
-  const ListItems = [
+  const ListItems: {
+    icon: keyof typeof iconsList;
+    title: string;
+    href: string;
+  }[] = [
     {
       icon: "profile",
       title: "Account Details",
@@ -71,7 +76,7 @@ export default function ProfileDetails() {
             <LinearGradient
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 0 }}
-              colors={membershipColors}
+              colors={membershipColors as [string, string]}
               style={styles.membershipNameChip}
             >
               <Text
@@ -85,11 +90,6 @@ export default function ProfileDetails() {
             </LinearGradient>
           </View>
         </View>
-        <Link href={"/profile/profile-details" as Href} asChild>
-          <TouchableOpacity style={styles.circleeditContainer}>
-            <Icon name="edit-outline" size={20} color={Colors.MidnightBlue} />
-          </TouchableOpacity>
-        </Link>
       </View>
       <ScrollView>
         {ListItems.map((item, index) => (
@@ -104,23 +104,24 @@ export default function ProfileDetails() {
                   <Icon
                     name={item.icon}
                     size={24}
-                    color={
-                      item?.title === "Logout"
-                        ? Colors.Danger500
-                        : Colors.Dark300
-                    }
+                    color={item?.title === "Logout" ? "Danger700" : "Dark100"}
                   />
                   <Text
                     fontSize={14}
                     lineHeight={21}
                     fontWeight={600}
-                    color={item?.title === "Logout" ? "Danger500" : "Dark300"}
+                    color={item?.title === "Logout" ? "Danger700" : "Dark300"}
                   >
                     {item?.title}
                   </Text>
                 </View>
                 {item?.title !== "Logout" && (
-                  <Icon color={Colors.Dark300} name="arrow-right" size={24} />
+                  <Icon
+                    color="Dark100"
+                    name="arrowDown"
+                    size={24}
+                    rotate={-90}
+                  />
                 )}
               </TouchableOpacity>
             </Link>

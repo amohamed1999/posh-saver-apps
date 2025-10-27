@@ -22,7 +22,7 @@ const styles = StyleSheet.create({
     paddingVertical: moderateScale(16),
   },
   linkTxt: {
-    color: Colors.White,
+    color: Colors.Dark100,
     fontSize: 18,
     fontWeight: "400",
     lineHeight: 26,
@@ -30,7 +30,6 @@ const styles = StyleSheet.create({
   },
   flatListItem: {
     position: "relative",
-    // paddingVertical: Spacing.x4,
     marginEnd: Spacing.x5,
   },
   membershipImage: {
@@ -48,6 +47,7 @@ const styles = StyleSheet.create({
     bottom: verticalScale(20),
     start: 16,
     fontWeight: "400",
+    color:Colors.Neutral100,
   },
   membershipView: {
     width: moderateScale(144),
@@ -58,6 +58,8 @@ const styles = StyleSheet.create({
     overflow: "hidden",
     backgroundColor: Colors.BrandBlue,
     marginEnd: moderateScale(16),
+    alignItems:"center",
+    justifyContent:"center"
   },
   membershipTxtView: {
     justifyContent: "center",
