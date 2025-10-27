@@ -1,4 +1,4 @@
-import { View, StyleSheet } from "react-native";
+import {StyleSheet } from "react-native";
 import { moderateScale } from "@/constants/Metrics";
 
 const styles = StyleSheet.create({

@@ -1,12 +1,37 @@
-import { View } from "react-native";
+import { ActivityIndicator, View , FlatList } from "react-native";
 import Text from "@/components/atoms/Text";
-import { useGetCustomersQuery } from "@/apis/services/customers";
-import HomeQuotationCardView from "../HomeQuotationCardView";
 import styles from "./styles";
-import { Link, useRouter } from "expo-router";
-import HistoryInvoices from "@/components/pages/HistoryInvoices";
+import { useRouter } from "expo-router";
+import { useGetInvoicesQuery } from "@/apis/services/invoice";
+import Colors from "@/constants/Colors";
+import HomePageTransaction from "../../HomePageTransaction";
 export default function RecentActivity() {
-  const { data: userData } = useGetCustomersQuery({ page_size: 1 });
+
+   const {
+      data: historyInvoices,
+      isLoading,
+      isError,
+    } = useGetInvoicesQuery();
+  
+  
+    if (isLoading) {
+      return (
+        <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
+          <ActivityIndicator size="large" color={Colors.Primary300} />
+        </View>
+      );
+    }
+  
+    if (isError) {
+      return (
+        <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
+          <Text color="Danger700" fontFamily="Poppins500">
+            Error loading invoices ⚠️
+          </Text>
+        </View>
+      );
+    }
+
 
   const router = useRouter();
   const handleTouchableNavigation = () => {
@@ -38,9 +63,26 @@ export default function RecentActivity() {
         </Text>
       </View>
 
-      <View style={{ alignSelf: "center" }}>
-        <HistoryInvoices isHome={false} />
-      </View>
+
+        <FlatList
+          data={historyInvoices?.results || []}
+          keyExtractor={(item) => item.id.toString()}
+          contentContainerStyle={{ marginBottom: 10 }}
+          renderItem={({ item }) => {
+            return (
+              <>
+                <HomePageTransaction
+                  amount={item.amount}
+                  invociesid={item.id}
+                  status={item.status}
+                  date={item.created_at}
+                />
+              </>
+            );
+          }}
+        />
+
+
     </View>
   );
 }

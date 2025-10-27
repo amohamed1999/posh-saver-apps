@@ -47,15 +47,7 @@ export default function UploadYourInvoice() {
   });
 
   const handlePick = async () => {
-    const result = await DocumentPicker.getDocumentAsync({
-      type: [
-        "image/png",
-        "image/jpeg",
-        "image/jpg",
-        "image/gif",
-        "image/svg+xml",
-      ],
-    });
+    const result = await DocumentPicker.getDocumentAsync();
 
     if (!result.canceled) {
       const file = result.assets[0];
@@ -76,13 +68,12 @@ export default function UploadYourInvoice() {
         formData.append("invoice_attachments", {
           uri: data.file.uri,
           type: data.file.mimeType || "image/jpeg",
-          name: data.file.name,
+           name: data.file.name,
         } as any);
       }
 
       const res = await createInvoice(formData).unwrap();
 
-      console.log("✅ Success:bla bla bla bla", res);
       reset();
       setFileName(null);
     } catch (err) {
@@ -253,14 +244,6 @@ export default function UploadYourInvoice() {
                           lineHeight={24}
                         >
                           Click to upload
-                        </Text>
-                        <Text
-                          color="slateGray"
-                          fontFamily="Poppins400"
-                          fontSize={12}
-                          lineHeight={18}
-                        >
-                          SVG, PNG, JPG or GIF (max. 800x400px)
                         </Text>
                       </TouchableOpacity>
 

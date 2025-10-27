@@ -1,21 +1,21 @@
-import { useGetInvoiceByStatusQuery } from "@/apis/services/invoice";
+import { useGetInvoicesQuery } from "@/apis/services/invoice";
 import Text from "@/components/atoms/Text";
 import { View, ActivityIndicator, FlatList } from "react-native";
 import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import ScreenWrapper from "@/components/templates/ScreenWrapper";
 import HomePageTransaction from "@/components/molecules/HomePageTransaction";
 import Colors from "@/constants/Colors";
+import { useState } from "react";
 
-interface show {
-  isHome: boolean;
-}
-
-function HistoryInvoices({ isHome = true }: show) {
+function HistoryInvoices() {
+  const [page , setpage]=useState(1)
   const {
     data: historyInvoices,
     isLoading,
     isError,
-  } = useGetInvoiceByStatusQuery();
+    isFetching
+  } = useGetInvoicesQuery();
+
 
   if (isLoading) {
     return (
@@ -37,18 +37,26 @@ function HistoryInvoices({ isHome = true }: show) {
 
   return (
     <>
-      {isHome && <PageTitleHeader showSecondaryHeader />}
+     <PageTitleHeader showSecondaryHeader />
       <ScreenWrapper>
         <FlatList
           data={historyInvoices?.results || []}
           keyExtractor={(item) => item.id.toString()}
           contentContainerStyle={{ marginBottom: 10 }}
+          onEndReached={()=>{
+            if(!isLoading && !isFetching && historyInvoices?.next){
+              setpage(page + 1)
+            }
+          }}
+          onEndReachedThreshold={0.5}
           renderItem={({ item }) => {
             return (
               <>
                 <HomePageTransaction
                   amount={item.amount}
                   invociesid={item.id}
+                  status={item.status}
+                  date={item.created_at}
                 />
               </>
             );

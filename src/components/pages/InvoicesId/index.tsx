@@ -4,19 +4,19 @@ import PageTitleHeader from "@/components/molecules/PageTitleHeader";
 import { useLocalSearchParams } from "expo-router";
 import {
   useGetInvoiceByIdQuery,
-  useGetInvoiceByStatusQuery,
 } from "@/apis/services/invoice";
 import CollapsibleView from "@/components/molecules/CollapseMolecule";
 import ImgCollection from "@/components/molecules/ImgCollection";
 import { useState } from "react";
 import ScreenWrapper from "@/components/templates/ScreenWrapper";
 import styles from "./styles";
+import Status from "@/components/atoms/StatusChip";
 function InvoicesId() {
   const [imgCollectionModalData, setImgCollectionModalData] = useState<
     { url: string }[]
   >([]);
 
-  const { invoiceId } = useLocalSearchParams();
+  const { invoiceId , status } = useLocalSearchParams();
 
   const {
     data: invoiceDetails,
@@ -25,6 +25,7 @@ function InvoicesId() {
   } = useGetInvoiceByIdQuery(Number(invoiceId), {
     skip: !invoiceId,
   });
+
 
   return (
     <>
@@ -40,20 +41,13 @@ function InvoicesId() {
               <Text>amount :</Text>
               <Text>{invoiceDetails?.amount}</Text>
             </View>
-            <View style={styles.name}>
-              <Text>currency :</Text>
-              <Text>{invoiceDetails?.currency}</Text>
-            </View>
+
 
             <View style={styles.name}>
               <Text>status :</Text>
-              <Text>{invoiceDetails?.status}</Text>
+              <Status state={status as "pending" | "approved" | "rejected"} size="large" />
             </View>
 
-            <View style={styles.name}>
-              <Text>customer_mobile :</Text>
-              <Text>{invoiceDetails?.customer_mobile}</Text>
-            </View>
           </CollapsibleView>
 
           <CollapsibleView title="Attachments">

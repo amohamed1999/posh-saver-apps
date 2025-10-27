@@ -25,19 +25,19 @@ export default function Status({ state, text, size = "small" }: StatusProps) {
   };
 
   const statusEnum: Record<
-    string,
+    StatusProps["state"],
     {
       bgColor: string;
       color: string;
       text: keyof typeof Colors;
     }
   > = {
-    success: {
+    approved: {
       bgColor: Colors.Success100,
       color: Colors.Success900,
       text: "Success900",
     },
-    danger: {
+    rejected: {
       bgColor: Colors.Danger100,
       color: Colors.Danger700,
       text: "Danger700",
@@ -48,6 +48,7 @@ export default function Status({ state, text, size = "small" }: StatusProps) {
       text: "Primary700",
     },
   };
+
   return (
     <View
       style={[
@@ -76,7 +77,7 @@ export default function Status({ state, text, size = "small" }: StatusProps) {
         fontFamily="font600"
         color={statusEnum[state].text}
       >
-        {text}
+        {text || state.charAt(0).toUpperCase() + state.slice(1)}
       </Text>
     </View>
   );

@@ -96,5 +96,10 @@ const styles = StyleSheet.create({
     fontSize: moderateScale(13),
     lineHeight: moderateScale(18),
   },
+  fileList: {
+  marginTop: 8,
+  gap: 8,
+},
+
 });
 export default styles

@@ -1,11 +1,12 @@
+import getSerializedQueryArgs from "@/utils/getSerializedQueryArgs";
 import api from "..";
-import { Currencies } from "../types/currency";
 import { PaginatedResponse } from "../types/general";
 import {
   Invoice,
   InvoiceAttachment,
   GetInvoicesParams,
 } from "../types/invoice";
+import infintyPaginationMergeHandler from "@/utils/infintyPaginationMergeHandler";
 
 export const invoicesApi = api.injectEndpoints({
   endpoints: (build) => ({
@@ -15,18 +16,23 @@ export const invoicesApi = api.injectEndpoints({
       }),
     }),
 
-    getInvoiceByStatus: build.query<
+    getInvoices: build.query<
       PaginatedResponse<Invoice>,
       GetInvoicesParams
     >({
       query: (params) => {
-        const queryString = new URLSearchParams(
-          params as Record<string, string>
-        ).toString();
         return {
-          url: `/invoices/?${queryString}`,
+          url: `/invoices/`,
+          params,
         };
       },
+      serializeQueryArgs: getSerializedQueryArgs,
+            merge: infintyPaginationMergeHandler,
+            forceRefetch({ currentArg, previousArg }) {
+              return (
+                currentArg?.page !== previousArg?.page
+              );
+            },
     }),
 
     createInvoice: build.mutation<Invoice, FormData>({
@@ -42,5 +48,5 @@ export const invoicesApi = api.injectEndpoints({
 export const {
   useGetInvoiceByIdQuery,
   useCreateInvoiceMutation,
-  useGetInvoiceByStatusQuery,
+  useGetInvoicesQuery,
 } = invoicesApi;
