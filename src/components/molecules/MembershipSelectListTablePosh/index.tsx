@@ -4,6 +4,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { styles } from "./styles";
 import Button from "@/components/atoms/Button";
 import Colors from "@/constants/Colors";
+import { router } from "expo-router";
 export default function PlatinumCard() {
   return (
     <>
@@ -17,7 +18,7 @@ export default function PlatinumCard() {
             color="Neutral0"
             fontSize={28}
             lineHeight={42}
-            fontFamily="BigShouldersDisplay_600SemiBold"
+            fontFamily="BigShoulders_600SemiBold"
             style={styles.title}
           >
             Platinum Membership
@@ -36,7 +37,7 @@ export default function PlatinumCard() {
               Subscription Fee
             </Text>
             <Text
-              fontFamily="BigShouldersDisplay_600SemiBold"
+              fontFamily="BigShoulders_600SemiBold"
               fontSize={34}
               lineHeight={51}
               color="Secondary600"
@@ -122,8 +123,19 @@ export default function PlatinumCard() {
             wallet balance.
           </Text>
 
-
-               <Button title="Join Now"  fontFamily="Poppins600" fontSize={16} color="Neutral0" buttonCustomStyle={styles.button} borderColor={Colors.Secondary400} IconName="open-outline" textCustomStyle={styles.space}/>
+          <Button
+            title="Join Now"
+            fontFamily="Poppins600"
+            fontSize={16}
+            color="Neutral0"
+            buttonCustomStyle={styles.button}
+            borderColor={Colors.Secondary400}
+            IconName="open-outline"
+            textCustomStyle={styles.space}
+            onPress={() => {
+              router.push("/auth/register");
+            }}
+          />
         </View>
       </View>
     </>
