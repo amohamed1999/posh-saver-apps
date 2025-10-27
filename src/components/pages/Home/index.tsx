@@ -29,7 +29,7 @@ export default function HomePage() {
       <ScrollViewWithoutBar>
         <HomeSectionSlider
           linkTitle="Explore Memberships"
-          linkHref="membership-types"
+          linkHref="membership"
           data={membershipsTypes}
           from="membershipTypes"
         />
