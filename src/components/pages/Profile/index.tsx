@@ -2,7 +2,7 @@ import ScreenWrapper from "@/components/templates/ScreenWrapper";
 import { ScrollView, TouchableOpacity, View } from "react-native";
 import { useGetCustomersQuery } from "@/apis/services/customers";
 import Colors from "@/constants/Colors";
-import Icon from "@/components/atoms/IconOld";
+import Icon from "@/components/atoms/Icon";
 import Text from "@/components/atoms/Text";
 import { Link, Href } from "expo-router";
 import logoutHandler from "@/utils/logoutHandler";
@@ -19,10 +19,10 @@ export default function ProfileDetails() {
       title: "Account Details",
       href: "/profile/profile-details",
     },
-    { icon: "flash", title: "Membership", href: "/membership-types" },
-    { icon: "message-question", title: "FAQs", href: "/faqs" },
+    { icon: "share", title: "Membership", href: "/membership-types" },
+    { icon: "messageQuestion", title: "FAQs", href: "/faqs" },
     { icon: "key", title: "How To Join", href: "/how-to-join" },
-    { icon: "ticket", title: "How To Book", href: "/how-to-book" },
+    { icon: "support", title: "How To Book", href: "/how-to-book" },
     {
       icon: "lock",
       title: "Privacy Policy",
@@ -33,7 +33,7 @@ export default function ProfileDetails() {
       title: "Terms & Conditions",
       href: "/terms-and-conditions",
     },
-    { icon: "logout-filled", title: "Logout", href: "/auth/login" },
+    { icon: "logout", title: "Logout", href: "/auth/login" },
   ];
   const membershipName = userData?.results[0]?.cards[0]?.membership?.name;
   const membershipColors: string[] =

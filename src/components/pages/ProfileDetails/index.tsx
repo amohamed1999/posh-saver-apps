@@ -369,7 +369,7 @@ export default function ProfileDetails() {
     <ScreenWrapper>
       <PageTitleHeader showSecondaryHeader />
       <Text
-        color="White"
+        color="Dark100"
         fontFamily="playfair600"
         fontWeight={600}
         fontSize={18}
