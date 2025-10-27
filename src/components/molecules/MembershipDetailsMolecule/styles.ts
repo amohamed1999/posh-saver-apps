@@ -24,6 +24,7 @@ export const styles = StyleSheet.create({
   },
   title: {
     paddingLeft: moderateScale(16),
+    textTransform:"capitalize"
   },
   content: {
     padding: moderateScale(16),

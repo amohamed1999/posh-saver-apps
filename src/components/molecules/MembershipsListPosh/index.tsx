@@ -13,15 +13,15 @@ export default function MembershipList() {
     page_size: 10,
   });
 
-  const handleTouchableNavigation = (idx: number, data: Membership) => {
-    router.push({
-      pathname: "/membership-details",
-      params: {
-        indx: idx,
-        membershipId: data?.id,
-        title: "Memberships Details",
-      },
-    });
+  const handleTouchableNavigation = (data: Membership) => {
+    if (data.id)
+      router.push({
+        pathname: "/(drawer)/membership/[membershipId]",
+        params: {
+          membershipId: data.id,
+          membershipDataJson: JSON.stringify(data),
+        },
+      });
   };
 
   const membershipGradientColors: Record<string, [string, string]> = {
@@ -100,7 +100,7 @@ export default function MembershipList() {
 
               <Button
                 title="Learn more"
-                onPress={() => handleTouchableNavigation(index, item)}
+                onPress={() => handleTouchableNavigation(item)}
                 fontFamily="Poppins600"
                 fontSize={16}
                 color="Neutral0"

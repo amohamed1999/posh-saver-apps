@@ -45,11 +45,8 @@ export interface Membership {
   status: boolean;
   notes: string;
   letters_type: "silver" | "gold";
-  template_color: string;
-  template_text_color_1: string;
-  template_text_color_2: string;
-  template_shadow_color: string;
-  template_shadow_width: string;
+  website_benefits: string;
+  website_image: string;
 }
 
 export interface CompanyMembership {

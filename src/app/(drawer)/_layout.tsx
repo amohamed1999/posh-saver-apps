@@ -251,7 +251,7 @@ export default function DrawerLayout() {
         />
 
         <Drawer.Screen
-          name="membership-details"
+          name="membership/[membershipId]"
           initialParams={{
             title: "Memberships Details",
           }}
@@ -280,7 +280,7 @@ export default function DrawerLayout() {
           }}
         />
         <Drawer.Screen
-          name="membership-types"
+          name="membership/index"
           initialParams={{
             title: "Memberships",
           }}
