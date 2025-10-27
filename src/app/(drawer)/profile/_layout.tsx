@@ -132,7 +132,7 @@ function TabPress({
     >
       <CustomTabBarIcon
         focused={isFocused}
-        iconName={route.params.iconName ?? "home"}
+        iconName={route.params?.iconName ?? "home"}
         title={route.params?.title ?? "Home"}
       />
     </TouchableOpacity>
@@ -366,6 +366,38 @@ export default function ProfileLayout() {
 
       <Tabs.Screen
         name="delete-account"
+        initialParams={{
+          isHidden: true,
+        }}
+        options={{
+          headerShown: false,
+        }}
+      />
+
+
+      <Tabs.Screen
+        name="invoices/index"
+        initialParams={{
+          title: "history invoices",
+          isHidden: true,
+        }}
+        options={{
+          headerShown: false,
+        }}
+      />
+
+      <Tabs.Screen
+        name="invoices/[invoiceId]"
+        initialParams={{
+          isHidden: true,
+        }}
+        options={{
+          headerShown: false,
+        }}
+      />
+
+      <Tabs.Screen
+        name="invoices/uploadYourInvoice"
         initialParams={{
           isHidden: true,
         }}
