@@ -1,31 +1,42 @@
-import { View } from "react-native";
+import { ActivityIndicator, View , FlatList } from "react-native";
 import Text from "@/components/atoms/Text";
-import { useGetGeneralQuotationsQuery } from "@/apis/services/generalQuotations";
-import { useGetCustomersQuery } from "@/apis/services/customers";
-import HomeQuotationCardView from "../HomeQuotationCardView";
 import styles from "./styles";
+import { useRouter } from "expo-router";
+import { useGetInvoicesQuery } from "@/apis/services/invoice";
+import Colors from "@/constants/Colors";
 import HomePageTransaction from "../../HomePageTransaction";
-import { Link, useRouter } from "expo-router";
-
 export default function RecentActivity() {
-  const { data: userData } = useGetCustomersQuery({ page_size: 1 });
-  const { data: quotations } = useGetGeneralQuotationsQuery(
-    {
-      is_confirmed: true,
-      page_size: 20,
-      customer_id: String(userData?.results[0].id) || "",
-    },
-    { skip: !userData?.results?.[0]?.id }
-  );
 
-  if (!quotations?.results.length) return null;
+   const {
+      data: historyInvoices,
+      isLoading,
+      isError,
+    } = useGetInvoicesQuery();
+  
+  
+    if (isLoading) {
+      return (
+        <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
+          <ActivityIndicator size="large" color={Colors.Primary300} />
+        </View>
+      );
+    }
+  
+    if (isError) {
+      return (
+        <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
+          <Text color="Danger700" fontFamily="Poppins500">
+            Error loading invoices ⚠️
+          </Text>
+        </View>
+      );
+    }
+
 
   const router = useRouter();
-
   const handleTouchableNavigation = () => {
     router.push({
-      pathname: "/invoicesHistory",
-      params: { title: "Invoices History" },
+      pathname: "/profile/invoices",
     });
   };
 
@@ -51,7 +62,27 @@ export default function RecentActivity() {
           See all
         </Text>
       </View>
-      <HomePageTransaction />
+
+
+        <FlatList
+          data={historyInvoices?.results || []}
+          keyExtractor={(item) => item.id.toString()}
+          contentContainerStyle={{ marginBottom: 10 }}
+          renderItem={({ item }) => {
+            return (
+              <>
+                <HomePageTransaction
+                  amount={item.amount}
+                  invociesid={item.id}
+                  status={item.status}
+                  date={item.created_at}
+                />
+              </>
+            );
+          }}
+        />
+
+
     </View>
   );
 }

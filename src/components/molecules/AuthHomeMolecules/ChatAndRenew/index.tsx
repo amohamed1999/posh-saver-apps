@@ -47,7 +47,7 @@ export default function ChatAndRenew() {
         textCustomStyle={styles.textCustomStyle}
         onPress={() =>
           router.push({
-            pathname: "/uploadYourInvoice",
+            pathname: "/profile/invoices/uploadYourInvoice",
             params: { title: "Upload Your Invoice" },
           })
         }
