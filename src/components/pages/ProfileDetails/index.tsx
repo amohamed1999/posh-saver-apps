@@ -14,7 +14,7 @@ import Toast from "react-native-toast-message";
 import { Dropdown } from "react-native-element-dropdown";
 import Colors from "@/constants/Colors";
 import ControllableInput from "@/components/molecules/ControllableInput";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import Button from "@/components/atoms/Button";
 import { useGetAllCountriesQuery } from "@/apis/services/countries";
 import { AllCountriesItem } from "@/apis/types/countries";

@@ -2,7 +2,7 @@ import ScreenWrapper from "@/components/templates/ScreenWrapper";
 import { ScrollView, TouchableOpacity, View } from "react-native";
 import { useGetCustomersQuery } from "@/apis/services/customers";
 import Colors from "@/constants/Colors";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import Text from "@/components/atoms/Text";
 import { Link, Href } from "expo-router";
 import logoutHandler from "@/utils/logoutHandler";

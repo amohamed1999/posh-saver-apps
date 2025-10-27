@@ -8,7 +8,7 @@ import { usePathname } from "expo-router";
 import Text from "@/components/atoms/Text";
 import { useSelector } from "react-redux";
 import { RootState } from "@/redux";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import {
   DrawerActions,
   ParamListBase,

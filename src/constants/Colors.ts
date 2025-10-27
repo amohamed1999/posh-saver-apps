@@ -1,5 +1,3 @@
-import { Success } from "@/components/molecules/SnackbarComponent/index.stories";
-
 const ChatColorMode: "light" | "dark" = "light";
 const EnumMembershipColors: Record<string, string[]> = {
   BLACK: ["#404243", "#292B2D", "#0C0C0C"],

@@ -190,8 +190,8 @@ function GeneralQuotationView({
         animationType="slide"
       >
         <Icon
-          color={Colors.White}
-          name="Cancel"
+          color="White"
+          name="closeCircle"
           size={24}
           style={styles.modalCloseIcon}
           onPress={() => setImgCollectionModalData([])}
