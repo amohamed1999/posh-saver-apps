@@ -4,7 +4,7 @@ import Img from "@/components/atoms/Image";
 import tickImg from "@/assets/images/tick.png";
 import Moment from "moment";
 import { Image } from "expo-image";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import Colors from "@/constants/Colors";
 import { ChatMessage, MessageReact } from "@/apis/types/chatTypes";
 import { useLazyGetReactsQuery } from "@/apis/services/chat";

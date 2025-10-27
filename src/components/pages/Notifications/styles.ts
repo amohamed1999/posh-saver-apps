@@ -31,6 +31,26 @@ const styles = StyleSheet.create({
     borderColor: Colors.Gold,
     borderWidth: 1,
   },
+  container: {
+    marginHorizontal: moderateScale(2),
+    marginVertical: moderateScale(8),
+    backgroundColor: Colors.Neutral0,
+    borderWidth: moderateScale(1),
+    borderColor: Colors.Neutral300,
+    borderRadius: moderateScale(16),
+    padding: moderateScale(16),
+  },
+  containerIcon: {
+    alignItems: "center",
+    gap: moderateScale(50),
+  },
+  content: {
+    alignItems: "center",
+    gap: moderateScale(16),
+  },
+  desc: {
+    textAlign: "center",
+  },
 });
 
 export default styles;

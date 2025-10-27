@@ -1,6 +1,6 @@
 /* eslint-disable react/no-unstable-nested-components */
 import DomainUrl from "@/apis/Domain";
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import Colors from "@/constants/Colors";
 import { moderateScale } from "@/constants/Metrics";
 import { RootState } from "@/redux";

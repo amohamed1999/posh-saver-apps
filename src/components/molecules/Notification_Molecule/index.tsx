@@ -32,38 +32,50 @@ export default function NotifData({
           router.push(notificationRedirectionPath[notification_type](targetId));
       }}
     >
+      {/* <View style={styles.ball} /> */}
       <View style={styles.Imgcontainer}>
         <Icon
           name={
             notification_type === "offer"
-              ? "tag"
+              ? "sound"
               : notification_type === "quotation"
-                ? "quotations"
+                ? "receiptText"
                 : notification_type === "confirmation"
-                  ? "verify"
+                  ? "confirmation"
                   : "sound"
           }
           size={24}
-          color="white"
         />
       </View>
       <View style={styles.notificationDetails}>
         <View style={styles.notifTime}>
           <Text
-            fontSize={12}
-            fontWeight={500}
-            lineHeight={18}
-            color="Natural100"
+            fontSize={14}
+            fontFamily="Poppins600"
+            lineHeight={21}
+            color="Dark100"
           >
             {title}
           </Text>
-          <Text fontSize={10} fontWeight={400} lineHeight={18} color="Gold">
+        </View>
+        <Text
+          fontSize={12}
+          fontFamily="Poppins400"
+          lineHeight={18}
+          color="Dark200"
+        >
+          {description}
+        </Text>
+        <View style={styles.time}>
+          <Text
+            fontSize={12}
+            fontFamily="Poppins400"
+            lineHeight={18}
+            color="Secondary600"
+          >
             {time}
           </Text>
         </View>
-        <Text fontSize={10} fontWeight={400} lineHeight={18} color="Neutral400">
-          {description}
-        </Text>
       </View>
     </TouchableOpacity>
   );

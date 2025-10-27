@@ -1,5 +1,5 @@
 /* eslint-disable react/no-unstable-nested-components */
-import Icon from "@/components/atoms/Icon";
+import Icon from "@/components/atoms/IconOld";
 import CustomDrawerHeader from "@/components/molecules/CustomHeader/CustomDrawerHeader";
 import NotificationListnerContainer from "@/components/templates/NotificationListnerContainer";
 import Colors from "@/constants/Colors";
