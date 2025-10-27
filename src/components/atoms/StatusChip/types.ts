@@ -1,5 +1,5 @@
 export interface StatusProps {
-  state: "pending" | "approved" | "rejected";
+  state: "pending" | "success" | "danger";
   text?: string;
   size?: "small" | "large";
 }

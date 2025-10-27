@@ -1,4 +1,4 @@
-import {StyleSheet } from "react-native";
+import { StyleSheet } from "react-native";
 import { moderateScale } from "@/constants/Metrics";
 
 const styles = StyleSheet.create({
@@ -10,6 +10,12 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     alignItems: "center",
     marginBottom: moderateScale(10),
+  },
+  modalCloseIcon: {
+    position: "absolute",
+    top: 50,
+    right: 24,
+    zIndex: 999,
   },
 });
 

@@ -47,7 +47,9 @@ export default function UploadYourInvoice() {
   });
 
   const handlePick = async () => {
-    const result = await DocumentPicker.getDocumentAsync();
+    const result = await DocumentPicker.getDocumentAsync({
+      type: ["image/png", "image/jpeg", "image/jpg"],
+    });
 
     if (!result.canceled) {
       const file = result.assets[0];
@@ -68,7 +70,7 @@ export default function UploadYourInvoice() {
         formData.append("invoice_attachments", {
           uri: data.file.uri,
           type: data.file.mimeType || "image/jpeg",
-           name: data.file.name,
+          name: data.file.name,
         } as any);
       }
 

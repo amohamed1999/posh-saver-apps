@@ -8,14 +8,13 @@ import Colors from "@/constants/Colors";
 import { useState } from "react";
 
 function HistoryInvoices() {
-  const [page , setpage]=useState(1)
+  const [page, setpage] = useState(1);
   const {
     data: historyInvoices,
     isLoading,
     isError,
-    isFetching
+    isFetching,
   } = useGetInvoicesQuery();
-
 
   if (isLoading) {
     return (
@@ -37,15 +36,15 @@ function HistoryInvoices() {
 
   return (
     <>
-     <PageTitleHeader showSecondaryHeader />
+      <PageTitleHeader showSecondaryHeader />
       <ScreenWrapper>
         <FlatList
           data={historyInvoices?.results || []}
           keyExtractor={(item) => item.id.toString()}
           contentContainerStyle={{ marginBottom: 10 }}
-          onEndReached={()=>{
-            if(!isLoading && !isFetching && historyInvoices?.next){
-              setpage(page + 1)
+          onEndReached={() => {
+            if (!isLoading && !isFetching && historyInvoices?.next) {
+              setpage(page + 1);
             }
           }}
           onEndReachedThreshold={0.5}

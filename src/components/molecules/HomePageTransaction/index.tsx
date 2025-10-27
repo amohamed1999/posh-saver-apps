@@ -12,19 +12,19 @@ function HomePageTransaction({
   amount,
   invociesid,
   status,
-  date
+  date,
 }: {
   amount?: string;
   isActive?: boolean;
   invociesid: number;
-  status:InvoiceStatus;
-  date:string
+  status: InvoiceStatus;
+  date: string;
 }) {
   const router = useRouter();
   const handleTouchableNavigation = (data: number) => {
     router.push({
       pathname: "/profile/invoices/[invoiceId]",
-      params: { invoiceId: data, title: "Details" , status:status },
+      params: { invoiceId: data, title: "Details"},
     });
   };
   return (
@@ -38,7 +38,17 @@ function HomePageTransaction({
           <Text color="Dark100" fontFamily="Poppins600" fontSize={16}>
             {amount}
           </Text>
-          <Status state={status} size="large" />
+          <Status
+            state={
+              status === "pending"
+                ? "pending"
+                : status === "approved"
+                  ? "success"
+                  : "danger"
+            }
+            text={status?.toUpperCase()}
+            size="large"
+          />
         </View>
 
         <View style={styles.rowContainer}>
@@ -49,7 +59,6 @@ function HomePageTransaction({
             color="Secondary600"
           >
             {dayjs(date).fromNow()}
-
           </Text>
           <Text
             fontFamily="Poppins400"
