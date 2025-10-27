@@ -17,7 +17,6 @@ const Icon = ({
   return (
     <View
       style={{
-        backgroundColor: "red",
         alignItems: "center",
         justifyContent: "center",
         direction: direction || "inherit",

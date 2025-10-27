@@ -27,7 +27,7 @@ const styles = StyleSheet.create({
     fontSize: moderateScale(16),
   },
   placeholderStyle: {
-    color: Colors.White,
+    color: Colors.Dark100,
     width: "100%",
   },
   selectInputHeight: {
@@ -36,7 +36,7 @@ const styles = StyleSheet.create({
   },
   inputSearchStyle: {
     borderRadius: moderateScale(8),
-    borderColor: Colors.Gold,
+    borderColor: Colors.Dark100,
     width: "80%",
     paddingVertical: moderateScale(6),
     margin: "auto",
@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     borderRadius: moderateScale(15),
     borderWidth: 1,
-    borderColor: Colors.Gold,
+    borderColor: Colors.Dark,
     backgroundColor: "transparent",
     paddingHorizontal: moderateScale(21),
     color: Colors.White,
@@ -100,6 +100,9 @@ const styles = StyleSheet.create({
     display: "flex",
     gap: Spacing.x2,
   },
+  btn:{
+    marginTop:moderateScale(10)
+  }
 });
 
 export default styles;

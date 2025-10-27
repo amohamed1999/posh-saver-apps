@@ -136,7 +136,7 @@ export default function ProfileDetails() {
           />
           <View style={styles.nameInputsContainer}>
             <ControllableInput
-              prefix={<Icon name="profile" color={Colors.White} size={10} />}
+              prefix={<Icon name="profile" color={Colors.Dark100} size={10} />}
               control={control}
               name="first_name"
               rules={{
@@ -145,12 +145,12 @@ export default function ProfileDetails() {
               customContainerStyle={styles.inputContainer}
               placeholder="First Name"
               style={styles.placeholderStyle}
-              placeholderTextColor={Colors.White}
+              placeholderTextColor={Colors.Dark100}
               suffix={null}
               isPlaceholderDotsHidden
             />
             <ControllableInput
-              prefix={<Icon name="profile" color={Colors.White} size={10} />}
+              prefix={<Icon name="profile" color={Colors.Dark100} size={10} />}
               control={control}
               name="last_name"
               rules={{
@@ -159,7 +159,7 @@ export default function ProfileDetails() {
               customContainerStyle={styles.inputContainer}
               placeholder="Last Name"
               style={styles.placeholderStyle}
-              placeholderTextColor={Colors.White}
+              placeholderTextColor={Colors.Dark100}
               suffix={null}
               isPlaceholderDotsHidden
             />
@@ -169,6 +169,7 @@ export default function ProfileDetails() {
             title="Submit"
             lineHeight={19}
             onPress={handleSubmit(onSubmit)}
+            buttonCustomStyle={styles.btn}
           />
         </View>
       ),
@@ -190,7 +191,7 @@ export default function ProfileDetails() {
             }}
             render={({ field: { onChange, onBlur, value }, fieldState }) => (
               <PureInput
-                prefix={<Icon name="phone" color={Colors.White} size={15} />}
+                prefix={<Icon name="phone" color={Colors.Dark100} size={15} />}
                 onChangeText={onChange}
                 onBlur={onBlur}
                 value={
@@ -217,6 +218,7 @@ export default function ProfileDetails() {
             title="Submit"
             lineHeight={19}
             onPress={handleSubmit(onSubmit)}
+            buttonCustomStyle={styles.btn}
           />
         </View>
       ),
@@ -227,7 +229,7 @@ export default function ProfileDetails() {
       editeInputs: (
         <View>
           <ControllableInput
-            prefix={<Icon name="mail" color={Colors.White} size={15} />}
+            prefix={<Icon name="mail" color={Colors.Dark100} size={15} />}
             control={control}
             name="email"
             rules={{
@@ -252,6 +254,7 @@ export default function ProfileDetails() {
             title="Submit"
             lineHeight={19}
             onPress={handleSubmit(onSubmit)}
+            buttonCustomStyle={styles.btn}
           />
         </View>
       ),
@@ -294,7 +297,7 @@ export default function ProfileDetails() {
                   setValue("country_name", itemObj.label);
                 }}
                 backgroundColor="transparent"
-                activeColor={Colors.Gold}
+                activeColor={Colors.Neutral200}
                 search
               />
             )}
@@ -346,7 +349,7 @@ export default function ProfileDetails() {
                   setValue("residential_country_name", itemObj.label);
                 }}
                 backgroundColor="transparent"
-                activeColor={Colors.Gold}
+                activeColor={Colors.Neutral200}
                 search
               />
             )}
@@ -365,22 +368,11 @@ export default function ProfileDetails() {
   return (
     <ScreenWrapper>
       <PageTitleHeader showSecondaryHeader />
-      <Text
-        color="White"
-        fontFamily="playfair600"
-        fontWeight={600}
-        fontSize={18}
-        lineHeight={27}
-        style={styles.title}
-      >
-        You are currently on the{" "}
-        {userData?.results[0]?.cards[0]?.membership?.name} Plan.
-      </Text>
       <View style={styles.cardContainer}>
         <CardWithRenew />
       </View>
       <Text
-        color="White"
+        color="Dark100"
         fontFamily="playfair600"
         fontWeight={500}
         fontSize={18}
@@ -395,7 +387,7 @@ export default function ProfileDetails() {
             <View style={styles.detailsItemContainer}>
               <View style={styles.detailsItem}>
                 <Text
-                  color="White"
+                  color="Dark100"
                   fontSize={14}
                   lineHeight={21}
                   fontWeight={600}
@@ -403,7 +395,7 @@ export default function ProfileDetails() {
                   {data.label}
                 </Text>
                 <Text
-                  color="Neutral400"
+                  color="Dark300"
                   fontSize={14}
                   lineHeight={21}
                   fontWeight={300}
@@ -418,7 +410,7 @@ export default function ProfileDetails() {
                   setIsEditVisible(true);
                 }}
               >
-                <Icon name="edit" size={24} color={Colors.Gold} />
+                <Icon name="edit" size={24} color={Colors.Dark300} />
               </TouchableOpacity>
             </View>
             {idx !== accountData.length - 1 && <View style={styles.line} />}

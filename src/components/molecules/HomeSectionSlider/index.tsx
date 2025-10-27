@@ -35,12 +35,11 @@ export default function HomeSectionSlider({
             <View key={index}>
               {from === "membershipTypes" ? (
                 <View style={styles.membershipView}>
-                  <Img source={item.src} style={styles.membershipImage} />
                   <View style={styles.membershipTxtView}>
-                    <Text fontSize={14} fontWeight={600} lineHeight={21}>
+                    <Text fontSize={14} fontWeight={600} lineHeight={21} color="Neutral100">
                       {item.name}
                     </Text>
-                    <Text fontSize={12} fontWeight={400} lineHeight={18}>
+                    <Text fontSize={12} fontWeight={400} lineHeight={18} color="Neutral100">
                       {item.currency} {Number(item.price)} / year
                     </Text>
                   </View>
@@ -61,7 +60,7 @@ export default function HomeSectionSlider({
           );
         }}
         horizontal
-        showsHorizontalScrollIndicator
+        showsHorizontalScrollIndicator={false}
       />
     </View>
   );
