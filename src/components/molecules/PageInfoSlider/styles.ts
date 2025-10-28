@@ -12,6 +12,7 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: "center",
     minHeight: verticalScale(339),
+    marginBottom: Spacing.x4,
   },
   flatListItem: {
     marginTop: Spacing.x3,
