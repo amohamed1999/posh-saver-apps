@@ -15,6 +15,7 @@ const styles = StyleSheet.create({
     bottom: 40,
     start: 16,
     fontWeight: 400,
+    
   },
   overlay: {
     backgroundColor: "rgba(0,0,0,0.5)",
@@ -39,7 +40,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   overlayHeaderText: {
-    color: Colors.Gold,
+    color: Colors.Neutral100,
     textAlign: "center",
     marginBottom: Spacing.x4,
   },

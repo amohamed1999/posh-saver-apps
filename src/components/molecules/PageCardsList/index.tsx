@@ -44,7 +44,7 @@ export default function PageCardsList({ data }: { data: any }) {
               )}
             </View>
             {targetIndex !== index && (
-              <Text fontSize={16} lineHeight={24} style={styles.sliderTitle}>
+              <Text fontSize={16} lineHeight={24} style={styles.sliderTitle} color="Neutral100">
                 {item.title}
               </Text>
             )}
