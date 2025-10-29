@@ -48,7 +48,7 @@ function Register() {
   const onSubmit = (data: any) => {
     const sendingData = {
       first_name: data.firstName,
-      title: data.title.value,
+      title: data.title,
       last_name: data.lastName,
       email: data.email,
       mobile: data.mobile_code + data.phoneNumber,
@@ -56,10 +56,12 @@ function Register() {
       mobile_code_char: data.mobile_code_char,
       country: data.country.value,
       residential_country: data.residence.value,
-      voucher_code: data.voucher_code || null,
+      registration_invitation_code: data.registration_invitation_code || null,
       currency: membershipCurrency,
       membership_id: String(membershipid),
+      user_type: "poshsaver",
     };
+    console.log(sendingData);
     customerRegister(sendingData)
       .unwrap()
       .then((user) => {
@@ -326,7 +328,7 @@ function Register() {
           </View>
           <ControllableInput
             control={control}
-            name="voucher_code"
+            name="registration_invitation_code"
             customContainerStyle={styles.inputContainer}
             placeholder="Invitation Code"
             placeholderTextColor={Colors.Dark300}

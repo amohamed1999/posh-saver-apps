@@ -111,6 +111,7 @@ export interface CustomerRegisterPostRerquest
   voucher_code?: string;
   currency?: string;
   membership_id?: string;
+  registration_invitation_code?: string;
 }
 
 export interface GetCustomersParams {
