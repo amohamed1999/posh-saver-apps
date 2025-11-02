@@ -178,7 +178,7 @@ function Register() {
             isPlaceholderDotsHidden
             style={styles.placeholderStyle}
           />
-          <View style={{ display: "flex", flexDirection: "row", gap: 16 }}>
+          <View style={styles.nameContainer}>
             <View style={{ width: "30%" }}>
               <Controller
                 control={control}

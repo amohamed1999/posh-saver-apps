@@ -43,7 +43,7 @@ const styles = StyleSheet.create({
     ...GlobalStyles.font400,
   },
   spaceAround: { marginHorizontal: Spacing.x1 },
-  spaceEnd10: { marginEnd: Spacing.x2 },
+  spaceEnd10: { marginEnd: Spacing.x1 },
   textAreaContainer: {
     alignItems: "flex-start",
     height: verticalScale(140),

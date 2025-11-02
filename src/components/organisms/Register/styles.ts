@@ -30,8 +30,7 @@ const styles = StyleSheet.create({
     width: "100%",
   },
   selectInputHeight: {
-    height: moderateScale(56),
-    marginBottom: moderateScale(16),
+    height: moderateScale(52),
   },
   inputSearchStyle: {
     borderRadius: moderateScale(8),
@@ -48,13 +47,13 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: Colors.Neutral300,
     backgroundColor: "transparent",
-    paddingHorizontal: moderateScale(21),
+    paddingHorizontal: moderateScale(8),
     color: Colors.Dark,
   },
   nameContainer: {
     flexDirection: "row",
     justifyContent: "space-between",
-    gap: moderateScale(16),
+    gap: moderateScale(8),
   },
   inputWrapper: {
     flex: 1,

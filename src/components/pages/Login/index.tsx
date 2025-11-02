@@ -24,7 +24,7 @@ export default function LoginPage() {
       .unwrap()
       .then(() => {
         navigation.navigate("otp", {
-          userLoginEmailOrPhone: data.emailOrPhone,
+          userLoginEmailOrPhone: String(data.emailOrPhone).split(" ").join(""),
         });
       })
       .catch((err: any) => {
