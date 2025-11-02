@@ -31,6 +31,6 @@ export default function HandleErrors(err: any) {
   } else if (err && Object.keys(err)?.length !== 0) {
     showErrorToast(String(Object.values(err)[0]));
   } else {
-    showErrorToast("Unexpected error");
+    showErrorToast("Network Connection Error!");
   }
 }
